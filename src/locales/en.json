@@ -63,5 +63,18 @@
   "tree": "Career tree",
   "tree_help": "Tap ▸ to open a branch. Tap a name to read about it.",
   "tree_from_start": "Show full tree from Class 1",
-  "view_tree": "See this in the tree"
+  "view_tree": "See this in the tree",
+  "tab_tree": "Tree",
+  "tab_search": "Search",
+  "your_path": "Your path so far",
+  "choose_next": "Choose your next step",
+  "more_info": "More about this",
+  "other_ways": "Other ways to reach here",
+  "start_over": "Start again from Class 1",
+  "quick_jump": "Or jump to",
+  "all_fields": "See all fields",
+  "n_options": "{n} options",
+  "n_results": "{n} results",
+  "filter": "Filter",
+  "n_option": "1 option"
 }

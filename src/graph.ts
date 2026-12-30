@@ -58,6 +58,36 @@ export function search(g: Graph, q: string, lang: string): NodeData[] {
   });
 }
 
+/** Shortest `next`-path from `from` to `to` (inclusive), or null. */
+export function shortestPath(g: Graph, from: string, to: string): string[] | null {
+  if (from === to) return [from];
+  const prev = new Map<string, string>([[from, '']]);
+  const q = [from];
+  while (q.length) {
+    const cur = q.shift()!;
+    for (const nx of g.get(cur)?.next ?? []) {
+      if (prev.has(nx)) continue;
+      prev.set(nx, cur);
+      if (nx === to) {
+        const out = [to];
+        for (let p = cur; p; p = prev.get(p)!) out.unshift(p);
+        return out;
+      }
+      q.push(nx);
+    }
+  }
+  return null;
+}
+
+/** Trail shown above a step: keep the user's own route when it still fits, else the shortest route from start. */
+export function nextTrail(g: Graph, prev: string[], id: string, start: string): string[] {
+  const i = prev.indexOf(id);
+  if (i >= 0) return prev.slice(0, i + 1);
+  const last = g.get(prev[prev.length - 1]);
+  if (last && (last.next.includes(id) || last.related?.includes(id) || g.get(id)?.related?.includes(last.id))) return [...prev, id];
+  return shortestPath(g, start, id) ?? [id];
+}
+
 /** Detect cycles in `next` edges. Returns an offending id path or null. */
 export function findCycle(g: Graph): string[] | null {
   const state = new Map<string, 1 | 2>();

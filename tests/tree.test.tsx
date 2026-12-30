@@ -1,36 +1,76 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/preact';
 import { App } from '../src/App';
+import { buildGraph, nextTrail, shortestPath } from '../src/graph';
+import type { NodeData } from '../src/types';
 
-beforeEach(() => { cleanup(); localStorage.clear(); });
+const n = (id: string, next: string[] = []): NodeData => ({ id, kind: 'course', next, text: { en: { title: id } } });
+const g = buildGraph([n('a', ['b', 'c']), n('b', ['d']), n('c', ['d']), n('d'), n('x')]);
 
-describe('tree view', () => {
-  it('starts at Class 1 and expands branches on tap', async () => {
-    location.hash = '#/tree';
+describe('trail logic', () => {
+  it('shortest path', () => {
+    expect(shortestPath(g, 'a', 'd')).toEqual(['a', 'b', 'd']);
+    expect(shortestPath(g, 'a', 'x')).toBeNull();
+  });
+  it('keeps the route the user took', () => {
+    expect(nextTrail(g, ['a', 'c'], 'd', 'a')).toEqual(['a', 'c', 'd']); // not the shorter a-b-d
+  });
+  it('cuts back when going to an earlier step', () => {
+    expect(nextTrail(g, ['a', 'c', 'd'], 'c', 'a')).toEqual(['a', 'c']);
+  });
+  it('rebuilds from start when jumping elsewhere, or stands alone if unreachable', () => {
+    expect(nextTrail(g, ['a', 'b'], 'c', 'a')).toEqual(['a', 'c']);
+    expect(nextTrail(g, [], 'x', 'a')).toEqual(['x']);
+  });
+});
+
+describe('tree page', () => {
+  beforeEach(() => { cleanup(); localStorage.clear(); sessionStorage.clear(); });
+  const h1 = () => screen.getByRole('heading', { level: 1 }).textContent;
+
+  it('walk down shows the trunk, tap a trunk dot to go back', async () => {
+    location.hash = '#/n/class-1-5';
     render(<App />);
-    await waitFor(() => expect(screen.getByText('Class 1-5 (Primary)')).toBeTruthy());
-    expect(screen.getByText('Class 6-8 (Middle school)')).toBeTruthy(); // root opens one level
-    expect(screen.queryByText('Class 9-10 (Secondary)')).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: 'Class 6-8 (Middle school)' }));
-    await waitFor(() => expect(screen.getByText('Class 9-10 (Secondary)')).toBeTruthy());
-    fireEvent.click(screen.getByRole('button', { name: 'Class 6-8 (Middle school)' }));
-    await waitFor(() => expect(screen.queryByText('Class 9-10 (Secondary)')).toBeNull());
+    await waitFor(() => expect(h1()).toBe('Class 1-5 (Primary)'));
+    expect(screen.queryByLabelText('Your path so far')).toBeNull();
+
+    fireEvent.click(screen.getByText('Class 6-8 (Middle school)'));
+    await waitFor(() => expect(h1()).toBe('Class 6-8 (Middle school)'));
+    fireEvent.click(screen.getByText('Class 9-10 (Secondary)'));
+    await waitFor(() => expect(h1()).toBe('Class 9-10 (Secondary)'));
+
+    const trunk = screen.getByLabelText('Your path so far');
+    expect([...trunk.querySelectorAll('a')].map((a) => a.textContent)).toEqual(['Class 1-5 (Primary)', 'Class 6-8 (Middle school)']);
+    expect(screen.getByText('Choose your next step')).toBeTruthy();
+    expect(screen.getByText('ITI (Industrial Training)')).toBeTruthy();
+
+    fireEvent.click(trunk.querySelector('a')!);
+    await waitFor(() => expect(h1()).toBe('Class 1-5 (Primary)'));
   });
 
-  it('can root the tree at any step and link back to the full tree', async () => {
-    location.hash = '#/tree/f-medical';
+  it('direct link builds the shortest trail from Class 1', async () => {
+    location.hash = '#/n/mbbs';
     render(<App />);
-    await waitFor(() => expect(screen.getByText('Medicine & Healthcare')).toBeTruthy());
-    expect(screen.getByText('NEET-UG')).toBeTruthy();
-    expect(screen.getByText('Show full tree from Class 1')).toBeTruthy();
+    await waitFor(() => expect(h1()).toBe('MBBS'));
+    const trunk = screen.getByLabelText('Your path so far');
+    expect(trunk.querySelector('a')!.textContent).toBe('Class 1-5 (Primary)');
+    expect(screen.getByText('Doctor')).toBeTruthy();
   });
 
-  it('pages long branches with show more', async () => {
-    location.hash = '#/tree/f-handicrafts';
+  it('long branches are paged', async () => {
+    location.hash = '#/n/f-handicrafts';
     render(<App />);
-    const fam = await screen.findAllByRole('button', { expanded: false });
-    // open the largest family and check paging appears when > 50 children
-    for (const b of fam) fireEvent.click(b);
-    await waitFor(() => expect(screen.getAllByText(/Show more/).length).toBeGreaterThan(0));
+    await waitFor(() => expect(h1()).toBe('Handicrafts & Traditional Crafts'));
+    location.hash = '#/n/nco-f-7313';
+    await waitFor(() => expect(screen.getByText(/Show more/)).toBeTruthy());
+  });
+
+  it('tabs are present and language switch keeps working', async () => {
+    location.hash = '#/n/class-9-10';
+    render(<App />);
+    expect(screen.getByText(/Tree/, { selector: '.tabs a' })).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Language'), { target: { value: 'hi' } });
+    await waitFor(() => expect(h1()).toBe('कक्षा 9-10 (माध्यमिक)'));
+    expect(screen.getByText('अपना अगला कदम चुनें')).toBeTruthy();
   });
 });
