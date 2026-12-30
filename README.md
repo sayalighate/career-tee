@@ -17,3 +17,5 @@ Use the Suggest an update button on any step. It opens a pre-filled GitHub issue
 All content is one JSON file per step in `data/nodes/`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Data sources
 Occupation list (3,100+ roles, grouped into 365 job families): National Classification of Occupations 2015, Directorate General of Employment, Ministry of Labour & Employment, Govt of India (https://www.ncs.gov.in). Regenerate with scripts/parse_nco.py then scripts/build_nco.py. Which fields lead to which job families is in data/nco-map.json.
+
+Hindi and Marathi names for NCO roles and job families are in data/nco-i18n/*.json (keyed by NCO code, or F + family code). They were machine-assisted; corrections are welcome through the Suggest button.

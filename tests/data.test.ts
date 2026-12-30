@@ -44,6 +44,9 @@ describe('NCO-2015 occupations', () => {
     expect(fams.length).toBeGreaterThan(350);
     for (const o of occ) expect(o.kind).toBe('job');
   });
+  it('every official role and family has Hindi and Marathi titles', () => {
+    for (const n of [...occ, ...fams]) for (const l of ['hi', 'mr']) expect(n.text[l]?.title, `${n.id} ${l}`).toMatch(/[\u0900-\u097F]/);
+  });
   it('every family has a field parent and every occupation a family parent', () => {
     const fieldKids = new Set(allNodes.filter((n) => n.kind === 'field').flatMap((n) => n.next));
     for (const f of fams) expect(fieldKids.has(f.id), f.id).toBe(true);
