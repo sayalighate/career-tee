@@ -1,0 +1,19 @@
+{
+  "id": "teacher",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Teacher",
+      "summary": "Teaches in school or college. Needs B.Ed / TET for schools."
+    },
+    "hi": {
+      "title": "शिक्षक",
+      "summary": "स्कूल या कॉलेज में पढ़ाता है। स्कूल के लिए B.Ed / TET चाहिए।"
+    },
+    "mr": {
+      "title": "शिक्षक",
+      "summary": "शाळा किंवा महाविद्यालयात शिकवतो. शाळेसाठी B.Ed / TET आवश्यक."
+    }
+  }
+}

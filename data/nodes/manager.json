@@ -1,0 +1,19 @@
+{
+  "id": "manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Manager",
+      "summary": "Leads teams and business operations."
+    },
+    "hi": {
+      "title": "मैनेजर",
+      "summary": "टीम और व्यवसाय संचालन का नेतृत्व।"
+    },
+    "mr": {
+      "title": "व्यवस्थापक",
+      "summary": "संघ व व्यवसाय संचालनाचे नेतृत्व."
+    }
+  }
+}

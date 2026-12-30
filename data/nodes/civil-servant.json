@@ -1,0 +1,19 @@
+{
+  "id": "civil-servant",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Civil Servant (IAS / IPS / IFS)",
+      "summary": "Administration, policing and foreign service."
+    },
+    "hi": {
+      "title": "सिविल सेवक (IAS / IPS / IFS)",
+      "summary": "प्रशासन, पुलिस और विदेश सेवा।"
+    },
+    "mr": {
+      "title": "नागरी सेवक (IAS / IPS / IFS)",
+      "summary": "प्रशासन, पोलीस व परराष्ट्र सेवा."
+    }
+  }
+}

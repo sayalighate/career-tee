@@ -1,0 +1,27 @@
+{
+  "id": "bsc",
+  "kind": "course",
+  "next": [
+    "scientist",
+    "teacher",
+    "higher-studies"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.Sc",
+      "summary": "Science degree: physics, chemistry, maths, biology, computer science etc.",
+      "subjects": [
+        "Chosen science subjects"
+      ]
+    },
+    "hi": {
+      "title": "बी.एससी",
+      "summary": "विज्ञान डिग्री: भौतिकी, रसायन, गणित, जीवविज्ञान, कंप्यूटर साइंस आदि।"
+    },
+    "mr": {
+      "title": "बी.एससी",
+      "summary": "विज्ञान पदवी: भौतिकी, रसायन, गणित, जीवशास्त्र, संगणकशास्त्र इत्यादी."
+    }
+  }
+}

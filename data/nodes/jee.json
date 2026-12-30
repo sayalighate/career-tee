@@ -1,0 +1,33 @@
+{
+  "id": "jee",
+  "kind": "exam",
+  "next": [
+    "btech"
+  ],
+  "duration": "Prepare 1-2 years",
+  "links": [
+    {
+      "url": "https://jeemain.nta.nic.in",
+      "label": "JEE Main (NTA)"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "JEE (Main / Advanced)",
+      "summary": "Entrance exam for NITs, IITs and many engineering colleges.",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Maths"
+      ]
+    },
+    "hi": {
+      "title": "जेईई (मेन / एडवांस्ड)",
+      "summary": "NIT, IIT और कई इंजीनियरिंग कॉलेजों की प्रवेश परीक्षा।"
+    },
+    "mr": {
+      "title": "जेईई (मेन / अॅडव्हान्स्ड)",
+      "summary": "NIT, IIT व अनेक अभियांत्रिकी महाविद्यालयांची प्रवेश परीक्षा."
+    }
+  }
+}

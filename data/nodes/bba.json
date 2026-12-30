@@ -1,0 +1,28 @@
+{
+  "id": "bba",
+  "kind": "course",
+  "next": [
+    "manager",
+    "higher-studies"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "BBA",
+      "summary": "Business administration degree.",
+      "subjects": [
+        "Management",
+        "Marketing",
+        "Finance"
+      ]
+    },
+    "hi": {
+      "title": "बीबीए",
+      "summary": "व्यवसाय प्रशासन डिग्री।"
+    },
+    "mr": {
+      "title": "बीबीए",
+      "summary": "व्यवसाय प्रशासन पदवी."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ba",
+  "kind": "course",
+  "next": [
+    "teacher",
+    "journalist",
+    "upsc",
+    "higher-studies"
+  ],
+  "related": [
+    "hobby-writing"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.A.",
+      "summary": "Arts degree: languages, history, sociology, psychology, political science.",
+      "subjects": [
+        "Chosen arts subjects"
+      ]
+    },
+    "hi": {
+      "title": "बी.ए.",
+      "summary": "कला डिग्री: भाषाएँ, इतिहास, समाजशास्त्र, मनोविज्ञान, राजनीति शास्त्र।"
+    },
+    "mr": {
+      "title": "बी.ए.",
+      "summary": "कला पदवी: भाषा, इतिहास, समाजशास्त्र, मानसशास्त्र, राज्यशास्त्र."
+    }
+  }
+}

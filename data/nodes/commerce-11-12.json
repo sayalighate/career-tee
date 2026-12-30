@@ -1,0 +1,31 @@
+{
+  "id": "commerce-11-12",
+  "kind": "stage",
+  "next": [
+    "ca-path",
+    "bcom",
+    "bba",
+    "cuet"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "Class 11-12 Commerce",
+      "summary": "Accounts, business and economics.",
+      "subjects": [
+        "Accountancy",
+        "Business Studies",
+        "Economics",
+        "English"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 11-12 वाणिज्य",
+      "summary": "लेखा, व्यवसाय और अर्थशास्त्र।"
+    },
+    "mr": {
+      "title": "इयत्ता 11-12 वाणिज्य",
+      "summary": "लेखाशास्त्र, व्यवसाय आणि अर्थशास्त्र."
+    }
+  }
+}

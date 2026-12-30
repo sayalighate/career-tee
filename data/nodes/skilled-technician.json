@@ -1,0 +1,19 @@
+{
+  "id": "skilled-technician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Skilled Technician",
+      "summary": "Electrician, fitter, welder, mechanic. Can also start own workshop."
+    },
+    "hi": {
+      "title": "कुशल तकनीशियन",
+      "summary": "इलेक्ट्रीशियन, फिटर, वेल्डर, मैकेनिक। अपनी वर्कशॉप भी शुरू कर सकते हैं।"
+    },
+    "mr": {
+      "title": "कुशल तंत्रज्ञ",
+      "summary": "इलेक्ट्रिशियन, फिटर, वेल्डर, मेकॅनिक. स्वतःची वर्कशॉपही सुरू करता येते."
+    }
+  }
+}

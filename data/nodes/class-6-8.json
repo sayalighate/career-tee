@@ -1,0 +1,39 @@
+{
+  "id": "class-6-8",
+  "kind": "stage",
+  "next": [
+    "class-9-10"
+  ],
+  "related": [
+    "hobby-drawing",
+    "hobby-coding",
+    "hobby-sports"
+  ],
+  "duration": "3 years",
+  "links": [
+    {
+      "url": "https://ncert.nic.in/textbook.php",
+      "label": "NCERT textbooks"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Class 6-8 (Middle school)",
+      "summary": "Subjects get deeper. Good time to try hobbies and discover interests.",
+      "subjects": [
+        "Languages",
+        "Maths",
+        "Science",
+        "Social Science"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 6-8 (माध्यमिक)",
+      "summary": "विषय गहरे होते हैं। शौक आज़माने और रुचि खोजने का अच्छा समय।"
+    },
+    "mr": {
+      "title": "इयत्ता 6-8 (उच्च प्राथमिक)",
+      "summary": "विषय सखोल होतात. छंद आजमावण्याची आणि आवड शोधण्याची चांगली वेळ।"
+    }
+  }
+}

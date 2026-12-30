@@ -1,0 +1,27 @@
+{
+  "id": "llb",
+  "kind": "course",
+  "next": [
+    "lawyer"
+  ],
+  "duration": "5 years",
+  "text": {
+    "en": {
+      "title": "LL.B (5-year integrated)",
+      "summary": "Law degree.",
+      "subjects": [
+        "Constitutional law",
+        "Criminal law",
+        "Contract law"
+      ]
+    },
+    "hi": {
+      "title": "एलएल.बी (5 वर्षीय)",
+      "summary": "कानून की डिग्री।"
+    },
+    "mr": {
+      "title": "एलएल.बी (5 वर्षे)",
+      "summary": "कायद्याची पदवी."
+    }
+  }
+}

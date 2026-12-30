@@ -1,0 +1,22 @@
+{
+  "id": "hobby-sports",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "defence-officer"
+  ],
+  "text": {
+    "en": {
+      "title": "Sports & Fitness",
+      "summary": "Team sports, athletics, yoga. Leads to sports careers, defence, coaching."
+    },
+    "hi": {
+      "title": "खेल और फिटनेस",
+      "summary": "टीम खेल, एथलेटिक्स, योग। खेल करियर, रक्षा, कोचिंग की ओर।"
+    },
+    "mr": {
+      "title": "क्रीडा व तंदुरुस्ती",
+      "summary": "सांघिक खेळ, मैदानी खेळ, योग. क्रीडा करिअर, संरक्षण, प्रशिक्षणाकडे नेते."
+    }
+  }
+}

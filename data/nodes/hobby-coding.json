@@ -1,0 +1,29 @@
+{
+  "id": "hobby-coding",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "software-engineer",
+    "btech"
+  ],
+  "links": [
+    {
+      "url": "https://scratch.mit.edu",
+      "label": "Scratch"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Coding & Electronics",
+      "summary": "Scratch, Python, Arduino. Leads to software and engineering."
+    },
+    "hi": {
+      "title": "कोडिंग और इलेक्ट्रॉनिक्स",
+      "summary": "Scratch, Python, Arduino। सॉफ्टवेयर और इंजीनियरिंग की ओर।"
+    },
+    "mr": {
+      "title": "कोडिंग व इलेक्ट्रॉनिक्स",
+      "summary": "Scratch, Python, Arduino. सॉफ्टवेअर व अभियांत्रिकीकडे नेते."
+    }
+  }
+}

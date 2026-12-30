@@ -1,0 +1,19 @@
+{
+  "id": "lawyer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Lawyer",
+      "summary": "Advocate, legal advisor or judge via judiciary exams."
+    },
+    "hi": {
+      "title": "वकील",
+      "summary": "अधिवक्ता, कानूनी सलाहकार या न्यायिक परीक्षा से न्यायाधीश।"
+    },
+    "mr": {
+      "title": "वकील",
+      "summary": "अधिवक्ता, कायदेशीर सल्लागार किंवा न्यायिक परीक्षेद्वारे न्यायाधीश."
+    }
+  }
+}

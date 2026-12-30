@@ -1,0 +1,19 @@
+{
+  "id": "defence-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Defence Officer",
+      "summary": "Officer in Army, Navy or Air Force."
+    },
+    "hi": {
+      "title": "रक्षा अधिकारी",
+      "summary": "सेना, नौसेना या वायुसेना में अधिकारी।"
+    },
+    "mr": {
+      "title": "संरक्षण अधिकारी",
+      "summary": "लष्कर, नौदल किंवा हवाईदलात अधिकारी."
+    }
+  }
+}

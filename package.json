@@ -1,0 +1,28 @@
+{
+    "name": "career-tree",
+    "version": "1.0.0",
+    "description": "",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "preact": "^11.3.0"
+    },
+    "devDependencies": {
+        "@preact/preset-vite": "^2.10.6",
+        "@testing-library/preact": "^3.2.6",
+        "@types/node": "^26.6.12",
+        "jsdom": "^29.1.1",
+        "typescript": "^7.1.2",
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "npm run validate && tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "test": "vitest run",
+        "validate": "vitest run tests/data.test.ts"
+    },
+    "type": "module"
+}

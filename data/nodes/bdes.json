@@ -1,0 +1,30 @@
+{
+  "id": "bdes",
+  "kind": "course",
+  "next": [
+    "designer"
+  ],
+  "related": [
+    "hobby-drawing"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "B.Des",
+      "summary": "Design degree: product, graphic, UX, fashion.",
+      "subjects": [
+        "Design studio",
+        "Drawing",
+        "Design history"
+      ]
+    },
+    "hi": {
+      "title": "बी.डिज़ाइन",
+      "summary": "डिज़ाइन डिग्री: प्रोडक्ट, ग्राफिक, UX, फैशन।"
+    },
+    "mr": {
+      "title": "बी.डिझाईन",
+      "summary": "डिझाईन पदवी: उत्पादन, ग्राफिक, UX, फॅशन."
+    }
+  }
+}

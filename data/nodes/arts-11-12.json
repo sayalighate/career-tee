@@ -1,0 +1,37 @@
+{
+  "id": "arts-11-12",
+  "kind": "stage",
+  "next": [
+    "ba",
+    "cuet",
+    "clat",
+    "design-entrance",
+    "upsc"
+  ],
+  "related": [
+    "hobby-drawing",
+    "hobby-writing"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "Class 11-12 Arts / Humanities",
+      "summary": "History, politics, languages, psychology and more. Opens law, design, civil services, media.",
+      "subjects": [
+        "History",
+        "Political Science",
+        "Geography",
+        "Psychology",
+        "Languages"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 11-12 कला / मानविकी",
+      "summary": "इतिहास, राजनीति, भाषाएँ, मनोविज्ञान आदि। कानून, डिज़ाइन, सिविल सेवा, मीडिया के रास्ते खुलते हैं।"
+    },
+    "mr": {
+      "title": "इयत्ता 11-12 कला",
+      "summary": "इतिहास, राज्यशास्त्र, भाषा, मानसशास्त्र इत्यादी. कायदा, डिझाईन, नागरी सेवा, माध्यमे यांचे मार्ग खुले होतात."
+    }
+  }
+}

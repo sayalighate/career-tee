@@ -1,0 +1,34 @@
+{
+  "id": "clat",
+  "kind": "exam",
+  "next": [
+    "llb"
+  ],
+  "duration": "Prepare 1 year",
+  "links": [
+    {
+      "url": "https://consortiumofnlus.ac.in",
+      "label": "Consortium of NLUs"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "CLAT",
+      "summary": "Entrance exam for National Law Universities.",
+      "subjects": [
+        "English",
+        "Legal reasoning",
+        "Logical reasoning",
+        "GK"
+      ]
+    },
+    "hi": {
+      "title": "क्लैट",
+      "summary": "नेशनल लॉ यूनिवर्सिटी की प्रवेश परीक्षा।"
+    },
+    "mr": {
+      "title": "क्लॅट",
+      "summary": "राष्ट्रीय विधी विद्यापीठांची प्रवेश परीक्षा."
+    }
+  }
+}

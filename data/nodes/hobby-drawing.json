@@ -1,0 +1,23 @@
+{
+  "id": "hobby-drawing",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "designer",
+    "bdes"
+  ],
+  "text": {
+    "en": {
+      "title": "Drawing & Art",
+      "summary": "Sketching, painting, digital art. Leads to design, animation, architecture."
+    },
+    "hi": {
+      "title": "चित्रकला",
+      "summary": "स्केचिंग, पेंटिंग, डिजिटल आर्ट। डिज़ाइन, एनिमेशन, वास्तुकला की ओर।"
+    },
+    "mr": {
+      "title": "चित्रकला",
+      "summary": "रेखाटन, चित्रकला, डिजिटल आर्ट. डिझाईन, अॅनिमेशन, वास्तुकलेकडे नेते."
+    }
+  }
+}

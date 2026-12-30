@@ -1,0 +1,19 @@
+{
+  "id": "doctor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Doctor",
+      "summary": "Diagnoses and treats patients."
+    },
+    "hi": {
+      "title": "डॉक्टर",
+      "summary": "रोगियों का निदान और इलाज करता है।"
+    },
+    "mr": {
+      "title": "डॉक्टर",
+      "summary": "रुग्णांचे निदान व उपचार करतो."
+    }
+  }
+}

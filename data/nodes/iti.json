@@ -1,0 +1,32 @@
+{
+  "id": "iti",
+  "kind": "course",
+  "next": [
+    "skilled-technician"
+  ],
+  "duration": "1-2 years",
+  "links": [
+    {
+      "url": "https://www.ncvtmis.gov.in",
+      "label": "NCVT"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "ITI (Industrial Training)",
+      "summary": "Trade skills like electrician, fitter, welder, COPA.",
+      "subjects": [
+        "Trade theory",
+        "Trade practical"
+      ]
+    },
+    "hi": {
+      "title": "आईटीआई",
+      "summary": "इलेक्ट्रीशियन, फिटर, वेल्डर, COPA जैसे ट्रेड कौशल।"
+    },
+    "mr": {
+      "title": "आयटीआय",
+      "summary": "इलेक्ट्रिशियन, फिटर, वेल्डर, COPA असे व्यवसाय कौशल्य."
+    }
+  }
+}

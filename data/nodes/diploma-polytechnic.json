@@ -1,0 +1,27 @@
+{
+  "id": "diploma-polytechnic",
+  "kind": "course",
+  "next": [
+    "btech",
+    "junior-engineer"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "Diploma (Polytechnic)",
+      "summary": "Hands-on engineering after Class 10. Can lead to a job or direct entry to 2nd year B.Tech.",
+      "subjects": [
+        "Engineering trade",
+        "Workshop practice"
+      ]
+    },
+    "hi": {
+      "title": "डिप्लोमा (पॉलिटेक्निक)",
+      "summary": "कक्षा 10 के बाद व्यावहारिक इंजीनियरिंग। नौकरी या सीधे B.Tech दूसरे वर्ष में प्रवेश।"
+    },
+    "mr": {
+      "title": "डिप्लोमा (पॉलिटेक्निक)",
+      "summary": "इयत्ता 10 नंतर प्रात्यक्षिक अभियांत्रिकी. नोकरी किंवा थेट B.Tech दुसऱ्या वर्षात प्रवेश."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "btech",
+  "kind": "course",
+  "next": [
+    "software-engineer",
+    "mechanical-engineer",
+    "civil-engineer",
+    "higher-studies"
+  ],
+  "related": [
+    "hobby-coding"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "B.Tech / B.E.",
+      "summary": "Engineering degree in computer, mechanical, civil, electrical and more.",
+      "subjects": [
+        "Maths",
+        "Core branch subjects",
+        "Projects"
+      ]
+    },
+    "hi": {
+      "title": "बी.टेक / बी.ई.",
+      "summary": "कंप्यूटर, मैकेनिकल, सिविल, इलेक्ट्रिकल आदि में इंजीनियरिंग डिग्री।"
+    },
+    "mr": {
+      "title": "बी.टेक / बी.ई.",
+      "summary": "संगणक, यांत्रिकी, स्थापत्य, विद्युत इत्यादी शाखांतील अभियांत्रिकी पदवी."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cuet",
+  "kind": "exam",
+  "next": [
+    "bsc",
+    "bcom",
+    "ba"
+  ],
+  "duration": "Prepare 6-12 months",
+  "links": [
+    {
+      "url": "https://cuet.nta.nic.in",
+      "label": "CUET (NTA)"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "CUET-UG",
+      "summary": "Common entrance for central and many state universities.",
+      "subjects": [
+        "Domain subjects",
+        "General test",
+        "Language"
+      ]
+    },
+    "hi": {
+      "title": "सीयूईटी-यूजी",
+      "summary": "केंद्रीय और कई राज्य विश्वविद्यालयों की सामान्य प्रवेश परीक्षा।"
+    },
+    "mr": {
+      "title": "सीयूईटी-यूजी",
+      "summary": "केंद्रीय व अनेक राज्य विद्यापीठांची सामायिक प्रवेश परीक्षा."
+    }
+  }
+}

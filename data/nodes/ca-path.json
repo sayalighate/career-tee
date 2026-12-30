@@ -1,0 +1,34 @@
+{
+  "id": "ca-path",
+  "kind": "course",
+  "next": [
+    "accountant"
+  ],
+  "duration": "4-5 years",
+  "links": [
+    {
+      "url": "https://www.icai.org",
+      "label": "ICAI"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Chartered Accountant (CA)",
+      "summary": "Professional course: Foundation, Intermediate, Final plus articleship.",
+      "subjects": [
+        "Accounting",
+        "Law",
+        "Taxation",
+        "Audit"
+      ]
+    },
+    "hi": {
+      "title": "चार्टर्ड अकाउंटेंट (CA)",
+      "summary": "पेशेवर पाठ्यक्रम: फाउंडेशन, इंटरमीडिएट, फाइनल और आर्टिकलशिप।"
+    },
+    "mr": {
+      "title": "सनदी लेखापाल (CA)",
+      "summary": "व्यावसायिक अभ्यासक्रम: फाउंडेशन, इंटरमिजिएट, फायनल व आर्टिकलशिप."
+    }
+  }
+}

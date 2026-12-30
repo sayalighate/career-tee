@@ -1,0 +1,27 @@
+{
+  "id": "software-engineer",
+  "kind": "job",
+  "next": [],
+  "related": [
+    "hobby-coding"
+  ],
+  "text": {
+    "en": {
+      "title": "Software Engineer",
+      "summary": "Builds apps, websites and systems.",
+      "subjects": [
+        "Programming",
+        "Data structures",
+        "Databases"
+      ]
+    },
+    "hi": {
+      "title": "सॉफ्टवेयर इंजीनियर",
+      "summary": "ऐप, वेबसाइट और सिस्टम बनाता है।"
+    },
+    "mr": {
+      "title": "सॉफ्टवेअर अभियंता",
+      "summary": "अॅप, वेबसाइट व प्रणाली तयार करतो."
+    }
+  }
+}

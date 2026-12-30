@@ -1,0 +1,42 @@
+{
+  "id": "class-9-10",
+  "kind": "stage",
+  "next": [
+    "science-11-12",
+    "commerce-11-12",
+    "arts-11-12",
+    "diploma-polytechnic",
+    "iti"
+  ],
+  "duration": "2 years",
+  "links": [
+    {
+      "url": "https://www.cbse.gov.in",
+      "label": "CBSE"
+    },
+    {
+      "url": "https://mahahsscboard.in",
+      "label": "Maharashtra Board"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Class 9-10 (Secondary)",
+      "summary": "Board exam at the end of Class 10. Your next stream choice depends on interest, marks and goals.",
+      "subjects": [
+        "Languages",
+        "Maths",
+        "Science",
+        "Social Science"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 9-10 (माध्यमिक)",
+      "summary": "कक्षा 10 के अंत में बोर्ड परीक्षा। आगे की शाखा रुचि, अंक और लक्ष्य पर निर्भर है।"
+    },
+    "mr": {
+      "title": "इयत्ता 9-10 (माध्यमिक)",
+      "summary": "इयत्ता 10 च्या शेवटी बोर्ड परीक्षा. पुढील शाखा आवड, गुण आणि ध्येयावर अवलंबून."
+    }
+  }
+}

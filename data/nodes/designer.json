@@ -1,0 +1,22 @@
+{
+  "id": "designer",
+  "kind": "job",
+  "next": [],
+  "related": [
+    "hobby-drawing"
+  ],
+  "text": {
+    "en": {
+      "title": "Designer",
+      "summary": "Graphic, product, UX or fashion designer."
+    },
+    "hi": {
+      "title": "डिज़ाइनर",
+      "summary": "ग्राफिक, प्रोडक्ट, UX या फैशन डिज़ाइनर।"
+    },
+    "mr": {
+      "title": "डिझायनर",
+      "summary": "ग्राफिक, उत्पादन, UX किंवा फॅशन डिझायनर."
+    }
+  }
+}

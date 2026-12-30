@@ -1,0 +1,22 @@
+{
+  "id": "journalist",
+  "kind": "job",
+  "next": [],
+  "related": [
+    "hobby-writing"
+  ],
+  "text": {
+    "en": {
+      "title": "Journalist / Media",
+      "summary": "News, content, broadcasting."
+    },
+    "hi": {
+      "title": "पत्रकार / मीडिया",
+      "summary": "समाचार, कंटेंट, प्रसारण।"
+    },
+    "mr": {
+      "title": "पत्रकार / माध्यमे",
+      "summary": "बातम्या, मजकूर, प्रसारण."
+    }
+  }
+}

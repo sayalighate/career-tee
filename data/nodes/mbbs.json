@@ -1,0 +1,29 @@
+{
+  "id": "mbbs",
+  "kind": "course",
+  "next": [
+    "doctor",
+    "higher-studies"
+  ],
+  "duration": "5.5 years",
+  "text": {
+    "en": {
+      "title": "MBBS",
+      "summary": "Medical degree including 1 year internship.",
+      "subjects": [
+        "Anatomy",
+        "Physiology",
+        "Medicine",
+        "Surgery"
+      ]
+    },
+    "hi": {
+      "title": "एमबीबीएस",
+      "summary": "1 साल की इंटर्नशिप सहित चिकित्सा डिग्री।"
+    },
+    "mr": {
+      "title": "एमबीबीएस",
+      "summary": "1 वर्षाच्या इंटर्नशिपसह वैद्यकीय पदवी."
+    }
+  }
+}

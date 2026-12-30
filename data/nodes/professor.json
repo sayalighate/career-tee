@@ -1,0 +1,19 @@
+{
+  "id": "professor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Professor",
+      "summary": "College or university teaching and research."
+    },
+    "hi": {
+      "title": "प्रोफेसर",
+      "summary": "कॉलेज या विश्वविद्यालय में शिक्षण और शोध।"
+    },
+    "mr": {
+      "title": "प्राध्यापक",
+      "summary": "महाविद्यालय किंवा विद्यापीठात अध्यापन व संशोधन."
+    }
+  }
+}

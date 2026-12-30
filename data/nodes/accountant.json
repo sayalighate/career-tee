@@ -1,0 +1,19 @@
+{
+  "id": "accountant",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Accountant / Auditor",
+      "summary": "Manages accounts, tax and audits."
+    },
+    "hi": {
+      "title": "अकाउंटेंट / ऑडिटर",
+      "summary": "लेखा, कर और ऑडिट संभालता है।"
+    },
+    "mr": {
+      "title": "लेखापाल / लेखा परीक्षक",
+      "summary": "लेखा, कर व लेखापरीक्षण सांभाळतो."
+    }
+  }
+}

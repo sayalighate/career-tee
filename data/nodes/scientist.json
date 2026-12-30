@@ -1,0 +1,19 @@
+{
+  "id": "scientist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Scientist / Researcher",
+      "summary": "Research in labs, ISRO, DRDO, universities."
+    },
+    "hi": {
+      "title": "वैज्ञानिक / शोधकर्ता",
+      "summary": "प्रयोगशाला, ISRO, DRDO, विश्वविद्यालयों में शोध।"
+    },
+    "mr": {
+      "title": "शास्त्रज्ञ / संशोधक",
+      "summary": "प्रयोगशाळा, ISRO, DRDO, विद्यापीठांत संशोधन."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "bcom",
+  "kind": "course",
+  "next": [
+    "accountant",
+    "ca-path",
+    "bank-officer",
+    "higher-studies"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.Com",
+      "summary": "Commerce degree: accounting, finance, taxation.",
+      "subjects": [
+        "Accounting",
+        "Taxation",
+        "Economics"
+      ]
+    },
+    "hi": {
+      "title": "बी.कॉम",
+      "summary": "वाणिज्य डिग्री: लेखा, वित्त, कराधान।"
+    },
+    "mr": {
+      "title": "बी.कॉम",
+      "summary": "वाणिज्य पदवी: लेखा, वित्त, करप्रणाली."
+    }
+  }
+}

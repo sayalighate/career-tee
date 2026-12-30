@@ -1,0 +1,23 @@
+{
+  "id": "civil-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Civil Engineer",
+      "summary": "Plans and builds roads, bridges and buildings.",
+      "subjects": [
+        "Structures",
+        "Surveying"
+      ]
+    },
+    "hi": {
+      "title": "सिविल इंजीनियर",
+      "summary": "सड़कें, पुल और इमारतें बनाता है।"
+    },
+    "mr": {
+      "title": "स्थापत्य अभियंता",
+      "summary": "रस्ते, पूल व इमारतींचे नियोजन व बांधकाम."
+    }
+  }
+}

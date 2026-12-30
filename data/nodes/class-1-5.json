@@ -1,0 +1,34 @@
+{
+  "id": "class-1-5",
+  "kind": "stage",
+  "next": [
+    "class-6-8"
+  ],
+  "duration": "5 years",
+  "links": [
+    {
+      "url": "https://ncert.nic.in/textbook.php",
+      "label": "NCERT textbooks"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Class 1-5 (Primary)",
+      "summary": "Foundation years: reading, writing, basic maths and curiosity about the world.",
+      "subjects": [
+        "Language",
+        "Maths",
+        "EVS",
+        "Art"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 1-5 (प्राथमिक)",
+      "summary": "बुनियाद के साल: पढ़ना, लिखना, बुनियादी गणित और दुनिया के बारे में जिज्ञासा।"
+    },
+    "mr": {
+      "title": "इयत्ता 1-5 (प्राथमिक)",
+      "summary": "पायाभूत वर्षे: वाचन, लेखन, मूलभूत गणित आणि जगाबद्दल कुतूहल।"
+    }
+  }
+}

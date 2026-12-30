@@ -1,0 +1,23 @@
+{
+  "id": "hobby-writing",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "journalist",
+    "ba"
+  ],
+  "text": {
+    "en": {
+      "title": "Reading & Writing",
+      "summary": "Stories, blogs, poems. Leads to media, law, civil services."
+    },
+    "hi": {
+      "title": "पढ़ना और लिखना",
+      "summary": "कहानी, ब्लॉग, कविता। मीडिया, कानून, सिविल सेवा की ओर।"
+    },
+    "mr": {
+      "title": "वाचन व लेखन",
+      "summary": "कथा, ब्लॉग, कविता. माध्यमे, कायदा, नागरी सेवेकडे नेते."
+    }
+  }
+}

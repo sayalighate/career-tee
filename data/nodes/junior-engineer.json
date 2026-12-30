@@ -1,0 +1,22 @@
+{
+  "id": "junior-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Junior Engineer (Govt)",
+      "summary": "Technical posts in railways, PWD and other departments.",
+      "subjects": [
+        "Core diploma subjects"
+      ]
+    },
+    "hi": {
+      "title": "जूनियर इंजीनियर (सरकारी)",
+      "summary": "रेलवे, PWD आदि विभागों में तकनीकी पद।"
+    },
+    "mr": {
+      "title": "कनिष्ठ अभियंता (शासकीय)",
+      "summary": "रेल्वे, PWD व इतर विभागांतील तांत्रिक पदे."
+    }
+  }
+}

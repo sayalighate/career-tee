@@ -1,0 +1,30 @@
+{
+  "id": "design-entrance",
+  "kind": "exam",
+  "next": [
+    "bdes"
+  ],
+  "related": [
+    "hobby-drawing"
+  ],
+  "duration": "Prepare 6-12 months",
+  "text": {
+    "en": {
+      "title": "Design entrance (NID / UCEED)",
+      "summary": "Entrance for design institutes.",
+      "subjects": [
+        "Drawing",
+        "Creativity",
+        "Aptitude"
+      ]
+    },
+    "hi": {
+      "title": "डिज़ाइन प्रवेश (NID / UCEED)",
+      "summary": "डिज़ाइन संस्थानों की प्रवेश परीक्षा।"
+    },
+    "mr": {
+      "title": "डिझाईन प्रवेश (NID / UCEED)",
+      "summary": "डिझाईन संस्थांची प्रवेश परीक्षा."
+    }
+  }
+}

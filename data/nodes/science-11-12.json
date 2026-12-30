@@ -1,0 +1,35 @@
+{
+  "id": "science-11-12",
+  "kind": "stage",
+  "next": [
+    "jee",
+    "neet",
+    "bsc",
+    "cuet",
+    "nda"
+  ],
+  "related": [
+    "hobby-coding"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "Class 11-12 Science",
+      "summary": "Physics, Chemistry with Maths (PCM) or Biology (PCB).",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Maths or Biology",
+        "English"
+      ]
+    },
+    "hi": {
+      "title": "कक्षा 11-12 विज्ञान",
+      "summary": "भौतिकी, रसायन के साथ गणित (PCM) या जीवविज्ञान (PCB)।"
+    },
+    "mr": {
+      "title": "इयत्ता 11-12 विज्ञान",
+      "summary": "भौतिकशास्त्र, रसायनशास्त्र आणि गणित (PCM) किंवा जीवशास्त्र (PCB)."
+    }
+  }
+}

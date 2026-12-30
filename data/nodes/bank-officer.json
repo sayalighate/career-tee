@@ -1,0 +1,25 @@
+{
+  "id": "bank-officer",
+  "kind": "job",
+  "next": [],
+  "links": [
+    {
+      "url": "https://www.ibps.in",
+      "label": "IBPS"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Bank Officer",
+      "summary": "Banking jobs via IBPS / SBI exams."
+    },
+    "hi": {
+      "title": "बैंक अधिकारी",
+      "summary": "IBPS / SBI परीक्षाओं से बैंकिंग नौकरियाँ।"
+    },
+    "mr": {
+      "title": "बँक अधिकारी",
+      "summary": "IBPS / SBI परीक्षांद्वारे बँकिंग नोकऱ्या."
+    }
+  }
+}

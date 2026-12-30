@@ -1,0 +1,19 @@
+{
+  "id": "dentist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Dentist",
+      "summary": "Treats teeth and oral health."
+    },
+    "hi": {
+      "title": "दंत चिकित्सक",
+      "summary": "दाँतों और मुँह के स्वास्थ्य का इलाज।"
+    },
+    "mr": {
+      "title": "दंतवैद्य",
+      "summary": "दात व मुखाच्या आरोग्याचे उपचार."
+    }
+  }
+}

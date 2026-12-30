@@ -1,0 +1,19 @@
+{
+  "id": "nurse",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Nurse",
+      "summary": "Patient care in hospitals and communities."
+    },
+    "hi": {
+      "title": "नर्स",
+      "summary": "अस्पताल और समुदाय में रोगी देखभाल।"
+    },
+    "mr": {
+      "title": "परिचारिका",
+      "summary": "रुग्णालय व समाजात रुग्णसेवा."
+    }
+  }
+}

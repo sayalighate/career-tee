@@ -1,0 +1,33 @@
+{
+  "id": "upsc",
+  "kind": "exam",
+  "next": [
+    "civil-servant"
+  ],
+  "duration": "Prepare 1-3 years after graduation",
+  "links": [
+    {
+      "url": "https://upsc.gov.in",
+      "label": "UPSC"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "UPSC Civil Services",
+      "summary": "Exam for IAS, IPS, IFS and other services. Any graduate can apply.",
+      "subjects": [
+        "General Studies",
+        "Optional subject",
+        "Essay"
+      ]
+    },
+    "hi": {
+      "title": "यूपीएससी सिविल सेवा",
+      "summary": "IAS, IPS, IFS आदि सेवाओं की परीक्षा। कोई भी स्नातक आवेदन कर सकता है।"
+    },
+    "mr": {
+      "title": "यूपीएससी नागरी सेवा",
+      "summary": "IAS, IPS, IFS इत्यादी सेवांसाठी परीक्षा. कोणताही पदवीधर अर्ज करू शकतो."
+    }
+  }
+}

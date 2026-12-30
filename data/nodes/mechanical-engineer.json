@@ -1,0 +1,23 @@
+{
+  "id": "mechanical-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Mechanical Engineer",
+      "summary": "Designs and maintains machines.",
+      "subjects": [
+        "Mechanics",
+        "CAD"
+      ]
+    },
+    "hi": {
+      "title": "मैकेनिकल इंजीनियर",
+      "summary": "मशीनों का डिज़ाइन और रखरखाव।"
+    },
+    "mr": {
+      "title": "यांत्रिकी अभियंता",
+      "summary": "यंत्रांचे आरेखन व देखभाल."
+    }
+  }
+}

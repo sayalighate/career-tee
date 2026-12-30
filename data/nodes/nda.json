@@ -1,0 +1,32 @@
+{
+  "id": "nda",
+  "kind": "exam",
+  "next": [
+    "defence-officer"
+  ],
+  "duration": "Apply after Class 12",
+  "links": [
+    {
+      "url": "https://upsc.gov.in",
+      "label": "UPSC"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "NDA",
+      "summary": "Entry to Army, Navy, Air Force as officer cadet.",
+      "subjects": [
+        "Maths",
+        "General Ability"
+      ]
+    },
+    "hi": {
+      "title": "एनडीए",
+      "summary": "सेना, नौसेना, वायुसेना में अधिकारी कैडेट के रूप में प्रवेश।"
+    },
+    "mr": {
+      "title": "एनडीए",
+      "summary": "लष्कर, नौदल, हवाईदलात अधिकारी कॅडेट म्हणून प्रवेश."
+    }
+  }
+}

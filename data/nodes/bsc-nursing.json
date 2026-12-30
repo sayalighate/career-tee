@@ -1,0 +1,26 @@
+{
+  "id": "bsc-nursing",
+  "kind": "course",
+  "next": [
+    "nurse"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "B.Sc Nursing",
+      "summary": "Nursing degree for hospital and community care.",
+      "subjects": [
+        "Anatomy",
+        "Nursing foundations"
+      ]
+    },
+    "hi": {
+      "title": "बी.एससी नर्सिंग",
+      "summary": "अस्पताल और सामुदायिक देखभाल के लिए नर्सिंग डिग्री।"
+    },
+    "mr": {
+      "title": "बी.एससी नर्सिंग",
+      "summary": "रुग्णालय व समाज आरोग्यासाठी परिचर्या पदवी."
+    }
+  }
+}

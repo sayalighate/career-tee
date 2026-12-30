@@ -1,0 +1,13 @@
+{
+  "id": "example-step",
+  "kind": "course",
+  "next": ["some-other-id"],
+  "related": [],
+  "duration": "3 years",
+  "links": [{ "url": "https://example.org", "label": "Official site" }],
+  "text": {
+    "en": { "title": "Example step", "summary": "One or two plain sentences.", "subjects": ["Subject 1"] },
+    "hi": { "title": "", "summary": "" },
+    "mr": { "title": "", "summary": "" }
+  }
+}

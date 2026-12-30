@@ -1,0 +1,27 @@
+{
+  "id": "higher-studies",
+  "kind": "course",
+  "next": [
+    "scientist",
+    "professor",
+    "manager"
+  ],
+  "duration": "2+ years",
+  "text": {
+    "en": {
+      "title": "Master's / MBA / PhD",
+      "summary": "Postgraduate study for specialization, research or teaching.",
+      "subjects": [
+        "Specialization subjects"
+      ]
+    },
+    "hi": {
+      "title": "मास्टर्स / MBA / पीएचडी",
+      "summary": "विशेषज्ञता, शोध या शिक्षण के लिए स्नातकोत्तर पढ़ाई।"
+    },
+    "mr": {
+      "title": "पदव्युत्तर / MBA / पीएचडी",
+      "summary": "विशेषज्ञता, संशोधन किंवा अध्यापनासाठी पदव्युत्तर शिक्षण."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bds",
+  "kind": "course",
+  "next": [
+    "dentist"
+  ],
+  "duration": "5 years",
+  "text": {
+    "en": {
+      "title": "BDS",
+      "summary": "Dental surgery degree.",
+      "subjects": [
+        "Dental anatomy",
+        "Oral surgery"
+      ]
+    },
+    "hi": {
+      "title": "बीडीएस",
+      "summary": "दंत शल्य चिकित्सा डिग्री।"
+    },
+    "mr": {
+      "title": "बीडीएस",
+      "summary": "दंतशल्यचिकित्सा पदवी."
+    }
+  }
+}

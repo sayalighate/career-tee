@@ -1,0 +1,35 @@
+{
+  "id": "neet",
+  "kind": "exam",
+  "next": [
+    "mbbs",
+    "bds",
+    "bsc-nursing"
+  ],
+  "duration": "Prepare 1-2 years",
+  "links": [
+    {
+      "url": "https://neet.nta.nic.in",
+      "label": "NEET (NTA)"
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "NEET-UG",
+      "summary": "Entrance exam for MBBS, BDS, AYUSH and allied medical courses.",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ]
+    },
+    "hi": {
+      "title": "नीट-यूजी",
+      "summary": "MBBS, BDS, आयुष और संबद्ध चिकित्सा पाठ्यक्रमों की प्रवेश परीक्षा।"
+    },
+    "mr": {
+      "title": "नीट-यूजी",
+      "summary": "MBBS, BDS, आयुष व संबंधित वैद्यकीय अभ्यासक्रमांची प्रवेश परीक्षा."
+    }
+  }
+}
