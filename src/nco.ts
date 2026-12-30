@@ -1,4 +1,4 @@
-﻿import nco from '../data/nco.json';
+import nco from '../data/nco.json';
 import type { NodeData } from './types';
 
 interface Family { t: string; g: string; gt: string; d: string; f: string[] }
@@ -11,6 +11,12 @@ const data = nco as unknown as {
 };
 
 export const NCO_SOURCE = data.source;
+
+type Tr = Record<string, { hi?: string; mr?: string }>;
+const trFiles = import.meta.glob('../data/nco-i18n/*.json', { eager: true, import: 'default' }) as Record<string, Tr>;
+/** Hindi/Marathi titles keyed by NCO code ("1111.0100") or "F" + family id ("F1111"). */
+export const ncoTr: Tr = Object.assign({}, ...Object.values(trFiles));
+const loc = (key: string) => ({ hi: ncoTr[key]?.hi ? { title: ncoTr[key].hi } : {}, mr: ncoTr[key]?.mr ? { title: ncoTr[key].mr } : {} });
 export const ncoFamilyId = (fid: string) => `nco-f-${fid}`;
 export const ncoOccId = (code: string) => `nco-${code.replace('.', '-')}`;
 
@@ -54,8 +60,8 @@ export function ncoNodes(): { nodes: NodeData[]; fieldEdges: Map<string, string[
       id: ncoOccId(code), kind: 'job', next: [],
       text: {
         en: { title, summary: `NCO-2015 code ${code}.` },
-        hi: { summary: `NCO-2015 कोड ${code}।` },
-        mr: { summary: `NCO-2015 कोड ${code}.` },
+        hi: { ...loc(code).hi, summary: `NCO-2015 कोड ${code}।` },
+        mr: { ...loc(code).mr, summary: `NCO-2015 कोड ${code}.` },
       },
     });
   }
@@ -71,10 +77,12 @@ export function ncoNodes(): { nodes: NodeData[]; fieldEdges: Map<string, string[
           tips: `Typical education: ${LEVEL.en[lv] ?? ''} (broad guide based on ISCO-08 skill levels)`,
         },
         hi: {
+          ...loc('F' + fid).hi,
           summary: `पेशा समूह ${fid} ("${f.gt}")। श्रेणी: ${DIV.hi[f.d] ?? ''}।`,
           tips: `सामान्य शिक्षा: ${LEVEL.hi[lv] ?? ''} (ISCO-08 कौशल स्तर पर आधारित मोटा अनुमान)`,
         },
         mr: {
+          ...loc('F' + fid).mr,
           summary: `व्यवसाय गट ${fid} ("${f.gt}"). विभाग: ${DIV.mr[f.d] ?? ''}.`,
           tips: `सामान्य शिक्षण: ${LEVEL.mr[lv] ?? ''} (ISCO-08 कौशल्य स्तरावर आधारित ढोबळ अंदाज)`,
         },

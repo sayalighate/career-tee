@@ -6,6 +6,7 @@ import { childrenOf, parentsOf, relatedOf, reachableFrom, search, textOf } from 
 import { LANGS, t } from './i18n';
 import { REPO_URL } from './issue';
 import { Suggest } from './Suggest';
+import { Tree } from './Tree';
 import { load, save, toggleDone, markVisited, type Progress } from './store';
 
 
@@ -36,6 +37,7 @@ export function App() {
       <header>
         <a class="brand" href="#/">🌳 {tr('app_title')}</a>
         <nav>
+          <a href="#/tree">{tr('tree')}</a>
           <a href="#/explore">{tr('explore')}</a>
           <a href="#/path">{tr('my_path')}{p.done.length ? ` (${p.done.length})` : ''}</a>
           <select aria-label={tr('language')} value={lang} onChange={(e) => upd((x) => ({ ...x, lang: (e.target as HTMLSelectElement).value }))}>
@@ -44,7 +46,7 @@ export function App() {
         </nav>
       </header>
       <main>
-        {route === 'n' ? <NodePage id={arg} {...ctx} /> : route === 'path' ? <PathPage {...ctx} /> : route === 'explore' ? <Explore {...ctx} /> : route === 'suggest' ? <Suggest id={arg} {...ctx} /> : <Home {...ctx} />}
+        {route === 'n' ? <NodePage id={arg} {...ctx} /> : route === 'path' ? <PathPage {...ctx} /> : route === 'explore' ? <Explore {...ctx} /> : route === 'suggest' ? <Suggest id={arg} {...ctx} /> : route === 'tree' ? <Tree id={arg} {...ctx} /> : <Home {...ctx} />}
       </main>
       <footer>
         <p>{tr('source_nco')} (<a href="https://www.ncs.gov.in" target="_blank" rel="noopener noreferrer">ncs.gov.in</a>)</p><a href={'#/suggest' + (route === 'n' && graph.has(arg) ? '/' + arg : '')}>{tr('suggest')}</a> · <a href={REPO_URL} target="_blank" rel="noopener noreferrer">{tr('contribute')}</a></footer>
@@ -143,7 +145,7 @@ function NodePage({ id, ...c }: { id: string } & Ctx) {
       {!!rel.length && <><h2>{c.tr('related')}</h2><List nodes={rel} c={c} /></>}
       <h2>{c.tr('from')}</h2>
       {from.length ? <List nodes={from} c={c} /> : <p class="muted">{c.tr('no_parent')}</p>}
-      <p><a class="btn" href={'#/suggest/' + id}>{c.tr('suggest')}</a></p>
+      <p><a class="btn" href={'#/suggest/' + id}>{c.tr('suggest')}</a> <a class="btn" href={'#/tree/' + id}>{c.tr('view_tree')}</a></p>
       {!!n.links?.length && <><h2>{c.tr('links')}</h2><ul class="links">{n.links.map((l) => <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></li>)}</ul></>}
     </article>
   );

@@ -59,5 +59,9 @@
   "err_name": "Please enter the name of the new step.",
   "kind_family": "Job family",
   "show_more": "Show more ({n})",
-  "source_nco": "Occupation list: NCO-2015, Ministry of Labour & Employment, Govt of India"
+  "source_nco": "Occupation list: NCO-2015, Ministry of Labour & Employment, Govt of India",
+  "tree": "Career tree",
+  "tree_help": "Tap ▸ to open a branch. Tap a name to read about it.",
+  "tree_from_start": "Show full tree from Class 1",
+  "view_tree": "See this in the tree"
 }
