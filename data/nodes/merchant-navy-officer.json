@@ -1,0 +1,17 @@
+{
+  "id": "merchant-navy-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Merchant Navy Officer",
+      "summary": "Navigates cargo ships."
+    },
+    "hi": {
+      "title": "मर्चेंट नेवी अधिकारी"
+    },
+    "mr": {
+      "title": "मर्चंट नेव्ही अधिकारी"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "yoga-instructor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Yoga Instructor",
+      "summary": "Teaches yoga."
+    },
+    "hi": {
+      "title": "योग प्रशिक्षक"
+    },
+    "mr": {
+      "title": "योग प्रशिक्षक"
+    }
+  }
+}

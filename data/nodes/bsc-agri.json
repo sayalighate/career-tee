@@ -1,0 +1,22 @@
+{
+  "id": "bsc-agri",
+  "kind": "course",
+  "next": [
+    "agri-officer",
+    "farmer-entrepreneur",
+    "horticulturist"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "B.Sc Agriculture",
+      "summary": "Agriculture degree."
+    },
+    "hi": {
+      "title": "बी.एससी कृषि"
+    },
+    "mr": {
+      "title": "बी.एससी कृषी"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hobby-dance",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "dancer"
+  ],
+  "text": {
+    "en": {
+      "title": "Dance",
+      "summary": "Classical, folk or modern dance."
+    },
+    "hi": {
+      "title": "नृत्य"
+    },
+    "mr": {
+      "title": "नृत्य"
+    }
+  }
+}

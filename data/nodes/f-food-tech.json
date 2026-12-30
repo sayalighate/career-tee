@@ -1,0 +1,24 @@
+{
+  "id": "f-food-tech",
+  "kind": "field",
+  "next": [
+    "food-technologist",
+    "btech",
+    "bsc"
+  ],
+  "text": {
+    "en": {
+      "title": "Food Technology",
+      "summary": "Food processing, safety and packaging."
+    },
+    "hi": {
+      "title": "खाद्य प्रौद्योगिकी"
+    },
+    "mr": {
+      "title": "अन्नतंत्रज्ञान"
+    }
+  },
+  "related": [
+    "hobby-cooking"
+  ]
+}

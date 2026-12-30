@@ -1,0 +1,21 @@
+{
+  "id": "f-pharmacy",
+  "kind": "field",
+  "next": [
+    "dpharm",
+    "bpharm",
+    "pharmacist"
+  ],
+  "text": {
+    "en": {
+      "title": "Pharmacy",
+      "summary": "Medicines: making, testing and dispensing."
+    },
+    "hi": {
+      "title": "फार्मेसी"
+    },
+    "mr": {
+      "title": "औषधनिर्माणशास्त्र (फार्मसी)"
+    }
+  }
+}

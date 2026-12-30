@@ -2,7 +2,10 @@
   "id": "bdes",
   "kind": "course",
   "next": [
-    "designer"
+    "designer",
+    "fashion-designer",
+    "animator",
+    "interior-designer"
   ],
   "related": [
     "hobby-drawing"

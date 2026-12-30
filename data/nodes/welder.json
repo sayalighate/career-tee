@@ -1,0 +1,17 @@
+{
+  "id": "welder",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Welder / Fabricator",
+      "summary": "Metal joining and fabrication."
+    },
+    "hi": {
+      "title": "वेल्डर / फैब्रिकेटर"
+    },
+    "mr": {
+      "title": "वेल्डर / फॅब्रिकेटर"
+    }
+  }
+}

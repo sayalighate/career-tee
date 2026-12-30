@@ -1,0 +1,17 @@
+{
+  "id": "ngo-professional",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "NGO / Development Professional",
+      "summary": "Programmes for social change."
+    },
+    "hi": {
+      "title": "एनजीओ / विकास पेशेवर"
+    },
+    "mr": {
+      "title": "एनजीओ / विकास व्यावसायिक"
+    }
+  }
+}

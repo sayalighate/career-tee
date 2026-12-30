@@ -1,0 +1,17 @@
+{
+  "id": "translator",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Translator",
+      "summary": "Written translation."
+    },
+    "hi": {
+      "title": "अनुवादक"
+    },
+    "mr": {
+      "title": "अनुवादक"
+    }
+  }
+}

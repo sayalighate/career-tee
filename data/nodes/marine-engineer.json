@@ -1,0 +1,17 @@
+{
+  "id": "marine-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Marine Engineer",
+      "summary": "Ship engines and systems."
+    },
+    "hi": {
+      "title": "मरीन इंजीनियर"
+    },
+    "mr": {
+      "title": "सागरी अभियंता"
+    }
+  }
+}

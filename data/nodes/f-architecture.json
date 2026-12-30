@@ -1,0 +1,25 @@
+{
+  "id": "f-architecture",
+  "kind": "field",
+  "next": [
+    "nata-exam",
+    "barch",
+    "architect",
+    "interior-designer"
+  ],
+  "text": {
+    "en": {
+      "title": "Architecture & Planning",
+      "summary": "Design of buildings and cities."
+    },
+    "hi": {
+      "title": "वास्तुकला और नियोजन"
+    },
+    "mr": {
+      "title": "वास्तुकला व नियोजन"
+    }
+  },
+  "related": [
+    "hobby-drawing"
+  ]
+}

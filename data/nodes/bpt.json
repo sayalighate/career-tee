@@ -1,0 +1,20 @@
+{
+  "id": "bpt",
+  "kind": "course",
+  "next": [
+    "physiotherapist"
+  ],
+  "duration": "4.5 years",
+  "text": {
+    "en": {
+      "title": "BPT (Physiotherapy)",
+      "summary": "Physiotherapy degree."
+    },
+    "hi": {
+      "title": "बीपीटी (फिजियोथेरेपी)"
+    },
+    "mr": {
+      "title": "बीपीटी (फिजिओथेरपी)"
+    }
+  }
+}

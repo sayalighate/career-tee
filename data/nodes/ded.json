@@ -1,0 +1,20 @@
+{
+  "id": "ded",
+  "kind": "course",
+  "next": [
+    "teacher"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "D.El.Ed / D.Ed",
+      "summary": "Teaching diploma for primary schools."
+    },
+    "hi": {
+      "title": "डी.एल.एड / डी.एड"
+    },
+    "mr": {
+      "title": "डी.एल.एड / डी.एड"
+    }
+  }
+}

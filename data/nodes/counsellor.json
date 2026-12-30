@@ -1,0 +1,17 @@
+{
+  "id": "counsellor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Counsellor",
+      "summary": "School, career and mental-health counselling."
+    },
+    "hi": {
+      "title": "परामर्शदाता"
+    },
+    "mr": {
+      "title": "समुपदेशक"
+    }
+  }
+}

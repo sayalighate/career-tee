@@ -1,0 +1,20 @@
+{
+  "id": "nata-exam",
+  "kind": "exam",
+  "next": [
+    "barch"
+  ],
+  "duration": "Prepare 6 months",
+  "text": {
+    "en": {
+      "title": "NATA",
+      "summary": "Aptitude test for architecture."
+    },
+    "hi": {
+      "title": "नाटा (NATA)"
+    },
+    "mr": {
+      "title": "नाटा (NATA)"
+    }
+  }
+}

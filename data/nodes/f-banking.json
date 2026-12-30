@@ -1,0 +1,21 @@
+{
+  "id": "f-banking",
+  "kind": "field",
+  "next": [
+    "ibps-exam",
+    "bank-officer",
+    "bcom"
+  ],
+  "text": {
+    "en": {
+      "title": "Banking",
+      "summary": "Public and private sector banks."
+    },
+    "hi": {
+      "title": "बैंकिंग"
+    },
+    "mr": {
+      "title": "बँकिंग"
+    }
+  }
+}

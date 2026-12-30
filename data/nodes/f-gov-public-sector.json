@@ -1,0 +1,24 @@
+{
+  "id": "f-gov-public-sector",
+  "kind": "field",
+  "next": [
+    "ssc-exam",
+    "rrb-exam",
+    "ibps-exam",
+    "gate-exam",
+    "state-psc",
+    "government-clerk"
+  ],
+  "text": {
+    "en": {
+      "title": "Government & Public Sector Jobs",
+      "summary": "Exams for SSC, railways, banks, PSUs and state services."
+    },
+    "hi": {
+      "title": "सरकारी और सार्वजनिक क्षेत्र की नौकरियाँ"
+    },
+    "mr": {
+      "title": "शासकीय व सार्वजनिक क्षेत्रातील नोकऱ्या"
+    }
+  }
+}

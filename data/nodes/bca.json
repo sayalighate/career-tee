@@ -1,0 +1,22 @@
+{
+  "id": "bca",
+  "kind": "course",
+  "next": [
+    "mca",
+    "software-engineer",
+    "web-developer"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "BCA",
+      "summary": "Computer applications degree."
+    },
+    "hi": {
+      "title": "बीसीए"
+    },
+    "mr": {
+      "title": "बीसीए"
+    }
+  }
+}

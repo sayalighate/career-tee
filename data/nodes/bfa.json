@@ -1,0 +1,20 @@
+{
+  "id": "bfa",
+  "kind": "course",
+  "next": [
+    "artist"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "BFA",
+      "summary": "Fine arts degree."
+    },
+    "hi": {
+      "title": "बीएफए"
+    },
+    "mr": {
+      "title": "बीएफए"
+    }
+  }
+}

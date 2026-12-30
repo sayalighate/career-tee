@@ -1,0 +1,17 @@
+{
+  "id": "auto-mechanic",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Automobile Mechanic",
+      "summary": "Repairs vehicles."
+    },
+    "hi": {
+      "title": "ऑटो मैकेनिक"
+    },
+    "mr": {
+      "title": "ऑटो मेकॅनिक"
+    }
+  }
+}

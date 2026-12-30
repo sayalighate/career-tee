@@ -1,0 +1,21 @@
+{
+  "id": "bsc-mlt",
+  "kind": "course",
+  "next": [
+    "lab-technician",
+    "radiology-technician"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.Sc MLT / Radiology",
+      "summary": "Medical lab and imaging technology."
+    },
+    "hi": {
+      "title": "बी.एससी एमएलटी / रेडियोलॉजी"
+    },
+    "mr": {
+      "title": "बी.एससी एमएलटी / रेडिओलॉजी"
+    }
+  }
+}

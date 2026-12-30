@@ -1,0 +1,17 @@
+{
+  "id": "insurance-advisor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Insurance Advisor",
+      "summary": "Sells and services insurance."
+    },
+    "hi": {
+      "title": "बीमा सलाहकार"
+    },
+    "mr": {
+      "title": "विमा सल्लागार"
+    }
+  }
+}

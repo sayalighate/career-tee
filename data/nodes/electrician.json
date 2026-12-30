@@ -1,0 +1,17 @@
+{
+  "id": "electrician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Electrician",
+      "summary": "Wiring and repairs."
+    },
+    "hi": {
+      "title": "इलेक्ट्रीशियन"
+    },
+    "mr": {
+      "title": "विद्युत तंत्री (इलेक्ट्रिशियन)"
+    }
+  }
+}

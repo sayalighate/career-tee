@@ -1,0 +1,17 @@
+{
+  "id": "electronics-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Electronics Engineer",
+      "summary": "Circuits and devices."
+    },
+    "hi": {
+      "title": "इलेक्ट्रॉनिक्स इंजीनियर"
+    },
+    "mr": {
+      "title": "इलेक्ट्रॉनिक्स अभियंता"
+    }
+  }
+}

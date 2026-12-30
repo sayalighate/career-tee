@@ -1,0 +1,21 @@
+{
+  "id": "f-space",
+  "kind": "field",
+  "next": [
+    "isro-scientist",
+    "aerospace-engineer",
+    "btech"
+  ],
+  "text": {
+    "en": {
+      "title": "Space & Aerospace",
+      "summary": "ISRO, satellites, aircraft design."
+    },
+    "hi": {
+      "title": "अंतरिक्ष और एयरोस्पेस"
+    },
+    "mr": {
+      "title": "अवकाश व एरोस्पेस"
+    }
+  }
+}

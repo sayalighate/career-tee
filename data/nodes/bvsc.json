@@ -1,0 +1,20 @@
+{
+  "id": "bvsc",
+  "kind": "course",
+  "next": [
+    "veterinarian"
+  ],
+  "duration": "5 years",
+  "text": {
+    "en": {
+      "title": "B.V.Sc & A.H.",
+      "summary": "Veterinary degree."
+    },
+    "hi": {
+      "title": "बी.वी.एससी और ए.एच."
+    },
+    "mr": {
+      "title": "बी.व्ही.एससी व ए.एच."
+    }
+  }
+}

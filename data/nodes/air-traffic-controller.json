@@ -1,0 +1,17 @@
+{
+  "id": "air-traffic-controller",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Air Traffic Controller",
+      "summary": "Guides aircraft (AAI exam)."
+    },
+    "hi": {
+      "title": "हवाई यातायात नियंत्रक"
+    },
+    "mr": {
+      "title": "हवाई वाहतूक नियंत्रक"
+    }
+  }
+}

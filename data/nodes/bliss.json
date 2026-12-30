@@ -1,0 +1,20 @@
+{
+  "id": "bliss",
+  "kind": "course",
+  "next": [
+    "librarian"
+  ],
+  "duration": "1 year",
+  "text": {
+    "en": {
+      "title": "B.Lib.I.Sc",
+      "summary": "Library science degree."
+    },
+    "hi": {
+      "title": "बी.लिब.आई.एससी"
+    },
+    "mr": {
+      "title": "बी.लिब.आय.एससी"
+    }
+  }
+}

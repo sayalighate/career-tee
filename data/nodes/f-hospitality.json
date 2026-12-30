@@ -1,0 +1,26 @@
+{
+  "id": "f-hospitality",
+  "kind": "field",
+  "next": [
+    "bhm",
+    "chef",
+    "hotel-manager",
+    "tour-guide",
+    "cabin-crew"
+  ],
+  "text": {
+    "en": {
+      "title": "Hospitality & Tourism",
+      "summary": "Hotels, restaurants, travel and tourism."
+    },
+    "hi": {
+      "title": "आतिथ्य और पर्यटन"
+    },
+    "mr": {
+      "title": "आतिथ्य व पर्यटन"
+    }
+  },
+  "related": [
+    "hobby-cooking"
+  ]
+}

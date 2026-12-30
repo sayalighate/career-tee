@@ -4,7 +4,11 @@
   "next": [
     "scientist",
     "teacher",
-    "higher-studies"
+    "higher-studies",
+    "bsc-biotech",
+    "csir-net",
+    "data-scientist",
+    "environmental-scientist"
   ],
   "duration": "3 years",
   "text": {

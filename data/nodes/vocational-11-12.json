@@ -1,0 +1,25 @@
+{
+  "id": "vocational-11-12",
+  "kind": "stage",
+  "next": [
+    "f-skilled-trades",
+    "f-beauty-wellness",
+    "f-hospitality",
+    "f-agriculture",
+    "f-it",
+    "f-construction"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "Class 11-12 Vocational",
+      "summary": "Job-oriented subjects like IT, retail, agriculture, healthcare and beauty along with school subjects."
+    },
+    "hi": {
+      "title": "कक्षा 11-12 व्यावसायिक"
+    },
+    "mr": {
+      "title": "इयत्ता 11-12 व्यावसायिक"
+    }
+  }
+}

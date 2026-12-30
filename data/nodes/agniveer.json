@@ -1,0 +1,20 @@
+{
+  "id": "agniveer",
+  "kind": "course",
+  "next": [
+    "defence-officer"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "Agniveer (Agnipath)",
+      "summary": "Soldier entry after Class 10/12."
+    },
+    "hi": {
+      "title": "अग्निवीर (अग्निपथ)"
+    },
+    "mr": {
+      "title": "अग्निवीर (अग्निपथ)"
+    }
+  }
+}

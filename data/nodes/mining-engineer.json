@@ -1,0 +1,17 @@
+{
+  "id": "mining-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Mining Engineer",
+      "summary": "Planning and running mines."
+    },
+    "hi": {
+      "title": "खनन इंजीनियर"
+    },
+    "mr": {
+      "title": "खनन अभियंता"
+    }
+  }
+}

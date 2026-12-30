@@ -1,0 +1,28 @@
+{
+  "id": "f-media",
+  "kind": "field",
+  "next": [
+    "ba-jmc",
+    "journalist",
+    "film-maker",
+    "photographer",
+    "radio-jockey",
+    "content-creator"
+  ],
+  "text": {
+    "en": {
+      "title": "Media, Film & Journalism",
+      "summary": "News, films, radio and digital media."
+    },
+    "hi": {
+      "title": "मीडिया, फिल्म और पत्रकारिता"
+    },
+    "mr": {
+      "title": "माध्यमे, चित्रपट व पत्रकारिता"
+    }
+  },
+  "related": [
+    "hobby-writing",
+    "hobby-photography"
+  ]
+}

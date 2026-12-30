@@ -1,0 +1,17 @@
+{
+  "id": "beautician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Beautician / Hair Stylist",
+      "summary": "Salon services and own parlour."
+    },
+    "hi": {
+      "title": "ब्यूटीशियन / हेयर स्टाइलिस्ट"
+    },
+    "mr": {
+      "title": "ब्युटिशियन / हेअर स्टायलिस्ट"
+    }
+  }
+}

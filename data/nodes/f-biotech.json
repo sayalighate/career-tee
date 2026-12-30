@@ -1,0 +1,21 @@
+{
+  "id": "f-biotech",
+  "kind": "field",
+  "next": [
+    "bsc-biotech",
+    "biotechnologist",
+    "bsc"
+  ],
+  "text": {
+    "en": {
+      "title": "Biotechnology",
+      "summary": "Life sciences applied to medicine, food and farming."
+    },
+    "hi": {
+      "title": "जैव प्रौद्योगिकी"
+    },
+    "mr": {
+      "title": "जैवतंत्रज्ञान"
+    }
+  }
+}

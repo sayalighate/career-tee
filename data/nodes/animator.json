@@ -1,0 +1,17 @@
+{
+  "id": "animator",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Animator / VFX Artist",
+      "summary": "Animation and visual effects."
+    },
+    "hi": {
+      "title": "एनिमेटर / वीएफएक्स कलाकार"
+    },
+    "mr": {
+      "title": "अॅनिमेटर / व्हीएफएक्स कलाकार"
+    }
+  }
+}

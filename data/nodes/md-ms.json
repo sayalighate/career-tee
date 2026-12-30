@@ -1,0 +1,20 @@
+{
+  "id": "md-ms",
+  "kind": "course",
+  "next": [
+    "doctor"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "MD / MS (Specialisation)",
+      "summary": "Specialist doctor degree after MBBS via NEET-PG."
+    },
+    "hi": {
+      "title": "एमडी / एमएस (विशेषज्ञता)"
+    },
+    "mr": {
+      "title": "एमडी / एमएस (विशेषज्ञता)"
+    }
+  }
+}

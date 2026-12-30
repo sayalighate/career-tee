@@ -1,0 +1,21 @@
+{
+  "id": "f-economics",
+  "kind": "field",
+  "next": [
+    "ba",
+    "economist",
+    "statistician"
+  ],
+  "text": {
+    "en": {
+      "title": "Economics & Statistics",
+      "summary": "Study of money, markets and data."
+    },
+    "hi": {
+      "title": "अर्थशास्त्र और सांख्यिकी"
+    },
+    "mr": {
+      "title": "अर्थशास्त्र व सांख्यिकी"
+    }
+  }
+}

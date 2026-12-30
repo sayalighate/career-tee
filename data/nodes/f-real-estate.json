@@ -1,0 +1,21 @@
+{
+  "id": "f-real-estate",
+  "kind": "field",
+  "next": [
+    "real-estate-professional",
+    "surveyor",
+    "civil-engineer"
+  ],
+  "text": {
+    "en": {
+      "title": "Real Estate & Surveying",
+      "summary": "Property, land records and valuation."
+    },
+    "hi": {
+      "title": "रियल एस्टेट और सर्वेक्षण"
+    },
+    "mr": {
+      "title": "स्थावर मालमत्ता व सर्वेक्षण"
+    }
+  }
+}

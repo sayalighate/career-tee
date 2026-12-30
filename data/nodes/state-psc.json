@@ -1,0 +1,20 @@
+{
+  "id": "state-psc",
+  "kind": "exam",
+  "next": [
+    "civil-servant"
+  ],
+  "duration": "Prepare 1-2 years",
+  "text": {
+    "en": {
+      "title": "State PSC (MPSC, UPPSC...)",
+      "summary": "State administrative and police services."
+    },
+    "hi": {
+      "title": "राज्य लोक सेवा आयोग (MPSC, UPPSC...)"
+    },
+    "mr": {
+      "title": "राज्य लोकसेवा आयोग (MPSC, UPPSC...)"
+    }
+  }
+}

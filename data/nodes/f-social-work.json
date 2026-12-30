@@ -1,0 +1,24 @@
+{
+  "id": "f-social-work",
+  "kind": "field",
+  "next": [
+    "bsw",
+    "social-worker",
+    "ngo-professional"
+  ],
+  "text": {
+    "en": {
+      "title": "Social Work & NGOs",
+      "summary": "Working with communities and non-profits."
+    },
+    "hi": {
+      "title": "समाज कार्य और एनजीओ"
+    },
+    "mr": {
+      "title": "समाजकार्य व एनजीओ"
+    }
+  },
+  "related": [
+    "hobby-social"
+  ]
+}

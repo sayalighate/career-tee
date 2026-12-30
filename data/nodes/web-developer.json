@@ -1,0 +1,17 @@
+{
+  "id": "web-developer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Web / App Developer",
+      "summary": "Websites and mobile apps."
+    },
+    "hi": {
+      "title": "वेब / ऐप डेवलपर"
+    },
+    "mr": {
+      "title": "वेब / अॅप डेव्हलपर"
+    }
+  }
+}

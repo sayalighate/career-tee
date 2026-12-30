@@ -1,0 +1,17 @@
+{
+  "id": "radio-jockey",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Radio Jockey / Anchor",
+      "summary": "Radio and TV hosting."
+    },
+    "hi": {
+      "title": "रेडियो जॉकी / एंकर"
+    },
+    "mr": {
+      "title": "रेडिओ जॉकी / निवेदक"
+    }
+  }
+}

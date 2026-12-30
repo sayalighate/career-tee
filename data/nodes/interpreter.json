@@ -1,0 +1,17 @@
+{
+  "id": "interpreter",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Interpreter",
+      "summary": "Spoken translation."
+    },
+    "hi": {
+      "title": "दुभाषिया"
+    },
+    "mr": {
+      "title": "दुभाषी"
+    }
+  }
+}

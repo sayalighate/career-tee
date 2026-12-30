@@ -1,0 +1,17 @@
+{
+  "id": "economist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Economist",
+      "summary": "Policy and market analysis."
+    },
+    "hi": {
+      "title": "अर्थशास्त्री"
+    },
+    "mr": {
+      "title": "अर्थशास्त्रज्ञ"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "f-science-research",
+  "kind": "field",
+  "next": [
+    "bsc",
+    "csir-net",
+    "higher-studies",
+    "scientist",
+    "professor",
+    "isro-scientist",
+    "statistician"
+  ],
+  "text": {
+    "en": {
+      "title": "Science & Research",
+      "summary": "Pure sciences, research labs and teaching."
+    },
+    "hi": {
+      "title": "विज्ञान और शोध"
+    },
+    "mr": {
+      "title": "विज्ञान व संशोधन"
+    }
+  }
+}

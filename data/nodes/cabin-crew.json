@@ -1,0 +1,17 @@
+{
+  "id": "cabin-crew",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Cabin Crew",
+      "summary": "In-flight service and safety."
+    },
+    "hi": {
+      "title": "केबिन क्रू"
+    },
+    "mr": {
+      "title": "केबिन क्रू"
+    }
+  }
+}

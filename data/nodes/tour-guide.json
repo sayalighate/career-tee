@@ -1,0 +1,17 @@
+{
+  "id": "tour-guide",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Tour Guide / Travel Planner",
+      "summary": "Guides travellers."
+    },
+    "hi": {
+      "title": "टूर गाइड / ट्रैवल प्लानर"
+    },
+    "mr": {
+      "title": "पर्यटन मार्गदर्शक"
+    }
+  }
+}

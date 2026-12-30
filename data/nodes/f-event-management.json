@@ -1,0 +1,19 @@
+{
+  "id": "f-event-management",
+  "kind": "field",
+  "next": [
+    "event-manager"
+  ],
+  "text": {
+    "en": {
+      "title": "Event Management",
+      "summary": "Weddings, concerts and corporate events."
+    },
+    "hi": {
+      "title": "इवेंट मैनेजमेंट"
+    },
+    "mr": {
+      "title": "इव्हेंट मॅनेजमेंट"
+    }
+  }
+}

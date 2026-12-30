@@ -1,0 +1,20 @@
+{
+  "id": "net-exam",
+  "kind": "exam",
+  "next": [
+    "professor"
+  ],
+  "duration": "Prepare 1 year",
+  "text": {
+    "en": {
+      "title": "UGC NET",
+      "summary": "Eligibility for assistant professor and JRF."
+    },
+    "hi": {
+      "title": "यूजीसी नेट"
+    },
+    "mr": {
+      "title": "यूजीसी नेट"
+    }
+  }
+}

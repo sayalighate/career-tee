@@ -1,0 +1,23 @@
+{
+  "id": "mba",
+  "kind": "course",
+  "next": [
+    "manager",
+    "hr-manager",
+    "marketing-manager",
+    "financial-analyst"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "MBA / PGDM",
+      "summary": "Postgraduate management degree."
+    },
+    "hi": {
+      "title": "एमबीए / पीजीडीएम"
+    },
+    "mr": {
+      "title": "एमबीए / पीजीडीएम"
+    }
+  }
+}

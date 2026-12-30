@@ -1,0 +1,17 @@
+{
+  "id": "ayush-doctor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "AYUSH Doctor",
+      "summary": "Practises Ayurveda, Homeopathy, Unani or Naturopathy."
+    },
+    "hi": {
+      "title": "आयुष चिकित्सक"
+    },
+    "mr": {
+      "title": "आयुष वैद्य"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hobby-social",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "social-worker"
+  ],
+  "text": {
+    "en": {
+      "title": "Helping Others / Volunteering",
+      "summary": "Leads to social work, civil services, teaching."
+    },
+    "hi": {
+      "title": "दूसरों की मदद / स्वयंसेवा"
+    },
+    "mr": {
+      "title": "इतरांना मदत / स्वयंसेवा"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "radiology-technician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Radiology Technician",
+      "summary": "X-ray, CT and MRI imaging."
+    },
+    "hi": {
+      "title": "रेडियोलॉजी तकनीशियन"
+    },
+    "mr": {
+      "title": "रेडिओलॉजी तंत्रज्ञ"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "f-performing-arts",
+  "kind": "field",
+  "next": [
+    "musician",
+    "dancer",
+    "actor"
+  ],
+  "text": {
+    "en": {
+      "title": "Performing Arts (Music, Dance, Theatre)",
+      "summary": "Stage, screen and music careers."
+    },
+    "hi": {
+      "title": "प्रदर्शन कला (संगीत, नृत्य, रंगमंच)"
+    },
+    "mr": {
+      "title": "सादरीकरण कला (संगीत, नृत्य, रंगभूमी)"
+    }
+  },
+  "related": [
+    "hobby-music",
+    "hobby-dance"
+  ]
+}

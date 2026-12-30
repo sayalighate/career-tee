@@ -1,0 +1,17 @@
+{
+  "id": "ai-ml-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "AI / ML Engineer",
+      "summary": "Builds machine learning systems."
+    },
+    "hi": {
+      "title": "एआई / एमएल इंजीनियर"
+    },
+    "mr": {
+      "title": "एआय / एमएल अभियंता"
+    }
+  }
+}

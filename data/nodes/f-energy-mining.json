@@ -1,0 +1,22 @@
+{
+  "id": "f-energy-mining",
+  "kind": "field",
+  "next": [
+    "mining-engineer",
+    "petroleum-engineer",
+    "electrical-engineer",
+    "solar-technician"
+  ],
+  "text": {
+    "en": {
+      "title": "Energy & Mining",
+      "summary": "Power, oil, gas, solar and mines."
+    },
+    "hi": {
+      "title": "ऊर्जा और खनन"
+    },
+    "mr": {
+      "title": "ऊर्जा व खनन"
+    }
+  }
+}

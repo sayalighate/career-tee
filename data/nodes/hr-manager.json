@@ -1,0 +1,17 @@
+{
+  "id": "hr-manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "HR Manager",
+      "summary": "Hiring and people management."
+    },
+    "hi": {
+      "title": "एचआर मैनेजर"
+    },
+    "mr": {
+      "title": "एचआर व्यवस्थापक"
+    }
+  }
+}

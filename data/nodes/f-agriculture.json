@@ -1,0 +1,29 @@
+{
+  "id": "f-agriculture",
+  "kind": "field",
+  "next": [
+    "bsc-agri",
+    "agri-officer",
+    "farmer-entrepreneur",
+    "horticulturist",
+    "dairy-technologist",
+    "fisheries-officer",
+    "forest-officer",
+    "food-technologist"
+  ],
+  "text": {
+    "en": {
+      "title": "Agriculture & Allied",
+      "summary": "Crops, horticulture, dairy, fisheries, forestry and farm business."
+    },
+    "hi": {
+      "title": "कृषि और संबद्ध क्षेत्र"
+    },
+    "mr": {
+      "title": "कृषी व संलग्न क्षेत्रे"
+    }
+  },
+  "related": [
+    "hobby-gardening"
+  ]
+}

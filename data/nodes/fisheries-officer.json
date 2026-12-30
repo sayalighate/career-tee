@@ -1,0 +1,17 @@
+{
+  "id": "fisheries-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Fisheries Officer",
+      "summary": "Fish farming and fisheries."
+    },
+    "hi": {
+      "title": "मत्स्य अधिकारी"
+    },
+    "mr": {
+      "title": "मत्स्य अधिकारी"
+    }
+  }
+}

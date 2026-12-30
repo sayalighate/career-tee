@@ -1,0 +1,17 @@
+{
+  "id": "psychologist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Psychologist",
+      "summary": "Therapy and research."
+    },
+    "hi": {
+      "title": "मनोवैज्ञानिक"
+    },
+    "mr": {
+      "title": "मानसशास्त्रज्ञ"
+    }
+  }
+}

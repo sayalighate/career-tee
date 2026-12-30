@@ -1,0 +1,17 @@
+{
+  "id": "judge",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Judge / Magistrate",
+      "summary": "Presides over courts."
+    },
+    "hi": {
+      "title": "न्यायाधीश / मजिस्ट्रेट"
+    },
+    "mr": {
+      "title": "न्यायाधीश / दंडाधिकारी"
+    }
+  }
+}

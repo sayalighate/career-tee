@@ -12,4 +12,6 @@ Clickable map from Class 1 to a job in India. Pick a step to see subjects, durat
 Push to `main`. In the repo, Settings > Pages > Source: GitHub Actions. Then set `REPO_URL` in `src/App.tsx` to your repo.
 
 ## Contribute
+Use the Suggest an update button on any step. It opens a pre-filled GitHub issue in a fixed format (see .github/ISSUE_TEMPLATE).
+
 All content is one JSON file per step in `data/nodes/`. See [CONTRIBUTING.md](CONTRIBUTING.md).

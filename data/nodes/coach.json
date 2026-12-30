@@ -1,0 +1,17 @@
+{
+  "id": "coach",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Sports Coach",
+      "summary": "Trains athletes."
+    },
+    "hi": {
+      "title": "खेल प्रशिक्षक"
+    },
+    "mr": {
+      "title": "क्रीडा प्रशिक्षक"
+    }
+  }
+}

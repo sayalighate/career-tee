@@ -1,0 +1,21 @@
+{
+  "id": "hobby-gardening",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "horticulturist",
+    "environmental-scientist"
+  ],
+  "text": {
+    "en": {
+      "title": "Gardening & Nature",
+      "summary": "Leads to agriculture, environment, AYUSH."
+    },
+    "hi": {
+      "title": "बागवानी और प्रकृति"
+    },
+    "mr": {
+      "title": "बागकाम व निसर्ग"
+    }
+  }
+}

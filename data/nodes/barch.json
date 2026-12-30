@@ -1,0 +1,20 @@
+{
+  "id": "barch",
+  "kind": "course",
+  "next": [
+    "architect"
+  ],
+  "duration": "5 years",
+  "text": {
+    "en": {
+      "title": "B.Arch",
+      "summary": "Architecture degree."
+    },
+    "hi": {
+      "title": "बी.आर्क"
+    },
+    "mr": {
+      "title": "बी.आर्क"
+    }
+  }
+}

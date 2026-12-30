@@ -1,0 +1,20 @@
+{
+  "id": "hobby-photography",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "photographer"
+  ],
+  "text": {
+    "en": {
+      "title": "Photography",
+      "summary": "Leads to media, film and creative work."
+    },
+    "hi": {
+      "title": "फोटोग्राफी"
+    },
+    "mr": {
+      "title": "छायाचित्रण"
+    }
+  }
+}

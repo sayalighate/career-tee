@@ -1,0 +1,20 @@
+{
+  "id": "ibps-exam",
+  "kind": "exam",
+  "next": [
+    "bank-officer"
+  ],
+  "duration": "Prepare 6-12 months",
+  "text": {
+    "en": {
+      "title": "IBPS / SBI Bank Exams",
+      "summary": "Clerk and PO recruitment in banks."
+    },
+    "hi": {
+      "title": "आईबीपीएस / एसबीआई बैंक परीक्षा"
+    },
+    "mr": {
+      "title": "आयबीपीएस / एसबीआय बँक परीक्षा"
+    }
+  }
+}

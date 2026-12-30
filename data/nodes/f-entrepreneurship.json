@@ -1,0 +1,20 @@
+{
+  "id": "f-entrepreneurship",
+  "kind": "field",
+  "next": [
+    "entrepreneur",
+    "freelancer"
+  ],
+  "text": {
+    "en": {
+      "title": "Entrepreneurship & Self-employment",
+      "summary": "Start your own business or work independently."
+    },
+    "hi": {
+      "title": "उद्यमिता और स्वरोज़गार"
+    },
+    "mr": {
+      "title": "उद्योजकता व स्वयंरोजगार"
+    }
+  }
+}

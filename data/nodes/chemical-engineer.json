@@ -1,0 +1,17 @@
+{
+  "id": "chemical-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Chemical Engineer",
+      "summary": "Process industries and plants."
+    },
+    "hi": {
+      "title": "केमिकल इंजीनियर"
+    },
+    "mr": {
+      "title": "रासायनिक अभियंता"
+    }
+  }
+}

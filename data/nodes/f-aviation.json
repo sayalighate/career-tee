@@ -1,0 +1,22 @@
+{
+  "id": "f-aviation",
+  "kind": "field",
+  "next": [
+    "pilot-cpl",
+    "ame-engineer",
+    "cabin-crew",
+    "air-traffic-controller"
+  ],
+  "text": {
+    "en": {
+      "title": "Aviation",
+      "summary": "Pilots, engineers, crew and air traffic."
+    },
+    "hi": {
+      "title": "विमानन"
+    },
+    "mr": {
+      "title": "विमानसेवा"
+    }
+  }
+}

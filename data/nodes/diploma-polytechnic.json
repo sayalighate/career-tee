@@ -3,7 +3,9 @@
   "kind": "course",
   "next": [
     "btech",
-    "junior-engineer"
+    "junior-engineer",
+    "electrical-engineer",
+    "electronics-engineer"
   ],
   "duration": "3 years",
   "text": {

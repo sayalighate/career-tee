@@ -1,0 +1,17 @@
+{
+  "id": "tailor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Tailor / Garment Maker",
+      "summary": "Stitching and garment business."
+    },
+    "hi": {
+      "title": "दर्जी / गारमेंट निर्माता"
+    },
+    "mr": {
+      "title": "शिंपी / वस्त्र निर्माता"
+    }
+  }
+}

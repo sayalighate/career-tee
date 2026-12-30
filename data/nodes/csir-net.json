@@ -1,0 +1,21 @@
+{
+  "id": "csir-net",
+  "kind": "exam",
+  "next": [
+    "scientist",
+    "professor"
+  ],
+  "duration": "Prepare 1 year",
+  "text": {
+    "en": {
+      "title": "CSIR-UGC NET",
+      "summary": "Fellowship and lectureship in science."
+    },
+    "hi": {
+      "title": "सीएसआईआर-यूजीसी नेट"
+    },
+    "mr": {
+      "title": "सीएसआयआर-यूजीसी नेट"
+    }
+  }
+}

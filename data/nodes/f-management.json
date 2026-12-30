@@ -1,0 +1,24 @@
+{
+  "id": "f-management",
+  "kind": "field",
+  "next": [
+    "bba",
+    "mba",
+    "cat-exam",
+    "manager",
+    "hr-manager",
+    "marketing-manager"
+  ],
+  "text": {
+    "en": {
+      "title": "Management & Business",
+      "summary": "Running teams and businesses."
+    },
+    "hi": {
+      "title": "प्रबंधन और व्यवसाय"
+    },
+    "mr": {
+      "title": "व्यवस्थापन व व्यवसाय"
+    }
+  }
+}

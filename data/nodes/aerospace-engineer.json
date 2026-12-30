@@ -1,0 +1,17 @@
+{
+  "id": "aerospace-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Aerospace Engineer",
+      "summary": "Aircraft and spacecraft."
+    },
+    "hi": {
+      "title": "एयरोस्पेस इंजीनियर"
+    },
+    "mr": {
+      "title": "एरोस्पेस अभियंता"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ba-jmc",
+  "kind": "course",
+  "next": [
+    "journalist",
+    "film-maker",
+    "radio-jockey"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "Journalism & Mass Communication",
+      "summary": "Media degree."
+    },
+    "hi": {
+      "title": "पत्रकारिता और जनसंचार"
+    },
+    "mr": {
+      "title": "पत्रकारिता व जनसंवाद"
+    }
+  }
+}

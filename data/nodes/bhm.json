@@ -1,0 +1,21 @@
+{
+  "id": "bhm",
+  "kind": "course",
+  "next": [
+    "chef",
+    "hotel-manager"
+  ],
+  "duration": "3-4 years",
+  "text": {
+    "en": {
+      "title": "BHM / Hotel Management",
+      "summary": "Hotel management degree."
+    },
+    "hi": {
+      "title": "बीएचएम / होटल मैनेजमेंट"
+    },
+    "mr": {
+      "title": "बीएचएम / हॉटेल मॅनेजमेंट"
+    }
+  }
+}

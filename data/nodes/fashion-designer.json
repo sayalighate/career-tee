@@ -1,0 +1,17 @@
+{
+  "id": "fashion-designer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Fashion Designer",
+      "summary": "Designs clothing."
+    },
+    "hi": {
+      "title": "फैशन डिज़ाइनर"
+    },
+    "mr": {
+      "title": "फॅशन डिझायनर"
+    }
+  }
+}

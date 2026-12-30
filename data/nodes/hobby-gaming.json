@@ -1,0 +1,20 @@
+{
+  "id": "hobby-gaming",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "game-developer"
+  ],
+  "text": {
+    "en": {
+      "title": "Gaming",
+      "summary": "Leads to game development, esports, IT."
+    },
+    "hi": {
+      "title": "गेमिंग"
+    },
+    "mr": {
+      "title": "गेमिंग"
+    }
+  }
+}

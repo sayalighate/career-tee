@@ -4,9 +4,10 @@ import { KINDS } from './types';
 import { graph, allNodes, START_ID } from './data';
 import { childrenOf, parentsOf, relatedOf, reachableFrom, search, textOf } from './graph';
 import { LANGS, t } from './i18n';
+import { REPO_URL } from './issue';
+import { Suggest } from './Suggest';
 import { load, save, toggleDone, markVisited, type Progress } from './store';
 
-export const REPO_URL = 'https://github.com/OWNER/career-tree';
 
 function useHash(): string {
   const [h, setH] = useState(location.hash || '#/');
@@ -43,14 +44,14 @@ export function App() {
         </nav>
       </header>
       <main>
-        {route === 'n' ? <NodePage id={arg} {...ctx} /> : route === 'path' ? <PathPage {...ctx} /> : route === 'explore' ? <Explore {...ctx} /> : <Home {...ctx} />}
+        {route === 'n' ? <NodePage id={arg} {...ctx} /> : route === 'path' ? <PathPage {...ctx} /> : route === 'explore' ? <Explore {...ctx} /> : route === 'suggest' ? <Suggest id={arg} {...ctx} /> : <Home {...ctx} />}
       </main>
-      <footer><a href={REPO_URL} target="_blank" rel="noopener noreferrer">{tr('contribute')}</a></footer>
+      <footer><a href={'#/suggest' + (route === 'n' && graph.has(arg) ? '/' + arg : '')}>{tr('suggest')}</a> · <a href={REPO_URL} target="_blank" rel="noopener noreferrer">{tr('contribute')}</a></footer>
     </>
   );
 }
 
-interface Ctx { p: Progress; lang: string; tr: (k: string, v?: Record<string, string | number>) => string; upd: (f: (x: Progress) => Progress) => void }
+export interface Ctx { p: Progress; lang: string; tr: (k: string, v?: Record<string, string | number>) => string; upd: (f: (x: Progress) => Progress) => void }
 
 const ICON: Record<Kind, string> = { stage: '🏫', exam: '📝', course: '🎓', field: '🧭', job: '💼', hobby: '🎨', skill: '🛠️' };
 
@@ -133,6 +134,7 @@ function NodePage({ id, ...c }: { id: string } & Ctx) {
       {!!rel.length && <><h2>{c.tr('related')}</h2><List nodes={rel} c={c} /></>}
       <h2>{c.tr('from')}</h2>
       {from.length ? <List nodes={from} c={c} /> : <p class="muted">{c.tr('no_parent')}</p>}
+      <p><a class="btn" href={'#/suggest/' + id}>{c.tr('suggest')}</a></p>
       {!!n.links?.length && <><h2>{c.tr('links')}</h2><ul class="links">{n.links.map((l) => <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></li>)}</ul></>}
     </article>
   );

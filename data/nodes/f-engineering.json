@@ -1,0 +1,33 @@
+{
+  "id": "f-engineering",
+  "kind": "field",
+  "next": [
+    "btech",
+    "diploma-polytechnic",
+    "jee",
+    "gate-exam",
+    "software-engineer",
+    "mechanical-engineer",
+    "civil-engineer",
+    "electrical-engineer",
+    "electronics-engineer",
+    "chemical-engineer",
+    "aerospace-engineer",
+    "biomedical-engineer"
+  ],
+  "text": {
+    "en": {
+      "title": "Engineering & Technology",
+      "summary": "Design, build and maintain machines, structures, electronics and software."
+    },
+    "hi": {
+      "title": "इंजीनियरिंग और तकनीक"
+    },
+    "mr": {
+      "title": "अभियांत्रिकी व तंत्रज्ञान"
+    }
+  },
+  "related": [
+    "hobby-coding"
+  ]
+}

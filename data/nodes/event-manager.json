@@ -1,0 +1,17 @@
+{
+  "id": "event-manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Event Manager",
+      "summary": "Plans events."
+    },
+    "hi": {
+      "title": "इवेंट मैनेजर"
+    },
+    "mr": {
+      "title": "इव्हेंट व्यवस्थापक"
+    }
+  }
+}

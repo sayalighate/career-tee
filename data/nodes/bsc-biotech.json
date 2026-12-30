@@ -1,0 +1,21 @@
+{
+  "id": "bsc-biotech",
+  "kind": "course",
+  "next": [
+    "biotechnologist",
+    "scientist"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.Sc Biotechnology",
+      "summary": "Biotechnology degree."
+    },
+    "hi": {
+      "title": "बी.एससी जैव प्रौद्योगिकी"
+    },
+    "mr": {
+      "title": "बी.एससी जैवतंत्रज्ञान"
+    }
+  }
+}

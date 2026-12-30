@@ -1,0 +1,20 @@
+{
+  "id": "tet-exam",
+  "kind": "exam",
+  "next": [
+    "teacher"
+  ],
+  "duration": "Prepare 6 months",
+  "text": {
+    "en": {
+      "title": "TET / CTET",
+      "summary": "Eligibility test to teach in schools."
+    },
+    "hi": {
+      "title": "टीईटी / सीटीईटी"
+    },
+    "mr": {
+      "title": "टीईटी / सीटीईटी"
+    }
+  }
+}

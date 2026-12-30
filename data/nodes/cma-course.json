@@ -1,0 +1,21 @@
+{
+  "id": "cma-course",
+  "kind": "course",
+  "next": [
+    "accountant",
+    "financial-analyst"
+  ],
+  "duration": "3-4 years",
+  "text": {
+    "en": {
+      "title": "Cost Accountant (CMA)",
+      "summary": "Professional course in cost and management accounting."
+    },
+    "hi": {
+      "title": "कॉस्ट अकाउंटेंट (CMA)"
+    },
+    "mr": {
+      "title": "कॉस्ट अकाउंटंट (CMA)"
+    }
+  }
+}

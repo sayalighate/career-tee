@@ -1,0 +1,17 @@
+{
+  "id": "isro-scientist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "ISRO / Space Scientist",
+      "summary": "Satellites and launch vehicles."
+    },
+    "hi": {
+      "title": "इसरो / अंतरिक्ष वैज्ञानिक"
+    },
+    "mr": {
+      "title": "इस्रो / अवकाश शास्त्रज्ञ"
+    }
+  }
+}

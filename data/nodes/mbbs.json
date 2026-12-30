@@ -3,7 +3,8 @@
   "kind": "course",
   "next": [
     "doctor",
-    "higher-studies"
+    "higher-studies",
+    "md-ms"
   ],
   "duration": "5.5 years",
   "text": {

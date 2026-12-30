@@ -1,0 +1,17 @@
+{
+  "id": "data-scientist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Data Scientist",
+      "summary": "Finds insight in data."
+    },
+    "hi": {
+      "title": "डेटा साइंटिस्ट"
+    },
+    "mr": {
+      "title": "डेटा सायंटिस्ट"
+    }
+  }
+}

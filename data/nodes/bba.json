@@ -3,7 +3,11 @@
   "kind": "course",
   "next": [
     "manager",
-    "higher-studies"
+    "higher-studies",
+    "mba",
+    "cat-exam",
+    "hr-manager",
+    "marketing-manager"
   ],
   "duration": "3 years",
   "text": {

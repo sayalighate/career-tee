@@ -5,7 +5,14 @@
     "software-engineer",
     "mechanical-engineer",
     "civil-engineer",
-    "higher-studies"
+    "higher-studies",
+    "electrical-engineer",
+    "electronics-engineer",
+    "chemical-engineer",
+    "aerospace-engineer",
+    "data-scientist",
+    "ai-ml-engineer",
+    "gate-exam"
   ],
   "related": [
     "hobby-coding"

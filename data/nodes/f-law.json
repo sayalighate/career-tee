@@ -1,0 +1,23 @@
+{
+  "id": "f-law",
+  "kind": "field",
+  "next": [
+    "clat",
+    "llb",
+    "lawyer",
+    "judicial-exam",
+    "judge"
+  ],
+  "text": {
+    "en": {
+      "title": "Law & Judiciary",
+      "summary": "Advocacy, legal advice and the judiciary."
+    },
+    "hi": {
+      "title": "कानून और न्यायपालिका"
+    },
+    "mr": {
+      "title": "कायदा व न्यायव्यवस्था"
+    }
+  }
+}

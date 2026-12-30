@@ -1,0 +1,20 @@
+{
+  "id": "bnys",
+  "kind": "course",
+  "next": [
+    "ayush-doctor"
+  ],
+  "duration": "5.5 years",
+  "text": {
+    "en": {
+      "title": "BNYS (Naturopathy & Yoga)",
+      "summary": "Naturopathy and yogic sciences degree."
+    },
+    "hi": {
+      "title": "बीएनवाईएस (प्राकृतिक चिकित्सा व योग)"
+    },
+    "mr": {
+      "title": "बीएनवायएस (निसर्गोपचार व योग)"
+    }
+  }
+}

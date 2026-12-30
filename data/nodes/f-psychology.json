@@ -1,0 +1,21 @@
+{
+  "id": "f-psychology",
+  "kind": "field",
+  "next": [
+    "ba",
+    "psychologist",
+    "counsellor"
+  ],
+  "text": {
+    "en": {
+      "title": "Psychology & Counselling",
+      "summary": "Understanding behaviour and supporting mental health."
+    },
+    "hi": {
+      "title": "मनोविज्ञान और परामर्श"
+    },
+    "mr": {
+      "title": "मानसशास्त्र व समुपदेशन"
+    }
+  }
+}

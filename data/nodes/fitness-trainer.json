@@ -1,0 +1,17 @@
+{
+  "id": "fitness-trainer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Fitness Trainer",
+      "summary": "Gym and personal training."
+    },
+    "hi": {
+      "title": "फिटनेस ट्रेनर"
+    },
+    "mr": {
+      "title": "फिटनेस प्रशिक्षक"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "f-logistics",
+  "kind": "field",
+  "next": [
+    "logistics-manager",
+    "bba"
+  ],
+  "text": {
+    "en": {
+      "title": "Logistics & Supply Chain",
+      "summary": "Moving goods by road, rail, air and sea."
+    },
+    "hi": {
+      "title": "लॉजिस्टिक्स और सप्लाई चेन"
+    },
+    "mr": {
+      "title": "लॉजिस्टिक्स व पुरवठा साखळी"
+    }
+  }
+}

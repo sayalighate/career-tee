@@ -1,0 +1,17 @@
+{
+  "id": "museum-curator",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Museum Curator",
+      "summary": "Manages collections."
+    },
+    "hi": {
+      "title": "संग्रहालय क्यूरेटर"
+    },
+    "mr": {
+      "title": "संग्रहालय व्यवस्थापक"
+    }
+  }
+}

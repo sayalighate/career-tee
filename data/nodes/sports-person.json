@@ -1,0 +1,17 @@
+{
+  "id": "sports-person",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Professional Sportsperson",
+      "summary": "Compete at state, national or international level."
+    },
+    "hi": {
+      "title": "पेशेवर खिलाड़ी"
+    },
+    "mr": {
+      "title": "व्यावसायिक खेळाडू"
+    }
+  }
+}

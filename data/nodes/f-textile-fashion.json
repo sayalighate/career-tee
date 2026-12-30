@@ -1,0 +1,25 @@
+{
+  "id": "f-textile-fashion",
+  "kind": "field",
+  "next": [
+    "fashion-designer",
+    "tailor",
+    "textile-engineer",
+    "design-entrance"
+  ],
+  "text": {
+    "en": {
+      "title": "Textile & Fashion",
+      "summary": "Fabrics, garments and fashion business."
+    },
+    "hi": {
+      "title": "वस्त्र और फैशन"
+    },
+    "mr": {
+      "title": "वस्त्रोद्योग व फॅशन"
+    }
+  },
+  "related": [
+    "hobby-drawing"
+  ]
+}

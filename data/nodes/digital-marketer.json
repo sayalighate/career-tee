@@ -1,0 +1,17 @@
+{
+  "id": "digital-marketer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Digital Marketer",
+      "summary": "SEO, ads and social media."
+    },
+    "hi": {
+      "title": "डिजिटल मार्केटर"
+    },
+    "mr": {
+      "title": "डिजिटल मार्केटर"
+    }
+  }
+}

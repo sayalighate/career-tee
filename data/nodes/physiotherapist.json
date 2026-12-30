@@ -1,0 +1,17 @@
+{
+  "id": "physiotherapist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Physiotherapist",
+      "summary": "Rehabilitation and movement therapy."
+    },
+    "hi": {
+      "title": "फिजियोथेरेपिस्ट"
+    },
+    "mr": {
+      "title": "फिजिओथेरपिस्ट"
+    }
+  }
+}

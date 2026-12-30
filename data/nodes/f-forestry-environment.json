@@ -1,0 +1,24 @@
+{
+  "id": "f-forestry-environment",
+  "kind": "field",
+  "next": [
+    "forest-officer",
+    "environmental-scientist",
+    "bsc"
+  ],
+  "text": {
+    "en": {
+      "title": "Environment & Forestry",
+      "summary": "Protecting nature, forests and climate."
+    },
+    "hi": {
+      "title": "पर्यावरण और वन"
+    },
+    "mr": {
+      "title": "पर्यावरण व वनशास्त्र"
+    }
+  },
+  "related": [
+    "hobby-gardening"
+  ]
+}

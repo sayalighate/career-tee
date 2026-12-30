@@ -1,0 +1,21 @@
+{
+  "id": "f-public-health",
+  "kind": "field",
+  "next": [
+    "dietitian",
+    "public-health-professional",
+    "bsc-nursing"
+  ],
+  "text": {
+    "en": {
+      "title": "Public Health & Nutrition",
+      "summary": "Community health, nutrition and disease prevention."
+    },
+    "hi": {
+      "title": "जन स्वास्थ्य और पोषण"
+    },
+    "mr": {
+      "title": "सार्वजनिक आरोग्य व पोषण"
+    }
+  }
+}

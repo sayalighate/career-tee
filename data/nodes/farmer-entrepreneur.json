@@ -1,0 +1,17 @@
+{
+  "id": "farmer-entrepreneur",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Modern Farmer / Agri-entrepreneur",
+      "summary": "Scientific farming and agri business."
+    },
+    "hi": {
+      "title": "आधुनिक किसान / कृषि उद्यमी"
+    },
+    "mr": {
+      "title": "आधुनिक शेतकरी / कृषी उद्योजक"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "entrepreneur",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Entrepreneur",
+      "summary": "Starts and runs a business."
+    },
+    "hi": {
+      "title": "उद्यमी"
+    },
+    "mr": {
+      "title": "उद्योजक"
+    }
+  }
+}

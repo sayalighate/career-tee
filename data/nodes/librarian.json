@@ -1,0 +1,17 @@
+{
+  "id": "librarian",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Librarian",
+      "summary": "Manages libraries."
+    },
+    "hi": {
+      "title": "ग्रंथपाल"
+    },
+    "mr": {
+      "title": "ग्रंथपाल"
+    }
+  }
+}

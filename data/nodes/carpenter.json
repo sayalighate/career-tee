@@ -1,0 +1,17 @@
+{
+  "id": "carpenter",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Carpenter",
+      "summary": "Furniture and woodwork."
+    },
+    "hi": {
+      "title": "बढ़ई"
+    },
+    "mr": {
+      "title": "सुतार"
+    }
+  }
+}

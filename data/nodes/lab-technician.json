@@ -1,0 +1,17 @@
+{
+  "id": "lab-technician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Lab Technician",
+      "summary": "Runs medical tests."
+    },
+    "hi": {
+      "title": "लैब तकनीशियन"
+    },
+    "mr": {
+      "title": "प्रयोगशाळा तंत्रज्ञ"
+    }
+  }
+}

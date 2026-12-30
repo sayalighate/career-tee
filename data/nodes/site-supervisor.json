@@ -1,0 +1,17 @@
+{
+  "id": "site-supervisor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Site Supervisor",
+      "summary": "Oversees construction work."
+    },
+    "hi": {
+      "title": "साइट सुपरवाइज़र"
+    },
+    "mr": {
+      "title": "साइट पर्यवेक्षक"
+    }
+  }
+}

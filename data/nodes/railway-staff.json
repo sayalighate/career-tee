@@ -1,0 +1,17 @@
+{
+  "id": "railway-staff",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Railway Staff",
+      "summary": "Loco pilot, station master, technician and more."
+    },
+    "hi": {
+      "title": "रेलवे कर्मचारी"
+    },
+    "mr": {
+      "title": "रेल्वे कर्मचारी"
+    }
+  }
+}

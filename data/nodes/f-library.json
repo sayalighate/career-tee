@@ -1,0 +1,23 @@
+{
+  "id": "f-library",
+  "kind": "field",
+  "next": [
+    "bliss",
+    "librarian"
+  ],
+  "text": {
+    "en": {
+      "title": "Library & Information Science",
+      "summary": "Managing books and information."
+    },
+    "hi": {
+      "title": "पुस्तकालय और सूचना विज्ञान"
+    },
+    "mr": {
+      "title": "ग्रंथालय व माहिती विज्ञान"
+    }
+  },
+  "related": [
+    "hobby-reading"
+  ]
+}

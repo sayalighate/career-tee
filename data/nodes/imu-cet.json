@@ -1,0 +1,21 @@
+{
+  "id": "imu-cet",
+  "kind": "exam",
+  "next": [
+    "marine-engineer",
+    "merchant-navy-officer"
+  ],
+  "duration": "Prepare 6 months",
+  "text": {
+    "en": {
+      "title": "IMU-CET",
+      "summary": "Entry to Indian Maritime University courses."
+    },
+    "hi": {
+      "title": "आईएमयू-सीईटी"
+    },
+    "mr": {
+      "title": "आयएमयू-सीईटी"
+    }
+  }
+}

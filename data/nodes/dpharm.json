@@ -1,0 +1,21 @@
+{
+  "id": "dpharm",
+  "kind": "course",
+  "next": [
+    "pharmacist",
+    "bpharm"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "D.Pharm",
+      "summary": "Diploma in pharmacy."
+    },
+    "hi": {
+      "title": "डी.फार्म"
+    },
+    "mr": {
+      "title": "डी.फार्म"
+    }
+  }
+}

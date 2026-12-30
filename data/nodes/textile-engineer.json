@@ -1,0 +1,17 @@
+{
+  "id": "textile-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Textile Engineer",
+      "summary": "Fabric manufacturing."
+    },
+    "hi": {
+      "title": "टेक्सटाइल इंजीनियर"
+    },
+    "mr": {
+      "title": "वस्त्र अभियंता"
+    }
+  }
+}

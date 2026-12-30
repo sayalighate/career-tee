@@ -1,0 +1,17 @@
+{
+  "id": "biomedical-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Biomedical Engineer",
+      "summary": "Medical devices."
+    },
+    "hi": {
+      "title": "बायोमेडिकल इंजीनियर"
+    },
+    "mr": {
+      "title": "बायोमेडिकल अभियंता"
+    }
+  }
+}

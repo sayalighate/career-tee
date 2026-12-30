@@ -1,0 +1,17 @@
+{
+  "id": "historian",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Historian",
+      "summary": "Researches the past."
+    },
+    "hi": {
+      "title": "इतिहासकार"
+    },
+    "mr": {
+      "title": "इतिहासकार"
+    }
+  }
+}

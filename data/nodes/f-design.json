@@ -1,0 +1,27 @@
+{
+  "id": "f-design",
+  "kind": "field",
+  "next": [
+    "design-entrance",
+    "bdes",
+    "designer",
+    "fashion-designer",
+    "animator",
+    "interior-designer"
+  ],
+  "text": {
+    "en": {
+      "title": "Design",
+      "summary": "Graphic, product, UX, fashion and interiors."
+    },
+    "hi": {
+      "title": "डिज़ाइन"
+    },
+    "mr": {
+      "title": "डिझाईन"
+    }
+  },
+  "related": [
+    "hobby-drawing"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "electrical-engineer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Electrical Engineer",
+      "summary": "Power systems and electrical equipment."
+    },
+    "hi": {
+      "title": "इलेक्ट्रिकल इंजीनियर"
+    },
+    "mr": {
+      "title": "विद्युत अभियंता"
+    }
+  }
+}

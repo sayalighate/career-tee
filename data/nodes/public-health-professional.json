@@ -1,0 +1,17 @@
+{
+  "id": "public-health-professional",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Public Health Professional",
+      "summary": "Programmes for community health."
+    },
+    "hi": {
+      "title": "जन स्वास्थ्य पेशेवर"
+    },
+    "mr": {
+      "title": "सार्वजनिक आरोग्य व्यावसायिक"
+    }
+  }
+}

@@ -6,7 +6,17 @@
     "commerce-11-12",
     "arts-11-12",
     "diploma-polytechnic",
-    "iti"
+    "iti",
+    "vocational-11-12",
+    "f-skilled-trades",
+    "f-beauty-wellness",
+    "f-textile-fashion",
+    "f-construction",
+    "f-railways",
+    "f-defence",
+    "f-police",
+    "f-gov-public-sector",
+    "f-entrepreneurship"
   ],
   "duration": "2 years",
   "links": [

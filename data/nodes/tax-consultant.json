@@ -1,0 +1,17 @@
+{
+  "id": "tax-consultant",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Tax Consultant",
+      "summary": "Income tax and GST advice."
+    },
+    "hi": {
+      "title": "कर सलाहकार"
+    },
+    "mr": {
+      "title": "कर सल्लागार"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "biotechnologist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Biotechnologist",
+      "summary": "Biology in medicine and industry."
+    },
+    "hi": {
+      "title": "जैव प्रौद्योगिकीविद्"
+    },
+    "mr": {
+      "title": "जैवतंत्रज्ञ"
+    }
+  }
+}

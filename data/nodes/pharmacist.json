@@ -1,0 +1,17 @@
+{
+  "id": "pharmacist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Pharmacist",
+      "summary": "Dispenses and develops medicines."
+    },
+    "hi": {
+      "title": "फार्मासिस्ट"
+    },
+    "mr": {
+      "title": "औषधनिर्माता (फार्मासिस्ट)"
+    }
+  }
+}

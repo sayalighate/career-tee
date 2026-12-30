@@ -1,0 +1,21 @@
+{
+  "id": "f-veterinary",
+  "kind": "field",
+  "next": [
+    "neet",
+    "bvsc",
+    "veterinarian"
+  ],
+  "text": {
+    "en": {
+      "title": "Veterinary Science",
+      "summary": "Health of animals and livestock."
+    },
+    "hi": {
+      "title": "पशु चिकित्सा विज्ञान"
+    },
+    "mr": {
+      "title": "पशुवैद्यकीय शास्त्र"
+    }
+  }
+}

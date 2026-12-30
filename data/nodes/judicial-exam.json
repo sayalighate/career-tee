@@ -1,0 +1,20 @@
+{
+  "id": "judicial-exam",
+  "kind": "exam",
+  "next": [
+    "judge"
+  ],
+  "duration": "Prepare 1-2 years",
+  "text": {
+    "en": {
+      "title": "Judicial Services Exam",
+      "summary": "Entry to the judiciary after LL.B."
+    },
+    "hi": {
+      "title": "न्यायिक सेवा परीक्षा"
+    },
+    "mr": {
+      "title": "न्यायिक सेवा परीक्षा"
+    }
+  }
+}

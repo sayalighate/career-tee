@@ -1,0 +1,17 @@
+{
+  "id": "optometrist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Optometrist",
+      "summary": "Eye tests and vision correction."
+    },
+    "hi": {
+      "title": "ऑप्टोमेट्रिस्ट"
+    },
+    "mr": {
+      "title": "ऑप्टोमेट्रिस्ट"
+    }
+  }
+}

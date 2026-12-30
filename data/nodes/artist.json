@@ -1,0 +1,17 @@
+{
+  "id": "artist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Artist",
+      "summary": "Painter, sculptor or illustrator."
+    },
+    "hi": {
+      "title": "कलाकार"
+    },
+    "mr": {
+      "title": "कलाकार"
+    }
+  }
+}

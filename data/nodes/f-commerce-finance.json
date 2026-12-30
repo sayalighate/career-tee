@@ -1,0 +1,26 @@
+{
+  "id": "f-commerce-finance",
+  "kind": "field",
+  "next": [
+    "bcom",
+    "ca-path",
+    "cs-course",
+    "cma-course",
+    "accountant",
+    "financial-analyst",
+    "tax-consultant",
+    "bank-officer"
+  ],
+  "text": {
+    "en": {
+      "title": "Commerce, Accounts & Finance",
+      "summary": "Accounting, taxation, audit, investment and finance."
+    },
+    "hi": {
+      "title": "वाणिज्य, लेखा और वित्त"
+    },
+    "mr": {
+      "title": "वाणिज्य, लेखा व वित्त"
+    }
+  }
+}

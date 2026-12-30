@@ -1,0 +1,21 @@
+{
+  "id": "hobby-cooking",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "chef",
+    "bhm"
+  ],
+  "text": {
+    "en": {
+      "title": "Cooking",
+      "summary": "Leads to hotel management, food technology, catering."
+    },
+    "hi": {
+      "title": "खाना बनाना"
+    },
+    "mr": {
+      "title": "स्वयंपाक"
+    }
+  }
+}

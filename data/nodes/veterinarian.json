@@ -1,0 +1,17 @@
+{
+  "id": "veterinarian",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Veterinarian",
+      "summary": "Treats animals."
+    },
+    "hi": {
+      "title": "पशु चिकित्सक"
+    },
+    "mr": {
+      "title": "पशुवैद्य"
+    }
+  }
+}

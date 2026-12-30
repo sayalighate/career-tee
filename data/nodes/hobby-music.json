@@ -1,0 +1,20 @@
+{
+  "id": "hobby-music",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "musician"
+  ],
+  "text": {
+    "en": {
+      "title": "Music",
+      "summary": "Singing or playing an instrument. Leads to music careers, teaching, therapy."
+    },
+    "hi": {
+      "title": "संगीत"
+    },
+    "mr": {
+      "title": "संगीत"
+    }
+  }
+}

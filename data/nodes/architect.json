@@ -1,0 +1,17 @@
+{
+  "id": "architect",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Architect",
+      "summary": "Designs buildings."
+    },
+    "hi": {
+      "title": "वास्तुविशारद"
+    },
+    "mr": {
+      "title": "वास्तुविशारद"
+    }
+  }
+}

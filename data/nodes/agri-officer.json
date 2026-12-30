@@ -1,0 +1,17 @@
+{
+  "id": "agri-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Agriculture Officer",
+      "summary": "Government agriculture extension and policy."
+    },
+    "hi": {
+      "title": "कृषि अधिकारी"
+    },
+    "mr": {
+      "title": "कृषी अधिकारी"
+    }
+  }
+}

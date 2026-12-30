@@ -1,0 +1,17 @@
+{
+  "id": "forest-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Forest Officer",
+      "summary": "Protects forests and wildlife (IFS or state service)."
+    },
+    "hi": {
+      "title": "वन अधिकारी"
+    },
+    "mr": {
+      "title": "वन अधिकारी"
+    }
+  }
+}

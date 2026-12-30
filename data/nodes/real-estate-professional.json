@@ -1,0 +1,17 @@
+{
+  "id": "real-estate-professional",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Real Estate Professional",
+      "summary": "Property sales and development."
+    },
+    "hi": {
+      "title": "रियल एस्टेट पेशेवर"
+    },
+    "mr": {
+      "title": "स्थावर मालमत्ता व्यावसायिक"
+    }
+  }
+}

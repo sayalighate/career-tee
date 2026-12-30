@@ -1,0 +1,17 @@
+{
+  "id": "logistics-manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Logistics Manager",
+      "summary": "Supply chain operations."
+    },
+    "hi": {
+      "title": "लॉजिस्टिक्स मैनेजर"
+    },
+    "mr": {
+      "title": "लॉजिस्टिक्स व्यवस्थापक"
+    }
+  }
+}

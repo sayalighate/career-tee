@@ -1,0 +1,17 @@
+{
+  "id": "statistician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Statistician",
+      "summary": "Collects and analyses data."
+    },
+    "hi": {
+      "title": "सांख्यिकीविद्"
+    },
+    "mr": {
+      "title": "सांख्यिकीतज्ज्ञ"
+    }
+  }
+}

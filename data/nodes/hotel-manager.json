@@ -1,0 +1,17 @@
+{
+  "id": "hotel-manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Hotel Manager",
+      "summary": "Runs hotel operations."
+    },
+    "hi": {
+      "title": "होटल मैनेजर"
+    },
+    "mr": {
+      "title": "हॉटेल व्यवस्थापक"
+    }
+  }
+}

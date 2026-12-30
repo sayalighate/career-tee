@@ -1,0 +1,20 @@
+{
+  "id": "pilot-cpl",
+  "kind": "course",
+  "next": [
+    "pilot"
+  ],
+  "duration": "18-24 months",
+  "text": {
+    "en": {
+      "title": "Commercial Pilot Licence (CPL)",
+      "summary": "Flying training after Class 12 with Physics and Maths."
+    },
+    "hi": {
+      "title": "कमर्शियल पायलट लाइसेंस (CPL)"
+    },
+    "mr": {
+      "title": "कमर्शियल पायलट लायसन्स (CPL)"
+    }
+  }
+}

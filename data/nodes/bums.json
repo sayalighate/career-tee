@@ -1,0 +1,20 @@
+{
+  "id": "bums",
+  "kind": "course",
+  "next": [
+    "ayush-doctor"
+  ],
+  "duration": "5.5 years",
+  "text": {
+    "en": {
+      "title": "BUMS (Unani)",
+      "summary": "Unani medicine degree."
+    },
+    "hi": {
+      "title": "बीयूएमएस (यूनानी)"
+    },
+    "mr": {
+      "title": "बीयूएमएस (युनानी)"
+    }
+  }
+}

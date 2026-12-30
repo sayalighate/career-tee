@@ -1,0 +1,25 @@
+{
+  "id": "f-data-ai",
+  "kind": "field",
+  "next": [
+    "data-scientist",
+    "ai-ml-engineer",
+    "statistician",
+    "mca"
+  ],
+  "text": {
+    "en": {
+      "title": "Data Science & AI",
+      "summary": "Analysing data and building intelligent systems."
+    },
+    "hi": {
+      "title": "डेटा साइंस और एआई"
+    },
+    "mr": {
+      "title": "डेटा सायन्स व एआय"
+    }
+  },
+  "related": [
+    "hobby-coding"
+  ]
+}

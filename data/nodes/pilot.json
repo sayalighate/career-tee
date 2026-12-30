@@ -1,0 +1,17 @@
+{
+  "id": "pilot",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Pilot",
+      "summary": "Flies aircraft."
+    },
+    "hi": {
+      "title": "पायलट"
+    },
+    "mr": {
+      "title": "वैमानिक (पायलट)"
+    }
+  }
+}

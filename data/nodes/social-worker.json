@@ -1,0 +1,17 @@
+{
+  "id": "social-worker",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Social Worker",
+      "summary": "Community and welfare work."
+    },
+    "hi": {
+      "title": "समाज कार्यकर्ता"
+    },
+    "mr": {
+      "title": "समाजसेवक"
+    }
+  }
+}

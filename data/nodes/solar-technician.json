@@ -1,0 +1,17 @@
+{
+  "id": "solar-technician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Solar / Renewable Energy Technician",
+      "summary": "Installs and maintains solar systems."
+    },
+    "hi": {
+      "title": "सोलर / नवीकरणीय ऊर्जा तकनीशियन"
+    },
+    "mr": {
+      "title": "सौर / नवीकरणीय ऊर्जा तंत्रज्ञ"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cyber-security-analyst",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Cyber Security Analyst",
+      "summary": "Protects systems from attacks."
+    },
+    "hi": {
+      "title": "साइबर सुरक्षा विश्लेषक"
+    },
+    "mr": {
+      "title": "सायबर सुरक्षा विश्लेषक"
+    }
+  }
+}

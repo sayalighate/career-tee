@@ -1,0 +1,27 @@
+{
+  "id": "f-ayush",
+  "kind": "field",
+  "next": [
+    "neet",
+    "bams",
+    "bhms",
+    "bums",
+    "bnys",
+    "ayush-doctor"
+  ],
+  "text": {
+    "en": {
+      "title": "AYUSH (Ayurveda, Homeopathy, Unani, Naturopathy)",
+      "summary": "Traditional systems of medicine recognised in India."
+    },
+    "hi": {
+      "title": "आयुष (आयुर्वेद, होम्योपैथी, यूनानी, प्राकृतिक चिकित्सा)"
+    },
+    "mr": {
+      "title": "आयुष (आयुर्वेद, होमिओपॅथी, युनानी, निसर्गोपचार)"
+    }
+  },
+  "related": [
+    "hobby-gardening"
+  ]
+}

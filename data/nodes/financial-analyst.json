@@ -1,0 +1,17 @@
+{
+  "id": "financial-analyst",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Financial Analyst",
+      "summary": "Investment and company analysis."
+    },
+    "hi": {
+      "title": "वित्तीय विश्लेषक"
+    },
+    "mr": {
+      "title": "आर्थिक विश्लेषक"
+    }
+  }
+}

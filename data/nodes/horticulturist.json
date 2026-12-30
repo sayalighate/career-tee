@@ -1,0 +1,17 @@
+{
+  "id": "horticulturist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Horticulturist",
+      "summary": "Fruits, flowers and vegetables."
+    },
+    "hi": {
+      "title": "बागवानी विशेषज्ञ"
+    },
+    "mr": {
+      "title": "उद्यानविद्या तज्ज्ञ"
+    }
+  }
+}

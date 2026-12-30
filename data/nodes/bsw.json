@@ -1,0 +1,21 @@
+{
+  "id": "bsw",
+  "kind": "course",
+  "next": [
+    "social-worker",
+    "ngo-professional"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "BSW / MSW",
+      "summary": "Social work degree."
+    },
+    "hi": {
+      "title": "बीएसडब्ल्यू / एमएसडब्ल्यू"
+    },
+    "mr": {
+      "title": "बीएसडब्ल्यू / एमएसडब्ल्यू"
+    }
+  }
+}

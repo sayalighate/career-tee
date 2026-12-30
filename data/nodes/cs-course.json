@@ -1,0 +1,20 @@
+{
+  "id": "cs-course",
+  "kind": "course",
+  "next": [
+    "accountant"
+  ],
+  "duration": "3-4 years",
+  "text": {
+    "en": {
+      "title": "Company Secretary (CS)",
+      "summary": "Professional course on company law and compliance."
+    },
+    "hi": {
+      "title": "कंपनी सेक्रेटरी (CS)"
+    },
+    "mr": {
+      "title": "कंपनी सेक्रेटरी (CS)"
+    }
+  }
+}

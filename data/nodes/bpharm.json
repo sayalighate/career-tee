@@ -1,0 +1,20 @@
+{
+  "id": "bpharm",
+  "kind": "course",
+  "next": [
+    "pharmacist"
+  ],
+  "duration": "4 years",
+  "text": {
+    "en": {
+      "title": "B.Pharm",
+      "summary": "Pharmacy degree."
+    },
+    "hi": {
+      "title": "बी.फार्म"
+    },
+    "mr": {
+      "title": "बी.फार्म"
+    }
+  }
+}

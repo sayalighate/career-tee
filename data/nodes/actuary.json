@@ -1,0 +1,17 @@
+{
+  "id": "actuary",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Actuary",
+      "summary": "Calculates risk with maths and statistics."
+    },
+    "hi": {
+      "title": "बीमांकक"
+    },
+    "mr": {
+      "title": "विमांकक"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ssc-exam",
+  "kind": "exam",
+  "next": [
+    "government-clerk"
+  ],
+  "duration": "Prepare 6-12 months",
+  "text": {
+    "en": {
+      "title": "SSC (CGL / CHSL / MTS)",
+      "summary": "Central government jobs."
+    },
+    "hi": {
+      "title": "एसएससी (CGL / CHSL / MTS)"
+    },
+    "mr": {
+      "title": "एसएससी (CGL / CHSL / MTS)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "musician",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Musician / Singer",
+      "summary": "Performs or composes music."
+    },
+    "hi": {
+      "title": "संगीतकार / गायक"
+    },
+    "mr": {
+      "title": "संगीतकार / गायक"
+    }
+  }
+}

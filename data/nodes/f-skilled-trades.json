@@ -1,0 +1,25 @@
+{
+  "id": "f-skilled-trades",
+  "kind": "field",
+  "next": [
+    "iti",
+    "electrician",
+    "plumber",
+    "welder",
+    "auto-mechanic",
+    "carpenter",
+    "skilled-technician"
+  ],
+  "text": {
+    "en": {
+      "title": "Skilled Trades",
+      "summary": "Hands-on trades with strong demand. Can lead to own business."
+    },
+    "hi": {
+      "title": "कुशल व्यवसाय"
+    },
+    "mr": {
+      "title": "कौशल्य व्यवसाय"
+    }
+  }
+}

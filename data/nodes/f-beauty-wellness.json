@@ -1,0 +1,21 @@
+{
+  "id": "f-beauty-wellness",
+  "kind": "field",
+  "next": [
+    "beautician",
+    "fitness-trainer",
+    "yoga-instructor"
+  ],
+  "text": {
+    "en": {
+      "title": "Beauty & Wellness",
+      "summary": "Salon, skincare and wellness services."
+    },
+    "hi": {
+      "title": "सौंदर्य और कल्याण"
+    },
+    "mr": {
+      "title": "सौंदर्य व आरोग्य"
+    }
+  }
+}

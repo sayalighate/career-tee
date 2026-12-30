@@ -5,7 +5,12 @@
     "accountant",
     "ca-path",
     "bank-officer",
-    "higher-studies"
+    "higher-studies",
+    "cs-course",
+    "cma-course",
+    "mba",
+    "tax-consultant",
+    "financial-analyst"
   ],
   "duration": "3 years",
   "text": {

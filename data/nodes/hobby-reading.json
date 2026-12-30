@@ -1,0 +1,21 @@
+{
+  "id": "hobby-reading",
+  "kind": "hobby",
+  "next": [],
+  "related": [
+    "teacher",
+    "librarian"
+  ],
+  "text": {
+    "en": {
+      "title": "Reading",
+      "summary": "Leads to teaching, writing, law, civil services."
+    },
+    "hi": {
+      "title": "पढ़ना"
+    },
+    "mr": {
+      "title": "वाचन"
+    }
+  }
+}

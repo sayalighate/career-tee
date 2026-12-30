@@ -1,0 +1,26 @@
+{
+  "id": "f-allied-health",
+  "kind": "field",
+  "next": [
+    "bpt",
+    "bsc-mlt",
+    "physiotherapist",
+    "lab-technician",
+    "radiology-technician",
+    "optometrist",
+    "dietitian",
+    "paramedic"
+  ],
+  "text": {
+    "en": {
+      "title": "Allied Health & Technicians",
+      "summary": "Physiotherapy, lab, imaging, vision and nutrition support for doctors."
+    },
+    "hi": {
+      "title": "संबद्ध स्वास्थ्य और तकनीशियन"
+    },
+    "mr": {
+      "title": "संलग्न आरोग्य सेवा व तंत्रज्ञ"
+    }
+  }
+}

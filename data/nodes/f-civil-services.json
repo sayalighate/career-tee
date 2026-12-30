@@ -1,0 +1,23 @@
+{
+  "id": "f-civil-services",
+  "kind": "field",
+  "next": [
+    "upsc",
+    "state-psc",
+    "ssc-exam",
+    "civil-servant",
+    "government-clerk"
+  ],
+  "text": {
+    "en": {
+      "title": "Civil Services & Government Jobs",
+      "summary": "Central and state administration."
+    },
+    "hi": {
+      "title": "सिविल सेवा और सरकारी नौकरियाँ"
+    },
+    "mr": {
+      "title": "नागरी सेवा व शासकीय नोकऱ्या"
+    }
+  }
+}

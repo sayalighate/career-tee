@@ -1,0 +1,21 @@
+{
+  "id": "bped",
+  "kind": "course",
+  "next": [
+    "coach",
+    "sports-person"
+  ],
+  "duration": "3 years",
+  "text": {
+    "en": {
+      "title": "B.P.Ed",
+      "summary": "Physical education degree."
+    },
+    "hi": {
+      "title": "बी.पी.एड"
+    },
+    "mr": {
+      "title": "बी.पी.एड"
+    }
+  }
+}

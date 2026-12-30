@@ -1,0 +1,17 @@
+{
+  "id": "content-creator",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Content Creator",
+      "summary": "Videos, blogs and social media."
+    },
+    "hi": {
+      "title": "कंटेंट क्रिएटर"
+    },
+    "mr": {
+      "title": "कंटेंट क्रिएटर"
+    }
+  }
+}

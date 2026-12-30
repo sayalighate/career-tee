@@ -1,0 +1,17 @@
+{
+  "id": "police-officer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Police Officer (SI / DSP)",
+      "summary": "Officer in state police."
+    },
+    "hi": {
+      "title": "पुलिस अधिकारी (SI / DSP)"
+    },
+    "mr": {
+      "title": "पोलीस अधिकारी (SI / DSP)"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "f-languages",
+  "kind": "field",
+  "next": [
+    "ba",
+    "translator",
+    "interpreter"
+  ],
+  "text": {
+    "en": {
+      "title": "Languages & Translation",
+      "summary": "Translation, interpretation and linguistics."
+    },
+    "hi": {
+      "title": "भाषाएँ और अनुवाद"
+    },
+    "mr": {
+      "title": "भाषा व अनुवाद"
+    }
+  },
+  "related": [
+    "hobby-reading",
+    "hobby-writing"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "gate-exam",
+  "kind": "exam",
+  "next": [
+    "higher-studies"
+  ],
+  "duration": "Prepare 1 year",
+  "text": {
+    "en": {
+      "title": "GATE",
+      "summary": "Exam for M.Tech admission and PSU jobs."
+    },
+    "hi": {
+      "title": "गेट (GATE)"
+    },
+    "mr": {
+      "title": "गेट (GATE)"
+    }
+  }
+}

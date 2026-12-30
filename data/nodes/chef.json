@@ -1,0 +1,17 @@
+{
+  "id": "chef",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Chef",
+      "summary": "Professional cooking."
+    },
+    "hi": {
+      "title": "शेफ"
+    },
+    "mr": {
+      "title": "आचारी (शेफ)"
+    }
+  }
+}

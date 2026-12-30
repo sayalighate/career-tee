@@ -1,0 +1,17 @@
+{
+  "id": "dietitian",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Dietitian / Nutritionist",
+      "summary": "Diet and nutrition advice."
+    },
+    "hi": {
+      "title": "आहार विशेषज्ञ / पोषण विशेषज्ञ"
+    },
+    "mr": {
+      "title": "आहारतज्ज्ञ"
+    }
+  }
+}

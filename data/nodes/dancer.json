@@ -1,0 +1,17 @@
+{
+  "id": "dancer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Dancer / Choreographer",
+      "summary": "Performs and teaches dance."
+    },
+    "hi": {
+      "title": "नर्तक / कोरियोग्राफर"
+    },
+    "mr": {
+      "title": "नर्तक / नृत्यदिग्दर्शक"
+    }
+  }
+}

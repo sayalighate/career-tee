@@ -1,0 +1,17 @@
+{
+  "id": "plumber",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Plumber",
+      "summary": "Pipes and sanitation."
+    },
+    "hi": {
+      "title": "प्लंबर"
+    },
+    "mr": {
+      "title": "नळकारागीर (प्लंबर)"
+    }
+  }
+}

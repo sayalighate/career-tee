@@ -1,0 +1,25 @@
+{
+  "id": "f-defence",
+  "kind": "field",
+  "next": [
+    "nda",
+    "cds-exam",
+    "agniveer",
+    "defence-officer"
+  ],
+  "text": {
+    "en": {
+      "title": "Defence (Army, Navy, Air Force)",
+      "summary": "Serve as officer or soldier."
+    },
+    "hi": {
+      "title": "रक्षा (थल, जल, वायु सेना)"
+    },
+    "mr": {
+      "title": "संरक्षण (लष्कर, नौदल, हवाईदल)"
+    }
+  },
+  "related": [
+    "hobby-sports"
+  ]
+}

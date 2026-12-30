@@ -1,0 +1,20 @@
+{
+  "id": "bhms",
+  "kind": "course",
+  "next": [
+    "ayush-doctor"
+  ],
+  "duration": "5.5 years",
+  "text": {
+    "en": {
+      "title": "BHMS (Homeopathy)",
+      "summary": "Homeopathic medicine degree."
+    },
+    "hi": {
+      "title": "बीएचएमएस (होम्योपैथी)"
+    },
+    "mr": {
+      "title": "बीएचएमएस (होमिओपॅथी)"
+    }
+  }
+}

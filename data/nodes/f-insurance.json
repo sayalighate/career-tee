@@ -1,0 +1,21 @@
+{
+  "id": "f-insurance",
+  "kind": "field",
+  "next": [
+    "insurance-advisor",
+    "actuary",
+    "bcom"
+  ],
+  "text": {
+    "en": {
+      "title": "Insurance & Actuarial",
+      "summary": "Selling, underwriting and risk calculation."
+    },
+    "hi": {
+      "title": "बीमा और बीमांकिक"
+    },
+    "mr": {
+      "title": "विमा व विमांकन"
+    }
+  }
+}

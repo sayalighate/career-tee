@@ -1,0 +1,17 @@
+{
+  "id": "government-clerk",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Government Clerk / Assistant",
+      "summary": "Office work in government departments."
+    },
+    "hi": {
+      "title": "सरकारी क्लर्क / सहायक"
+    },
+    "mr": {
+      "title": "शासकीय लिपिक / सहायक"
+    }
+  }
+}

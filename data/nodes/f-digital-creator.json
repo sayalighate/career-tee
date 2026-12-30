@@ -1,0 +1,26 @@
+{
+  "id": "f-digital-creator",
+  "kind": "field",
+  "next": [
+    "content-creator",
+    "digital-marketer",
+    "designer",
+    "freelancer"
+  ],
+  "text": {
+    "en": {
+      "title": "Digital Creator & Marketing",
+      "summary": "Online content, ads and social media."
+    },
+    "hi": {
+      "title": "डिजिटल क्रिएटर और मार्केटिंग"
+    },
+    "mr": {
+      "title": "डिजिटल क्रिएटर व मार्केटिंग"
+    }
+  },
+  "related": [
+    "hobby-gaming",
+    "hobby-photography"
+  ]
+}

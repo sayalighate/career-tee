@@ -1,0 +1,27 @@
+{
+  "id": "f-education",
+  "kind": "field",
+  "next": [
+    "bed",
+    "ded",
+    "tet-exam",
+    "net-exam",
+    "teacher",
+    "professor"
+  ],
+  "text": {
+    "en": {
+      "title": "Education & Teaching",
+      "summary": "School and college teaching."
+    },
+    "hi": {
+      "title": "शिक्षा और अध्यापन"
+    },
+    "mr": {
+      "title": "शिक्षण"
+    }
+  },
+  "related": [
+    "hobby-reading"
+  ]
+}

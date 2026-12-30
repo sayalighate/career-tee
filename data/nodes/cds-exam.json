@@ -1,0 +1,20 @@
+{
+  "id": "cds-exam",
+  "kind": "exam",
+  "next": [
+    "defence-officer"
+  ],
+  "duration": "Apply after graduation",
+  "text": {
+    "en": {
+      "title": "CDS",
+      "summary": "Officer entry to IMA, Navy, Air Force academies after graduation."
+    },
+    "hi": {
+      "title": "सीडीएस (CDS)"
+    },
+    "mr": {
+      "title": "सीडीएस (CDS)"
+    }
+  }
+}

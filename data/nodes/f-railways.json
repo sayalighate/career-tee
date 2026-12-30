@@ -1,0 +1,21 @@
+{
+  "id": "f-railways",
+  "kind": "field",
+  "next": [
+    "rrb-exam",
+    "railway-staff",
+    "junior-engineer"
+  ],
+  "text": {
+    "en": {
+      "title": "Railways",
+      "summary": "Indian Railways technical and non-technical jobs."
+    },
+    "hi": {
+      "title": "रेलवे"
+    },
+    "mr": {
+      "title": "रेल्वे"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "f-fine-arts",
+  "kind": "field",
+  "next": [
+    "bfa",
+    "artist"
+  ],
+  "text": {
+    "en": {
+      "title": "Fine Arts",
+      "summary": "Painting, sculpture, printmaking."
+    },
+    "hi": {
+      "title": "ललित कला"
+    },
+    "mr": {
+      "title": "ललित कला"
+    }
+  },
+  "related": [
+    "hobby-drawing"
+  ]
+}

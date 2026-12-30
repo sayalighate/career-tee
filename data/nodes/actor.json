@@ -1,0 +1,17 @@
+{
+  "id": "actor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Actor",
+      "summary": "Theatre, film and TV."
+    },
+    "hi": {
+      "title": "अभिनेता"
+    },
+    "mr": {
+      "title": "अभिनेता"
+    }
+  }
+}

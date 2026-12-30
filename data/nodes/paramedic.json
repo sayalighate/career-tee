@@ -1,0 +1,17 @@
+{
+  "id": "paramedic",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Paramedic / Emergency Care",
+      "summary": "First response and ambulance care."
+    },
+    "hi": {
+      "title": "पैरामेडिक / आपातकालीन देखभाल"
+    },
+    "mr": {
+      "title": "पॅरामेडिक / आपत्कालीन सेवा"
+    }
+  }
+}

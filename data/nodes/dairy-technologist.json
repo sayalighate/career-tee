@@ -1,0 +1,17 @@
+{
+  "id": "dairy-technologist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Dairy Technologist",
+      "summary": "Milk processing and products."
+    },
+    "hi": {
+      "title": "डेयरी तकनीशियन"
+    },
+    "mr": {
+      "title": "दुग्धतंत्रज्ञ"
+    }
+  }
+}

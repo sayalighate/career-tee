@@ -1,0 +1,27 @@
+{
+  "id": "f-medical",
+  "kind": "field",
+  "next": [
+    "neet",
+    "mbbs",
+    "bds",
+    "bsc-nursing",
+    "md-ms",
+    "doctor",
+    "dentist",
+    "nurse",
+    "paramedic"
+  ],
+  "text": {
+    "en": {
+      "title": "Medicine & Healthcare",
+      "summary": "Treating and caring for patients."
+    },
+    "hi": {
+      "title": "चिकित्सा और स्वास्थ्य सेवा"
+    },
+    "mr": {
+      "title": "वैद्यकीय व आरोग्य सेवा"
+    }
+  }
+}

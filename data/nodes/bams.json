@@ -1,0 +1,20 @@
+{
+  "id": "bams",
+  "kind": "course",
+  "next": [
+    "ayush-doctor"
+  ],
+  "duration": "5.5 years",
+  "text": {
+    "en": {
+      "title": "BAMS (Ayurveda)",
+      "summary": "Ayurvedic medicine degree."
+    },
+    "hi": {
+      "title": "बीएएमएस (आयुर्वेद)"
+    },
+    "mr": {
+      "title": "बीएएमएस (आयुर्वेद)"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "f-it",
+  "kind": "field",
+  "next": [
+    "bca",
+    "mca",
+    "btech",
+    "software-engineer",
+    "web-developer",
+    "game-developer",
+    "data-scientist",
+    "cyber-security-analyst",
+    "ai-ml-engineer"
+  ],
+  "text": {
+    "en": {
+      "title": "Information Technology",
+      "summary": "Software, websites, apps, games, security and cloud."
+    },
+    "hi": {
+      "title": "सूचना प्रौद्योगिकी (आईटी)"
+    },
+    "mr": {
+      "title": "माहिती तंत्रज्ञान (आयटी)"
+    }
+  },
+  "related": [
+    "hobby-coding",
+    "hobby-gaming"
+  ]
+}

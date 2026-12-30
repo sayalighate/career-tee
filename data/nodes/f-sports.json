@@ -1,0 +1,26 @@
+{
+  "id": "f-sports",
+  "kind": "field",
+  "next": [
+    "bped",
+    "sports-person",
+    "coach",
+    "fitness-trainer",
+    "yoga-instructor"
+  ],
+  "text": {
+    "en": {
+      "title": "Sports & Fitness",
+      "summary": "Athlete, coach, trainer and sports science."
+    },
+    "hi": {
+      "title": "खेल और फिटनेस"
+    },
+    "mr": {
+      "title": "क्रीडा व तंदुरुस्ती"
+    }
+  },
+  "related": [
+    "hobby-sports"
+  ]
+}

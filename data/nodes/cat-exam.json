@@ -1,0 +1,20 @@
+{
+  "id": "cat-exam",
+  "kind": "exam",
+  "next": [
+    "mba"
+  ],
+  "duration": "Prepare 1 year",
+  "text": {
+    "en": {
+      "title": "CAT",
+      "summary": "Entrance for IIMs and top MBA schools."
+    },
+    "hi": {
+      "title": "कैट (CAT)"
+    },
+    "mr": {
+      "title": "कॅट (CAT)"
+    }
+  }
+}

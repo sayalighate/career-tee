@@ -1,0 +1,17 @@
+{
+  "id": "surveyor",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Surveyor / Valuer",
+      "summary": "Land and property measurement."
+    },
+    "hi": {
+      "title": "सर्वेयर / मूल्यांकनकर्ता"
+    },
+    "mr": {
+      "title": "सर्वेक्षक / मूल्यांकनकार"
+    }
+  }
+}

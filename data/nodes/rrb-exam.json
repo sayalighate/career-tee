@@ -1,0 +1,20 @@
+{
+  "id": "rrb-exam",
+  "kind": "exam",
+  "next": [
+    "railway-staff"
+  ],
+  "duration": "Prepare 6-12 months",
+  "text": {
+    "en": {
+      "title": "Railway Recruitment (RRB NTPC / Group D / ALP)",
+      "summary": "Technical and non-technical railway jobs."
+    },
+    "hi": {
+      "title": "रेलवे भर्ती (RRB NTPC / ग्रुप D / ALP)"
+    },
+    "mr": {
+      "title": "रेल्वे भरती (RRB NTPC / ग्रुप D / ALP)"
+    }
+  }
+}

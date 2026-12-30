@@ -1,0 +1,17 @@
+{
+  "id": "game-developer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Game Developer",
+      "summary": "Video games."
+    },
+    "hi": {
+      "title": "गेम डेवलपर"
+    },
+    "mr": {
+      "title": "गेम डेव्हलपर"
+    }
+  }
+}

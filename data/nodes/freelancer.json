@@ -1,0 +1,17 @@
+{
+  "id": "freelancer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Freelancer",
+      "summary": "Independent work for clients."
+    },
+    "hi": {
+      "title": "फ्रीलांसर"
+    },
+    "mr": {
+      "title": "फ्रीलान्सर"
+    }
+  }
+}

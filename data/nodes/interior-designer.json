@@ -1,0 +1,17 @@
+{
+  "id": "interior-designer",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Interior Designer",
+      "summary": "Designs indoor spaces."
+    },
+    "hi": {
+      "title": "इंटीरियर डिज़ाइनर"
+    },
+    "mr": {
+      "title": "आतील सजावटकार (इंटीरियर डिझायनर)"
+    }
+  }
+}

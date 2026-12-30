@@ -1,0 +1,17 @@
+{
+  "id": "archaeologist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Archaeologist",
+      "summary": "Excavates and studies heritage sites."
+    },
+    "hi": {
+      "title": "पुरातत्वविद्"
+    },
+    "mr": {
+      "title": "पुरातत्त्वज्ञ"
+    }
+  }
+}

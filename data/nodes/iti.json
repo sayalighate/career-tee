@@ -2,7 +2,12 @@
   "id": "iti",
   "kind": "course",
   "next": [
-    "skilled-technician"
+    "skilled-technician",
+    "electrician",
+    "plumber",
+    "welder",
+    "auto-mechanic",
+    "carpenter"
   ],
   "duration": "1-2 years",
   "links": [

@@ -1,0 +1,24 @@
+{
+  "id": "f-telecom-electronics",
+  "kind": "field",
+  "next": [
+    "electronics-engineer",
+    "diploma-polytechnic",
+    "btech"
+  ],
+  "text": {
+    "en": {
+      "title": "Electronics & Telecom",
+      "summary": "Devices, circuits and networks."
+    },
+    "hi": {
+      "title": "इलेक्ट्रॉनिक्स और दूरसंचार"
+    },
+    "mr": {
+      "title": "इलेक्ट्रॉनिक्स व दूरसंचार"
+    }
+  },
+  "related": [
+    "hobby-coding"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "environmental-scientist",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Environmental Scientist",
+      "summary": "Studies and reduces pollution."
+    },
+    "hi": {
+      "title": "पर्यावरण वैज्ञानिक"
+    },
+    "mr": {
+      "title": "पर्यावरण शास्त्रज्ञ"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "f-construction",
+  "kind": "field",
+  "next": [
+    "iti",
+    "diploma-polytechnic",
+    "civil-engineer",
+    "site-supervisor"
+  ],
+  "text": {
+    "en": {
+      "title": "Construction",
+      "summary": "Buildings, roads and infrastructure work."
+    },
+    "hi": {
+      "title": "निर्माण"
+    },
+    "mr": {
+      "title": "बांधकाम"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "police-constable",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Police Constable",
+      "summary": "Entry-level police service."
+    },
+    "hi": {
+      "title": "पुलिस कांस्टेबल"
+    },
+    "mr": {
+      "title": "पोलीस शिपाई"
+    }
+  }
+}

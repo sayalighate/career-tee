@@ -1,0 +1,25 @@
+{
+  "id": "f-heritage",
+  "kind": "field",
+  "next": [
+    "ba",
+    "archaeologist",
+    "museum-curator",
+    "historian"
+  ],
+  "text": {
+    "en": {
+      "title": "History, Archaeology & Heritage",
+      "summary": "Preserving and studying the past."
+    },
+    "hi": {
+      "title": "इतिहास, पुरातत्व और विरासत"
+    },
+    "mr": {
+      "title": "इतिहास, पुरातत्त्व व वारसा"
+    }
+  },
+  "related": [
+    "hobby-reading"
+  ]
+}

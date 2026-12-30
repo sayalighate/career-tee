@@ -1,0 +1,20 @@
+{
+  "id": "bed",
+  "kind": "course",
+  "next": [
+    "teacher"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "B.Ed",
+      "summary": "Teaching degree for schools."
+    },
+    "hi": {
+      "title": "बी.एड"
+    },
+    "mr": {
+      "title": "बी.एड"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "marketing-manager",
+  "kind": "job",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Marketing Manager",
+      "summary": "Brand and sales strategy."
+    },
+    "hi": {
+      "title": "मार्केटिंग मैनेजर"
+    },
+    "mr": {
+      "title": "विपणन व्यवस्थापक"
+    }
+  }
+}

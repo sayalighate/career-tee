@@ -1,0 +1,22 @@
+{
+  "id": "mca",
+  "kind": "course",
+  "next": [
+    "software-engineer",
+    "data-scientist",
+    "cyber-security-analyst"
+  ],
+  "duration": "2 years",
+  "text": {
+    "en": {
+      "title": "MCA",
+      "summary": "Master of Computer Applications."
+    },
+    "hi": {
+      "title": "एमसीए"
+    },
+    "mr": {
+      "title": "एमसीए"
+    }
+  }
+}

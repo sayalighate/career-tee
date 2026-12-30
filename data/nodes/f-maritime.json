@@ -1,0 +1,21 @@
+{
+  "id": "f-maritime",
+  "kind": "field",
+  "next": [
+    "imu-cet",
+    "marine-engineer",
+    "merchant-navy-officer"
+  ],
+  "text": {
+    "en": {
+      "title": "Maritime & Merchant Navy",
+      "summary": "Ships, ports and shipping careers."
+    },
+    "hi": {
+      "title": "समुद्री और मर्चेंट नेवी"
+    },
+    "mr": {
+      "title": "सागरी व मर्चंट नेव्ही"
+    }
+  }
+}
