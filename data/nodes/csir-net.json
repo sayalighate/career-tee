@@ -12,10 +12,18 @@
       "summary": "Fellowship and lectureship in science."
     },
     "hi": {
-      "title": "सीएसआईआर-यूजीसी नेट"
+      "title": "सीएसआईआर-यूजीसी नेट",
+      "summary": "विज्ञान में फेलोशिप और लेक्चररशिप।"
     },
     "mr": {
-      "title": "सीएसआयआर-यूजीसी नेट"
+      "title": "सीएसआयआर-यूजीसी नेट",
+      "summary": "विज्ञानात फेलोशिप व अधिव्याख्याता पात्रता."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://csirnet.nta.ac.in",
+      "label": "CSIR NET (NTA)"
+    }
+  ]
 }

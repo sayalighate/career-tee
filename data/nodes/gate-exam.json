@@ -11,10 +11,18 @@
       "summary": "Exam for M.Tech admission and PSU jobs."
     },
     "hi": {
-      "title": "गेट (GATE)"
+      "title": "गेट (GATE)",
+      "summary": "M.Tech प्रवेश और PSU नौकरियों के लिए परीक्षा।"
     },
     "mr": {
-      "title": "गेट (GATE)"
+      "title": "गेट (GATE)",
+      "summary": "M.Tech प्रवेश व PSU नोकऱ्यांसाठी परीक्षा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://gate2026.iitg.ac.in",
+      "label": "GATE 2026 (IIT Guwahati)"
+    }
+  ]
 }

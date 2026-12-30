@@ -12,10 +12,12 @@
       "summary": "Protecting nature, forests and climate."
     },
     "hi": {
-      "title": "पर्यावरण और वन"
+      "title": "पर्यावरण और वन",
+      "summary": "प्रकृति, वन और जलवायु की रक्षा।"
     },
     "mr": {
-      "title": "पर्यावरण व वनशास्त्र"
+      "title": "पर्यावरण व वनशास्त्र",
+      "summary": "निसर्ग, जंगले व हवामानाचे संरक्षण."
     }
   },
   "related": [

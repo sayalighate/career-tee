@@ -11,10 +11,18 @@
       "summary": "Entrance for IIMs and top MBA schools."
     },
     "hi": {
-      "title": "कैट (CAT)"
+      "title": "कैट (CAT)",
+      "summary": "IIM और शीर्ष MBA संस्थानों की प्रवेश परीक्षा।"
     },
     "mr": {
-      "title": "कॅट (CAT)"
+      "title": "कॅट (CAT)",
+      "summary": "IIM व आघाडीच्या MBA संस्थांची प्रवेश परीक्षा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://iimcat.ac.in",
+      "label": "CAT (official)"
+    }
+  ]
 }

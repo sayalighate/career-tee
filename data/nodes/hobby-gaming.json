@@ -11,10 +11,12 @@
       "summary": "Leads to game development, esports, IT."
     },
     "hi": {
-      "title": "गेमिंग"
+      "title": "गेमिंग",
+      "summary": "गेम डेवलपमेंट, ई-स्पोर्ट्स, आईटी की ओर।"
     },
     "mr": {
-      "title": "गेमिंग"
+      "title": "गेमिंग",
+      "summary": "गेम डेव्हलपमेंट, ई-स्पोर्ट्स, आयटीकडे नेते."
     }
   }
 }

@@ -11,10 +11,12 @@
       "summary": "Painting, sculpture, printmaking."
     },
     "hi": {
-      "title": "ललित कला"
+      "title": "ललित कला",
+      "summary": "चित्रकला, मूर्तिकला, प्रिंटमेकिंग।"
     },
     "mr": {
-      "title": "ललित कला"
+      "title": "ललित कला",
+      "summary": "चित्रकला, शिल्पकला, मुद्राचित्रण."
     }
   },
   "related": [

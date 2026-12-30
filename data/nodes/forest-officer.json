@@ -8,10 +8,12 @@
       "summary": "Protects forests and wildlife (IFS or state service)."
     },
     "hi": {
-      "title": "वन अधिकारी"
+      "title": "वन अधिकारी",
+      "summary": "वनों और वन्यजीवों की रक्षा (IFS या राज्य सेवा)।"
     },
     "mr": {
-      "title": "वन अधिकारी"
+      "title": "वन अधिकारी",
+      "summary": "जंगले व वन्यजीवांचे संरक्षण (IFS किंवा राज्य सेवा)."
     }
   }
 }

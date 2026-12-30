@@ -12,10 +12,12 @@
       "summary": "Indian Railways technical and non-technical jobs."
     },
     "hi": {
-      "title": "रेलवे"
+      "title": "रेलवे",
+      "summary": "भारतीय रेलवे की तकनीकी और गैर-तकनीकी नौकरियाँ।"
     },
     "mr": {
-      "title": "रेल्वे"
+      "title": "रेल्वे",
+      "summary": "भारतीय रेल्वेतील तांत्रिक व अतांत्रिक नोकऱ्या."
     }
   }
 }

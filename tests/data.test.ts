@@ -19,6 +19,12 @@ describe('data integrity', () => {
     for (const n of allNodes) for (const r of [...n.next, ...(n.related ?? [])]) expect(graph.has(r), `${n.id} -> ${r}`).toBe(true);
   });
   it('english title required', () => { for (const n of allNodes) expect(n.text.en?.title, n.id).toBeTruthy(); });
+  it('hand-written steps have Hindi and Marathi title and summary', () => {
+    for (const n of fileNodes) for (const l of ['hi', 'mr']) {
+      expect(n.text[l]?.title, `${n.id} ${l} title`).toBeTruthy();
+      if (n.text.en.summary) expect(n.text[l]?.summary, `${n.id} ${l} summary`).toBeTruthy();
+    }
+  });
   it('links are https with labels', () => {
     for (const n of allNodes) for (const l of n.links ?? []) { expect(l.url, n.id).toMatch(/^https:\/\//); expect(l.label).toBeTruthy(); }
   });

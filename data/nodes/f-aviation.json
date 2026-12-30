@@ -13,10 +13,12 @@
       "summary": "Pilots, engineers, crew and air traffic."
     },
     "hi": {
-      "title": "विमानन"
+      "title": "विमानन",
+      "summary": "पायलट, इंजीनियर, क्रू और हवाई यातायात।"
     },
     "mr": {
-      "title": "विमानसेवा"
+      "title": "विमानसेवा",
+      "summary": "वैमानिक, अभियंते, क्रू व हवाई वाहतूक."
     }
   }
 }

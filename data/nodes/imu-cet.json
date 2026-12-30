@@ -12,10 +12,18 @@
       "summary": "Entry to Indian Maritime University courses."
     },
     "hi": {
-      "title": "आईएमयू-सीईटी"
+      "title": "आईएमयू-सीईटी",
+      "summary": "भारतीय समुद्री विश्वविद्यालय के कोर्सों में प्रवेश।"
     },
     "mr": {
-      "title": "आयएमयू-सीईटी"
+      "title": "आयएमयू-सीईटी",
+      "summary": "भारतीय सागरी विद्यापीठाच्या अभ्यासक्रमांत प्रवेश."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.imu.edu.in",
+      "label": "Indian Maritime University"
+    }
+  ]
 }

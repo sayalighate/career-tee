@@ -15,10 +15,12 @@
       "summary": "School and college teaching."
     },
     "hi": {
-      "title": "शिक्षा और अध्यापन"
+      "title": "शिक्षा और अध्यापन",
+      "summary": "स्कूल और कॉलेज में पढ़ाना।"
     },
     "mr": {
-      "title": "शिक्षण"
+      "title": "शिक्षण",
+      "summary": "शाळा व महाविद्यालयात अध्यापन."
     }
   },
   "related": [

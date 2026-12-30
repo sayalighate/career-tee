@@ -12,10 +12,12 @@
       "summary": "Physical education degree."
     },
     "hi": {
-      "title": "बी.पी.एड"
+      "title": "बी.पी.एड",
+      "summary": "शारीरिक शिक्षा डिग्री।"
     },
     "mr": {
-      "title": "बी.पी.एड"
+      "title": "बी.पी.एड",
+      "summary": "शारीरिक शिक्षण पदवी."
     }
   }
 }

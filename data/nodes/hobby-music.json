@@ -11,10 +11,12 @@
       "summary": "Singing or playing an instrument. Leads to music careers, teaching, therapy."
     },
     "hi": {
-      "title": "संगीत"
+      "title": "संगीत",
+      "summary": "गाना या वाद्य बजाना। संगीत करियर, शिक्षण, थेरेपी की ओर।"
     },
     "mr": {
-      "title": "संगीत"
+      "title": "संगीत",
+      "summary": "गाणे किंवा वाद्य वाजवणे. संगीत करिअर, अध्यापन, थेरपीकडे नेते."
     }
   }
 }

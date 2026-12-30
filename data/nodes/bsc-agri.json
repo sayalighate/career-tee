@@ -13,10 +13,12 @@
       "summary": "Agriculture degree."
     },
     "hi": {
-      "title": "बी.एससी कृषि"
+      "title": "बी.एससी कृषि",
+      "summary": "कृषि डिग्री।"
     },
     "mr": {
-      "title": "बी.एससी कृषी"
+      "title": "बी.एससी कृषी",
+      "summary": "कृषी पदवी."
     }
   }
 }

@@ -11,10 +11,18 @@
       "summary": "Aptitude test for architecture."
     },
     "hi": {
-      "title": "नाटा (NATA)"
+      "title": "नाटा (NATA)",
+      "summary": "वास्तुकला के लिए योग्यता परीक्षा।"
     },
     "mr": {
-      "title": "नाटा (NATA)"
+      "title": "नाटा (NATA)",
+      "summary": "वास्तुकलेसाठी अभियोग्यता परीक्षा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.nata.in",
+      "label": "NATA (Council of Architecture)"
+    }
+  ]
 }

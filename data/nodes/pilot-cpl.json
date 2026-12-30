@@ -11,10 +11,18 @@
       "summary": "Flying training after Class 12 with Physics and Maths."
     },
     "hi": {
-      "title": "कमर्शियल पायलट लाइसेंस (CPL)"
+      "title": "कमर्शियल पायलट लाइसेंस (CPL)",
+      "summary": "भौतिकी और गणित के साथ कक्षा 12 के बाद उड़ान प्रशिक्षण।"
     },
     "mr": {
-      "title": "कमर्शियल पायलट लायसन्स (CPL)"
+      "title": "कमर्शियल पायलट लायसन्स (CPL)",
+      "summary": "भौतिकशास्त्र व गणितासह इयत्ता 12 नंतर उड्डाण प्रशिक्षण."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.dgca.gov.in",
+      "label": "DGCA"
+    }
+  ]
 }

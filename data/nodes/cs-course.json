@@ -11,10 +11,18 @@
       "summary": "Professional course on company law and compliance."
     },
     "hi": {
-      "title": "कंपनी सेक्रेटरी (CS)"
+      "title": "कंपनी सेक्रेटरी (CS)",
+      "summary": "कंपनी कानून और अनुपालन का पेशेवर कोर्स।"
     },
     "mr": {
-      "title": "कंपनी सेक्रेटरी (CS)"
+      "title": "कंपनी सेक्रेटरी (CS)",
+      "summary": "कंपनी कायदा व अनुपालनाचा व्यावसायिक अभ्यासक्रम."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.icsi.edu",
+      "label": "ICSI"
+    }
+  ]
 }

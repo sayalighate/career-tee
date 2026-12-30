@@ -1,4 +1,4 @@
-export type Kind = 'stage' | 'exam' | 'course' | 'field' | 'job' | 'hobby' | 'skill' | 'family';
+﻿export type Kind = 'stage' | 'exam' | 'course' | 'field' | 'job' | 'hobby' | 'skill' | 'family';
 export const KINDS: Kind[] = ['stage', 'exam', 'course', 'field', 'family', 'job', 'hobby', 'skill'];
 
 export interface Text {
@@ -19,5 +19,6 @@ export interface NodeData {
   duration?: string;
   links?: Link[];
   /** `en` is required, other languages optional (fall back to en) */
-  text: { en: Text } & Record<string, Text>;
+  text: { en: Text } & Record<string, Partial<Text>>;
 }
+

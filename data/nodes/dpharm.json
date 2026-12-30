@@ -12,10 +12,12 @@
       "summary": "Diploma in pharmacy."
     },
     "hi": {
-      "title": "डी.फार्म"
+      "title": "डी.फार्म",
+      "summary": "फार्मेसी में डिप्लोमा।"
     },
     "mr": {
-      "title": "डी.फार्म"
+      "title": "डी.फार्म",
+      "summary": "फार्मसी पदविका."
     }
   }
 }

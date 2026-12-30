@@ -14,10 +14,12 @@
       "summary": "Hotels, restaurants, travel and tourism."
     },
     "hi": {
-      "title": "आतिथ्य और पर्यटन"
+      "title": "आतिथ्य और पर्यटन",
+      "summary": "होटल, रेस्टोरेंट, यात्रा और पर्यटन।"
     },
     "mr": {
-      "title": "आतिथ्य व पर्यटन"
+      "title": "आतिथ्य व पर्यटन",
+      "summary": "हॉटेल, उपाहारगृहे, प्रवास व पर्यटन."
     }
   },
   "related": [

@@ -13,10 +13,12 @@
       "summary": "Buildings, roads and infrastructure work."
     },
     "hi": {
-      "title": "निर्माण"
+      "title": "निर्माण",
+      "summary": "इमारतें, सड़कें और बुनियादी ढाँचा।"
     },
     "mr": {
-      "title": "बांधकाम"
+      "title": "बांधकाम",
+      "summary": "इमारती, रस्ते व पायाभूत सुविधा."
     }
   }
 }

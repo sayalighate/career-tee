@@ -11,10 +11,18 @@
       "summary": "Eligibility for assistant professor and JRF."
     },
     "hi": {
-      "title": "यूजीसी नेट"
+      "title": "यूजीसी नेट",
+      "summary": "असिस्टेंट प्रोफेसर और JRF की पात्रता।"
     },
     "mr": {
-      "title": "यूजीसी नेट"
+      "title": "यूजीसी नेट",
+      "summary": "सहायक प्राध्यापक व JRF पात्रता."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://ugcnet.nta.ac.in",
+      "label": "UGC NET (NTA)"
+    }
+  ]
 }

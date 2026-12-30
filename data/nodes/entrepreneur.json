@@ -8,10 +8,12 @@
       "summary": "Starts and runs a business."
     },
     "hi": {
-      "title": "उद्यमी"
+      "title": "उद्यमी",
+      "summary": "व्यवसाय शुरू करता और चलाता है।"
     },
     "mr": {
-      "title": "उद्योजक"
+      "title": "उद्योजक",
+      "summary": "व्यवसाय सुरू करतो व चालवतो."
     }
   }
 }

@@ -17,13 +17,21 @@
       "summary": "Crops, horticulture, dairy, fisheries, forestry and farm business."
     },
     "hi": {
-      "title": "कृषि और संबद्ध क्षेत्र"
+      "title": "कृषि और संबद्ध क्षेत्र",
+      "summary": "फसलें, बागवानी, डेयरी, मत्स्य पालन, वानिकी और कृषि व्यवसाय।"
     },
     "mr": {
-      "title": "कृषी व संलग्न क्षेत्रे"
+      "title": "कृषी व संलग्न क्षेत्रे",
+      "summary": "पिके, फलोत्पादन, दुग्धव्यवसाय, मत्स्यव्यवसाय, वनीकरण व कृषी व्यवसाय."
     }
   },
   "related": [
     "hobby-gardening"
+  ],
+  "links": [
+    {
+      "url": "https://icar.org.in",
+      "label": "ICAR"
+    }
   ]
 }

@@ -8,10 +8,12 @@
       "summary": "Furniture and woodwork."
     },
     "hi": {
-      "title": "बढ़ई"
+      "title": "बढ़ई",
+      "summary": "फर्नीचर और लकड़ी का काम।"
     },
     "mr": {
-      "title": "सुतार"
+      "title": "सुतार",
+      "summary": "फर्निचर व लाकूडकाम."
     }
   }
 }

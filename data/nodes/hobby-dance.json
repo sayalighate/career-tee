@@ -11,10 +11,12 @@
       "summary": "Classical, folk or modern dance."
     },
     "hi": {
-      "title": "नृत्य"
+      "title": "नृत्य",
+      "summary": "शास्त्रीय, लोक या आधुनिक नृत्य।"
     },
     "mr": {
-      "title": "नृत्य"
+      "title": "नृत्य",
+      "summary": "शास्त्रीय, लोक किंवा आधुनिक नृत्य."
     }
   }
 }

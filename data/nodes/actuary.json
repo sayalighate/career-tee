@@ -8,10 +8,12 @@
       "summary": "Calculates risk with maths and statistics."
     },
     "hi": {
-      "title": "बीमांकक"
+      "title": "बीमांकक",
+      "summary": "गणित और सांख्यिकी से जोखिम की गणना करता है।"
     },
     "mr": {
-      "title": "विमांकक"
+      "title": "विमांकक",
+      "summary": "गणित व सांख्यिकीने जोखमीचे गणित करतो."
     }
   }
 }

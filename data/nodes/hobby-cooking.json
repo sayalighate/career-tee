@@ -12,10 +12,12 @@
       "summary": "Leads to hotel management, food technology, catering."
     },
     "hi": {
-      "title": "खाना बनाना"
+      "title": "खाना बनाना",
+      "summary": "होटल मैनेजमेंट, खाद्य प्रौद्योगिकी, कैटरिंग की ओर।"
     },
     "mr": {
-      "title": "स्वयंपाक"
+      "title": "स्वयंपाक",
+      "summary": "हॉटेल व्यवस्थापन, अन्नतंत्रज्ञान, केटरिंगकडे नेते."
     }
   }
 }

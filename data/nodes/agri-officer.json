@@ -8,10 +8,12 @@
       "summary": "Government agriculture extension and policy."
     },
     "hi": {
-      "title": "कृषि अधिकारी"
+      "title": "कृषि अधिकारी",
+      "summary": "सरकारी कृषि विस्तार और नीति।"
     },
     "mr": {
-      "title": "कृषी अधिकारी"
+      "title": "कृषी अधिकारी",
+      "summary": "शासकीय कृषी विस्तार व धोरण."
     }
   }
 }

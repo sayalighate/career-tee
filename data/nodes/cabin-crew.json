@@ -8,10 +8,12 @@
       "summary": "In-flight service and safety."
     },
     "hi": {
-      "title": "केबिन क्रू"
+      "title": "केबिन क्रू",
+      "summary": "उड़ान में सेवा और सुरक्षा।"
     },
     "mr": {
-      "title": "केबिन क्रू"
+      "title": "केबिन क्रू",
+      "summary": "विमानातील सेवा व सुरक्षा."
     }
   }
 }

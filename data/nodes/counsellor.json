@@ -8,10 +8,12 @@
       "summary": "School, career and mental-health counselling."
     },
     "hi": {
-      "title": "परामर्शदाता"
+      "title": "परामर्शदाता",
+      "summary": "स्कूल, करियर और मानसिक स्वास्थ्य परामर्श।"
     },
     "mr": {
-      "title": "समुपदेशक"
+      "title": "समुपदेशक",
+      "summary": "शाळा, करिअर व मानसिक आरोग्य समुपदेशन."
     }
   }
 }

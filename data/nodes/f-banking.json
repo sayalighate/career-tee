@@ -12,10 +12,12 @@
       "summary": "Public and private sector banks."
     },
     "hi": {
-      "title": "बैंकिंग"
+      "title": "बैंकिंग",
+      "summary": "सरकारी और निजी क्षेत्र के बैंक।"
     },
     "mr": {
-      "title": "बँकिंग"
+      "title": "बँकिंग",
+      "summary": "सरकारी व खासगी क्षेत्रातील बँका."
     }
   }
 }

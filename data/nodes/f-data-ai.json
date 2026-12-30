@@ -13,10 +13,12 @@
       "summary": "Analysing data and building intelligent systems."
     },
     "hi": {
-      "title": "डेटा साइंस और एआई"
+      "title": "डेटा साइंस और एआई",
+      "summary": "डेटा विश्लेषण और बुद्धिमान सिस्टम बनाना।"
     },
     "mr": {
-      "title": "डेटा सायन्स व एआय"
+      "title": "डेटा सायन्स व एआय",
+      "summary": "डेटा विश्लेषण व बुद्धिमान प्रणाली तयार करणे."
     }
   },
   "related": [

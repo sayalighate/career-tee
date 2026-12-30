@@ -13,10 +13,12 @@
       "summary": "Computer applications degree."
     },
     "hi": {
-      "title": "बीसीए"
+      "title": "बीसीए",
+      "summary": "कंप्यूटर एप्लिकेशन डिग्री।"
     },
     "mr": {
-      "title": "बीसीए"
+      "title": "बीसीए",
+      "summary": "संगणक उपयोजन पदवी."
     }
   }
 }

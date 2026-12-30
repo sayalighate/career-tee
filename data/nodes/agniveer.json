@@ -11,10 +11,18 @@
       "summary": "Soldier entry after Class 10/12."
     },
     "hi": {
-      "title": "अग्निवीर (अग्निपथ)"
+      "title": "अग्निवीर (अग्निपथ)",
+      "summary": "कक्षा 10/12 के बाद सैनिक के रूप में प्रवेश।"
     },
     "mr": {
-      "title": "अग्निवीर (अग्निपथ)"
+      "title": "अग्निवीर (अग्निपथ)",
+      "summary": "इयत्ता 10/12 नंतर सैनिक म्हणून प्रवेश."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://joinindianarmy.nic.in",
+      "label": "Join Indian Army"
+    }
+  ]
 }

@@ -11,10 +11,12 @@
       "summary": "Fine arts degree."
     },
     "hi": {
-      "title": "बीएफए"
+      "title": "बीएफए",
+      "summary": "ललित कला डिग्री।"
     },
     "mr": {
-      "title": "बीएफए"
+      "title": "बीएफए",
+      "summary": "ललित कला पदवी."
     }
   }
 }

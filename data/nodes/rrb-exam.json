@@ -11,10 +11,18 @@
       "summary": "Technical and non-technical railway jobs."
     },
     "hi": {
-      "title": "रेलवे भर्ती (RRB NTPC / ग्रुप D / ALP)"
+      "title": "रेलवे भर्ती (RRB NTPC / ग्रुप D / ALP)",
+      "summary": "रेलवे की तकनीकी और गैर-तकनीकी नौकरियाँ।"
     },
     "mr": {
-      "title": "रेल्वे भरती (RRB NTPC / ग्रुप D / ALP)"
+      "title": "रेल्वे भरती (RRB NTPC / ग्रुप D / ALP)",
+      "summary": "रेल्वेतील तांत्रिक व अतांत्रिक नोकऱ्या."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://indianrailways.gov.in",
+      "label": "Indian Railways"
+    }
+  ]
 }

@@ -8,10 +8,12 @@
       "summary": "Rehabilitation and movement therapy."
     },
     "hi": {
-      "title": "फिजियोथेरेपिस्ट"
+      "title": "फिजियोथेरेपिस्ट",
+      "summary": "पुनर्वास और गति चिकित्सा।"
     },
     "mr": {
-      "title": "फिजिओथेरपिस्ट"
+      "title": "फिजिओथेरपिस्ट",
+      "summary": "पुनर्वसन व हालचाल उपचार."
     }
   }
 }

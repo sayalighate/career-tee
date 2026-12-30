@@ -12,10 +12,18 @@
       "summary": "Medicines: making, testing and dispensing."
     },
     "hi": {
-      "title": "फार्मेसी"
+      "title": "फार्मेसी",
+      "summary": "दवाइयाँ: बनाना, जाँचना और देना।"
     },
     "mr": {
-      "title": "औषधनिर्माणशास्त्र (फार्मसी)"
+      "title": "औषधनिर्माणशास्त्र (फार्मसी)",
+      "summary": "औषधे: तयार करणे, तपासणे व देणे."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.pci.nic.in",
+      "label": "Pharmacy Council of India"
+    }
+  ]
 }

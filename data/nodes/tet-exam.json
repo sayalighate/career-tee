@@ -11,10 +11,18 @@
       "summary": "Eligibility test to teach in schools."
     },
     "hi": {
-      "title": "टीईटी / सीटीईटी"
+      "title": "टीईटी / सीटीईटी",
+      "summary": "स्कूलों में पढ़ाने की पात्रता परीक्षा।"
     },
     "mr": {
-      "title": "टीईटी / सीटीईटी"
+      "title": "टीईटी / सीटीईटी",
+      "summary": "शाळांत शिकवण्यासाठी पात्रता परीक्षा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://ctet.nic.in",
+      "label": "CTET (CBSE)"
+    }
+  ]
 }

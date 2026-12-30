@@ -11,10 +11,18 @@
       "summary": "Teaching degree for schools."
     },
     "hi": {
-      "title": "बी.एड"
+      "title": "बी.एड",
+      "summary": "स्कूलों में पढ़ाने की डिग्री।"
     },
     "mr": {
-      "title": "बी.एड"
+      "title": "बी.एड",
+      "summary": "शाळांमध्ये शिकवण्याची पदवी."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://ncte.gov.in",
+      "label": "NCTE"
+    }
+  ]
 }

@@ -8,10 +8,12 @@
       "summary": "Sells and services insurance."
     },
     "hi": {
-      "title": "बीमा सलाहकार"
+      "title": "बीमा सलाहकार",
+      "summary": "बीमा बेचता और सेवा देता है।"
     },
     "mr": {
-      "title": "विमा सल्लागार"
+      "title": "विमा सल्लागार",
+      "summary": "विमा विकतो व सेवा देतो."
     }
   }
 }

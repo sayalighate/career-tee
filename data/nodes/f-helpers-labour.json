@@ -8,10 +8,12 @@
       "summary": "Entry-level support work that needs little formal education and can lead to skilled trades."
     },
     "hi": {
-      "title": "सहायक और सामान्य कार्य"
+      "title": "सहायक और सामान्य कार्य",
+      "summary": "कम औपचारिक शिक्षा वाला शुरुआती काम, जो कुशल व्यवसायों तक ले जा सकता है।"
     },
     "mr": {
-      "title": "मदतनीस व सामान्य काम"
+      "title": "मदतनीस व सामान्य काम",
+      "summary": "कमी औपचारिक शिक्षणाचे सुरुवातीचे काम, जे कुशल व्यवसायांकडे नेऊ शकते."
     }
   }
 }

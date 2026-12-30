@@ -13,10 +13,12 @@
       "summary": "Fabrics, garments and fashion business."
     },
     "hi": {
-      "title": "वस्त्र और फैशन"
+      "title": "वस्त्र और फैशन",
+      "summary": "कपड़ा, परिधान और फैशन व्यवसाय।"
     },
     "mr": {
-      "title": "वस्त्रोद्योग व फॅशन"
+      "title": "वस्त्रोद्योग व फॅशन",
+      "summary": "कापड, कपडे व फॅशन व्यवसाय."
     }
   },
   "related": [

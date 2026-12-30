@@ -8,10 +8,12 @@
       "summary": "Written translation."
     },
     "hi": {
-      "title": "अनुवादक"
+      "title": "अनुवादक",
+      "summary": "लिखित अनुवाद।"
     },
     "mr": {
-      "title": "अनुवादक"
+      "title": "अनुवादक",
+      "summary": "लिखित भाषांतर."
     }
   }
 }

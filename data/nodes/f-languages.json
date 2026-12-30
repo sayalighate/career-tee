@@ -12,10 +12,12 @@
       "summary": "Translation, interpretation and linguistics."
     },
     "hi": {
-      "title": "भाषाएँ और अनुवाद"
+      "title": "भाषाएँ और अनुवाद",
+      "summary": "अनुवाद, दुभाषिया और भाषा विज्ञान।"
     },
     "mr": {
-      "title": "भाषा व अनुवाद"
+      "title": "भाषा व अनुवाद",
+      "summary": "भाषांतर, दुभाषी व भाषाशास्त्र."
     }
   },
   "related": [

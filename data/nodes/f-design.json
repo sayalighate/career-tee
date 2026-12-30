@@ -15,10 +15,12 @@
       "summary": "Graphic, product, UX, fashion and interiors."
     },
     "hi": {
-      "title": "डिज़ाइन"
+      "title": "डिज़ाइन",
+      "summary": "ग्राफिक, प्रोडक्ट, UX, फैशन और इंटीरियर।"
     },
     "mr": {
-      "title": "डिझाईन"
+      "title": "डिझाईन",
+      "summary": "ग्राफिक, उत्पादन, UX, फॅशन व इंटीरियर."
     }
   },
   "related": [

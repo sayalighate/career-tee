@@ -11,10 +11,18 @@
       "summary": "Officer entry to IMA, Navy, Air Force academies after graduation."
     },
     "hi": {
-      "title": "सीडीएस (CDS)"
+      "title": "सीडीएस (CDS)",
+      "summary": "स्नातक के बाद IMA, नौसेना, वायुसेना अकादमी में अधिकारी प्रवेश।"
     },
     "mr": {
-      "title": "सीडीएस (CDS)"
+      "title": "सीडीएस (CDS)",
+      "summary": "पदवीनंतर IMA, नौदल, हवाईदल अकादमीत अधिकारी प्रवेश."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://upsc.gov.in",
+      "label": "UPSC"
+    }
+  ]
 }

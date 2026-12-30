@@ -8,10 +8,12 @@
       "summary": "Professional cooking."
     },
     "hi": {
-      "title": "शेफ"
+      "title": "शेफ",
+      "summary": "पेशेवर खाना बनाना।"
     },
     "mr": {
-      "title": "आचारी (शेफ)"
+      "title": "आचारी (शेफ)",
+      "summary": "व्यावसायिक स्वयंपाक."
     }
   }
 }

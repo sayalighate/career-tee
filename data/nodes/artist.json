@@ -8,10 +8,12 @@
       "summary": "Painter, sculptor or illustrator."
     },
     "hi": {
-      "title": "कलाकार"
+      "title": "कलाकार",
+      "summary": "चित्रकार, मूर्तिकार या इलस्ट्रेटर।"
     },
     "mr": {
-      "title": "कलाकार"
+      "title": "कलाकार",
+      "summary": "चित्रकार, शिल्पकार किंवा इलस्ट्रेटर."
     }
   }
 }

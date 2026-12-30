@@ -12,10 +12,18 @@
       "summary": "Health of animals and livestock."
     },
     "hi": {
-      "title": "पशु चिकित्सा विज्ञान"
+      "title": "पशु चिकित्सा विज्ञान",
+      "summary": "पशुओं और मवेशियों का स्वास्थ्य।"
     },
     "mr": {
-      "title": "पशुवैद्यकीय शास्त्र"
+      "title": "पशुवैद्यकीय शास्त्र",
+      "summary": "प्राणी व पशुधनाचे आरोग्य."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://vci.dahd.gov.in",
+      "label": "Veterinary Council of India"
+    }
+  ]
 }

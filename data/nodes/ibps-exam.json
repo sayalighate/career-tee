@@ -11,10 +11,22 @@
       "summary": "Clerk and PO recruitment in banks."
     },
     "hi": {
-      "title": "आईबीपीएस / एसबीआई बैंक परीक्षा"
+      "title": "आईबीपीएस / एसबीआई बैंक परीक्षा",
+      "summary": "बैंकों में क्लर्क और PO भर्ती।"
     },
     "mr": {
-      "title": "आयबीपीएस / एसबीआय बँक परीक्षा"
+      "title": "आयबीपीएस / एसबीआय बँक परीक्षा",
+      "summary": "बँकांमध्ये लिपिक व PO भरती."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.ibps.in",
+      "label": "IBPS"
+    },
+    {
+      "url": "https://bank.sbi/web/careers",
+      "label": "SBI Careers"
+    }
+  ]
 }

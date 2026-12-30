@@ -11,10 +11,18 @@
       "summary": "Architecture degree."
     },
     "hi": {
-      "title": "बी.आर्क"
+      "title": "बी.आर्क",
+      "summary": "वास्तुकला डिग्री।"
     },
     "mr": {
-      "title": "बी.आर्क"
+      "title": "बी.आर्क",
+      "summary": "वास्तुकला पदवी."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.coa.gov.in",
+      "label": "Council of Architecture"
+    }
+  ]
 }

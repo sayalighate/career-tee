@@ -8,10 +8,12 @@
       "summary": "Officer in state police."
     },
     "hi": {
-      "title": "पुलिस अधिकारी (SI / DSP)"
+      "title": "पुलिस अधिकारी (SI / DSP)",
+      "summary": "राज्य पुलिस में अधिकारी।"
     },
     "mr": {
-      "title": "पोलीस अधिकारी (SI / DSP)"
+      "title": "पोलीस अधिकारी (SI / DSP)",
+      "summary": "राज्य पोलिसांत अधिकारी."
     }
   }
 }

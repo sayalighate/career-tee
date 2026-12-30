@@ -11,10 +11,12 @@
       "summary": "Specialist doctor degree after MBBS via NEET-PG."
     },
     "hi": {
-      "title": "एमडी / एमएस (विशेषज्ञता)"
+      "title": "एमडी / एमएस (विशेषज्ञता)",
+      "summary": "NEET-PG से MBBS के बाद विशेषज्ञ डॉक्टर डिग्री।"
     },
     "mr": {
-      "title": "एमडी / एमएस (विशेषज्ञता)"
+      "title": "एमडी / एमएस (विशेषज्ञता)",
+      "summary": "NEET-PG द्वारे MBBS नंतर तज्ज्ञ डॉक्टर पदवी."
     }
   }
 }

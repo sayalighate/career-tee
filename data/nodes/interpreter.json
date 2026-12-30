@@ -8,10 +8,12 @@
       "summary": "Spoken translation."
     },
     "hi": {
-      "title": "दुभाषिया"
+      "title": "दुभाषिया",
+      "summary": "मौखिक अनुवाद।"
     },
     "mr": {
-      "title": "दुभाषी"
+      "title": "दुभाषी",
+      "summary": "मौखिक भाषांतर."
     }
   }
 }

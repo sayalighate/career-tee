@@ -16,10 +16,18 @@
       "summary": "Hands-on trades with strong demand. Can lead to own business."
     },
     "hi": {
-      "title": "कुशल व्यवसाय"
+      "title": "कुशल व्यवसाय",
+      "summary": "व्यावहारिक कौशल वाले काम जिनकी माँग अधिक है। अपना व्यवसाय भी शुरू कर सकते हैं।"
     },
     "mr": {
-      "title": "कौशल्य व्यवसाय"
+      "title": "कौशल्य व्यवसाय",
+      "summary": "मागणी असलेले प्रात्यक्षिक कौशल्य व्यवसाय. स्वतःचा व्यवसायही सुरू करता येतो."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.skillindiadigital.gov.in",
+      "label": "Skill India Digital"
+    }
+  ]
 }

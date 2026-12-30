@@ -26,5 +26,11 @@
       "title": "एमबीबीएस",
       "summary": "1 वर्षाच्या इंटर्नशिपसह वैद्यकीय पदवी."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.nmc.org.in",
+      "label": "National Medical Commission"
+    }
+  ]
 }

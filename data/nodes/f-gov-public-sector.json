@@ -15,10 +15,18 @@
       "summary": "Exams for SSC, railways, banks, PSUs and state services."
     },
     "hi": {
-      "title": "सरकारी और सार्वजनिक क्षेत्र की नौकरियाँ"
+      "title": "सरकारी और सार्वजनिक क्षेत्र की नौकरियाँ",
+      "summary": "SSC, रेलवे, बैंक, PSU और राज्य सेवाओं की परीक्षाएँ।"
     },
     "mr": {
-      "title": "शासकीय व सार्वजनिक क्षेत्रातील नोकऱ्या"
+      "title": "शासकीय व सार्वजनिक क्षेत्रातील नोकऱ्या",
+      "summary": "SSC, रेल्वे, बँका, PSU व राज्य सेवांच्या परीक्षा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.ncs.gov.in",
+      "label": "National Career Service"
+    }
+  ]
 }

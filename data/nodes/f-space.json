@@ -12,10 +12,18 @@
       "summary": "ISRO, satellites, aircraft design."
     },
     "hi": {
-      "title": "अंतरिक्ष और एयरोस्पेस"
+      "title": "अंतरिक्ष और एयरोस्पेस",
+      "summary": "इसरो, उपग्रह, विमान डिज़ाइन।"
     },
     "mr": {
-      "title": "अवकाश व एरोस्पेस"
+      "title": "अवकाश व एरोस्पेस",
+      "summary": "इस्रो, उपग्रह, विमान आरेखन."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://www.isro.gov.in",
+      "label": "ISRO"
+    }
+  ]
 }

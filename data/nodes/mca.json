@@ -13,10 +13,12 @@
       "summary": "Master of Computer Applications."
     },
     "hi": {
-      "title": "एमसीए"
+      "title": "एमसीए",
+      "summary": "मास्टर ऑफ कंप्यूटर एप्लिकेशन।"
     },
     "mr": {
-      "title": "एमसीए"
+      "title": "एमसीए",
+      "summary": "मास्टर ऑफ कॉम्प्युटर अॅप्लिकेशन्स."
     }
   }
 }

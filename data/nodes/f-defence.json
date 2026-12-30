@@ -13,13 +13,29 @@
       "summary": "Serve as officer or soldier."
     },
     "hi": {
-      "title": "रक्षा (थल, जल, वायु सेना)"
+      "title": "रक्षा (थल, जल, वायु सेना)",
+      "summary": "अधिकारी या सैनिक के रूप में सेवा।"
     },
     "mr": {
-      "title": "संरक्षण (लष्कर, नौदल, हवाईदल)"
+      "title": "संरक्षण (लष्कर, नौदल, हवाईदल)",
+      "summary": "अधिकारी किंवा सैनिक म्हणून सेवा."
     }
   },
   "related": [
     "hobby-sports"
+  ],
+  "links": [
+    {
+      "url": "https://joinindianarmy.nic.in",
+      "label": "Indian Army"
+    },
+    {
+      "url": "https://www.joinindiannavy.gov.in",
+      "label": "Indian Navy"
+    },
+    {
+      "url": "https://indianairforce.nic.in",
+      "label": "Indian Air Force"
+    }
   ]
 }

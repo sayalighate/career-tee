@@ -8,10 +8,12 @@
       "summary": "Income tax and GST advice."
     },
     "hi": {
-      "title": "कर सलाहकार"
+      "title": "कर सलाहकार",
+      "summary": "आयकर और GST सलाह।"
     },
     "mr": {
-      "title": "कर सल्लागार"
+      "title": "कर सल्लागार",
+      "summary": "आयकर व GST सल्ला."
     }
   }
 }

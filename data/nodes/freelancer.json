@@ -8,10 +8,12 @@
       "summary": "Independent work for clients."
     },
     "hi": {
-      "title": "फ्रीलांसर"
+      "title": "फ्रीलांसर",
+      "summary": "ग्राहकों के लिए स्वतंत्र काम।"
     },
     "mr": {
-      "title": "फ्रीलान्सर"
+      "title": "फ्रीलान्सर",
+      "summary": "ग्राहकांसाठी स्वतंत्र काम."
     }
   }
 }

@@ -11,10 +11,22 @@
       "summary": "State administrative and police services."
     },
     "hi": {
-      "title": "राज्य लोक सेवा आयोग (MPSC, UPPSC...)"
+      "title": "राज्य लोक सेवा आयोग (MPSC, UPPSC...)",
+      "summary": "राज्य प्रशासनिक और पुलिस सेवाएँ।"
     },
     "mr": {
-      "title": "राज्य लोकसेवा आयोग (MPSC, UPPSC...)"
+      "title": "राज्य लोकसेवा आयोग (MPSC, UPPSC...)",
+      "summary": "राज्य प्रशासकीय व पोलीस सेवा."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://mpsc.gov.in",
+      "label": "MPSC (Maharashtra)"
+    },
+    {
+      "url": "https://uppsc.up.nic.in",
+      "label": "UPPSC (Uttar Pradesh)"
+    }
+  ]
 }

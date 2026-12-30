@@ -8,10 +8,12 @@
       "summary": "Drivers, operators of heavy vehicles and mobile machines."
     },
     "hi": {
-      "title": "परिवहन और ड्राइविंग"
+      "title": "परिवहन और ड्राइविंग",
+      "summary": "ड्राइवर, भारी वाहन और मोबाइल मशीन ऑपरेटर।"
     },
     "mr": {
-      "title": "वाहतूक व वाहनचालन"
+      "title": "वाहतूक व वाहनचालन",
+      "summary": "चालक, अवजड वाहने व फिरती यंत्रे चालवणारे."
     }
   }
 }

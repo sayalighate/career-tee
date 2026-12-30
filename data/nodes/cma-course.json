@@ -12,10 +12,18 @@
       "summary": "Professional course in cost and management accounting."
     },
     "hi": {
-      "title": "कॉस्ट अकाउंटेंट (CMA)"
+      "title": "कॉस्ट अकाउंटेंट (CMA)",
+      "summary": "कॉस्ट और मैनेजमेंट अकाउंटिंग का पेशेवर कोर्स।"
     },
     "mr": {
-      "title": "कॉस्ट अकाउंटंट (CMA)"
+      "title": "कॉस्ट अकाउंटंट (CMA)",
+      "summary": "खर्च व व्यवस्थापन लेखांकनाचा व्यावसायिक अभ्यासक्रम."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://icmai.in",
+      "label": "ICMAI"
+    }
+  ]
 }

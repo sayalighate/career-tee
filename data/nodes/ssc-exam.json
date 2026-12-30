@@ -11,10 +11,18 @@
       "summary": "Central government jobs."
     },
     "hi": {
-      "title": "एसएससी (CGL / CHSL / MTS)"
+      "title": "एसएससी (CGL / CHSL / MTS)",
+      "summary": "केंद्र सरकार की नौकरियाँ।"
     },
     "mr": {
-      "title": "एसएससी (CGL / CHSL / MTS)"
+      "title": "एसएससी (CGL / CHSL / MTS)",
+      "summary": "केंद्र सरकारच्या नोकऱ्या."
     }
-  }
+  },
+  "links": [
+    {
+      "url": "https://ssc.gov.in",
+      "label": "Staff Selection Commission"
+    }
+  ]
 }
