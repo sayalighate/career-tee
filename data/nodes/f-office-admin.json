@@ -1,0 +1,17 @@
+{
+  "id": "f-office-admin",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Office & Administrative Work",
+      "summary": "Clerks, typists, data entry, record keeping and customer information roles."
+    },
+    "hi": {
+      "title": "कार्यालय और प्रशासनिक कार्य"
+    },
+    "mr": {
+      "title": "कार्यालयीन व प्रशासकीय काम"
+    }
+  }
+}

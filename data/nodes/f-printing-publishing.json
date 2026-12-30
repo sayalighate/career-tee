@@ -1,0 +1,17 @@
+{
+  "id": "f-printing-publishing",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Printing & Publishing",
+      "summary": "Printing presses, binding and pre-press."
+    },
+    "hi": {
+      "title": "मुद्रण और प्रकाशन"
+    },
+    "mr": {
+      "title": "मुद्रण व प्रकाशन"
+    }
+  }
+}

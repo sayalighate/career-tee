@@ -7,7 +7,14 @@
     "f-hospitality",
     "f-agriculture",
     "f-it",
-    "f-construction"
+    "f-construction",
+    "f-retail-sales",
+    "f-office-admin",
+    "f-manufacturing",
+    "f-transport-driving",
+    "f-handicrafts",
+    "f-personal-care",
+    "f-security-protective"
   ],
   "duration": "2 years",
   "text": {

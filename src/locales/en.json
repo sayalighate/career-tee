@@ -56,5 +56,8 @@
   "f_submit": "Open on GitHub",
   "err_details": "Please write at least 10 characters.",
   "err_source": "The link must start with https://",
-  "err_name": "Please enter the name of the new step."
+  "err_name": "Please enter the name of the new step.",
+  "kind_family": "Job family",
+  "show_more": "Show more ({n})",
+  "source_nco": "Occupation list: NCO-2015, Ministry of Labour & Employment, Govt of India"
 }

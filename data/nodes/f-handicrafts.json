@@ -1,0 +1,17 @@
+{
+  "id": "f-handicrafts",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Handicrafts & Traditional Crafts",
+      "summary": "Pottery, weaving, jewellery, leather, bamboo and other crafts."
+    },
+    "hi": {
+      "title": "हस्तशिल्प और पारंपरिक कला"
+    },
+    "mr": {
+      "title": "हस्तकला व पारंपरिक कला"
+    }
+  }
+}

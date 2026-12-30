@@ -28,7 +28,13 @@
     "f-event-management",
     "f-textile-fashion",
     "f-architecture",
-    "f-gov-public-sector"
+    "f-gov-public-sector",
+    "f-office-admin",
+    "f-retail-sales",
+    "f-personal-care",
+    "f-handicrafts",
+    "f-printing-publishing",
+    "f-security-protective"
   ],
   "related": [
     "hobby-drawing",

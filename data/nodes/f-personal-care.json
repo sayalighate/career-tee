@@ -1,0 +1,17 @@
+{
+  "id": "f-personal-care",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Personal & Care Services",
+      "summary": "Child care, elder care and home health support."
+    },
+    "hi": {
+      "title": "व्यक्तिगत देखभाल सेवाएँ"
+    },
+    "mr": {
+      "title": "वैयक्तिक काळजी सेवा"
+    }
+  }
+}

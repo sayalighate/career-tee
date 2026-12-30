@@ -1,0 +1,17 @@
+{
+  "id": "f-security-protective",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Security & Protective Services",
+      "summary": "Guards, fire services and private security."
+    },
+    "hi": {
+      "title": "सुरक्षा सेवाएँ"
+    },
+    "mr": {
+      "title": "सुरक्षा सेवा"
+    }
+  }
+}

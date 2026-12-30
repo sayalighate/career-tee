@@ -1,0 +1,17 @@
+{
+  "id": "f-manufacturing",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Manufacturing & Plant Operations",
+      "summary": "Operating machines and plants in factories."
+    },
+    "hi": {
+      "title": "विनिर्माण और प्लांट संचालन"
+    },
+    "mr": {
+      "title": "उत्पादन व प्लांट संचालन"
+    }
+  }
+}

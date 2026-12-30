@@ -1,5 +1,5 @@
-export type Kind = 'stage' | 'exam' | 'course' | 'field' | 'job' | 'hobby' | 'skill';
-export const KINDS: Kind[] = ['stage', 'exam', 'course', 'field', 'job', 'hobby', 'skill'];
+export type Kind = 'stage' | 'exam' | 'course' | 'field' | 'job' | 'hobby' | 'skill' | 'family';
+export const KINDS: Kind[] = ['stage', 'exam', 'course', 'field', 'family', 'job', 'hobby', 'skill'];
 
 export interface Text {
   title: string;

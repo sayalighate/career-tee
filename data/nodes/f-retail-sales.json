@@ -1,0 +1,17 @@
+{
+  "id": "f-retail-sales",
+  "kind": "field",
+  "next": [],
+  "text": {
+    "en": {
+      "title": "Retail, Sales & Marketing Work",
+      "summary": "Shops, markets, sales agents and cashiers."
+    },
+    "hi": {
+      "title": "रिटेल, बिक्री और विपणन"
+    },
+    "mr": {
+      "title": "किरकोळ विक्री व विपणन"
+    }
+  }
+}

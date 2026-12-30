@@ -46,14 +46,15 @@ export function App() {
       <main>
         {route === 'n' ? <NodePage id={arg} {...ctx} /> : route === 'path' ? <PathPage {...ctx} /> : route === 'explore' ? <Explore {...ctx} /> : route === 'suggest' ? <Suggest id={arg} {...ctx} /> : <Home {...ctx} />}
       </main>
-      <footer><a href={'#/suggest' + (route === 'n' && graph.has(arg) ? '/' + arg : '')}>{tr('suggest')}</a> · <a href={REPO_URL} target="_blank" rel="noopener noreferrer">{tr('contribute')}</a></footer>
+      <footer>
+        <p>{tr('source_nco')} (<a href="https://www.ncs.gov.in" target="_blank" rel="noopener noreferrer">ncs.gov.in</a>)</p><a href={'#/suggest' + (route === 'n' && graph.has(arg) ? '/' + arg : '')}>{tr('suggest')}</a> · <a href={REPO_URL} target="_blank" rel="noopener noreferrer">{tr('contribute')}</a></footer>
     </>
   );
 }
 
 export interface Ctx { p: Progress; lang: string; tr: (k: string, v?: Record<string, string | number>) => string; upd: (f: (x: Progress) => Progress) => void }
 
-const ICON: Record<Kind, string> = { stage: '🏫', exam: '📝', course: '🎓', field: '🧭', job: '💼', hobby: '🎨', skill: '🛠️' };
+const ICON: Record<Kind, string> = { stage: '🏫', exam: '📝', course: '🎓', field: '🧭', job: '💼', hobby: '🎨', skill: '🛠️', family: '🧩' };
 
 function Card({ n, c }: { n: NodeData; c: Ctx }) {
   const x = textOf(n, c.lang);
@@ -67,8 +68,16 @@ function Card({ n, c }: { n: NodeData; c: Ctx }) {
   );
 }
 
+const PAGE = 60;
 function List({ nodes, c }: { nodes: NodeData[]; c: Ctx }) {
-  return <div class="list">{nodes.map((n) => <Card n={n} c={c} />)}</div>;
+  const [shown, setShown] = useState(PAGE);
+  useEffect(() => setShown(PAGE), [nodes.length, nodes[0]?.id]);
+  return (
+    <div class="list">
+      {nodes.slice(0, shown).map((n) => <Card n={n} c={c} />)}
+      {nodes.length > shown && <button class="btn" onClick={() => setShown(shown + PAGE * 3)}>{c.tr('show_more', { n: nodes.length - shown })}</button>}
+    </div>
+  );
 }
 
 function SearchBox({ c, q, setQ }: { c: Ctx; q: string; setQ: (s: string) => void }) {
