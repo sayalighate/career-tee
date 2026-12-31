@@ -51,15 +51,15 @@ export function App() {
   return (
     <>
       <header>
-        <a class="brand" href="#/">🌳 {tr('app_title')}</a>
+        <a class="brand" href="#/">{tr('app_title')}</a>
         <select class="lang" aria-label={tr('language')} value={lang} onChange={(e) => upd((x) => ({ ...x, lang: (e.target as HTMLSelectElement).value }))}>
           {LANGS.map((l) => <option value={l.code}>{l.name}</option>)}
         </select>
       </header>
       <nav class="tabs" aria-label="Main">
-        <a class={tab === 'tree' ? 'on' : ''} href={treeHref}>🌳 {tr('tab_tree')}</a>
-        <a class={tab === 'search' ? 'on' : ''} href="#/explore">🔍 {tr('tab_search')}</a>
-        <a class={tab === 'path' ? 'on' : ''} href="#/path">✓ {tr('my_path')}{p.done.length ? ` (${p.done.length})` : ''}</a>
+        <a class={tab === 'tree' ? 'on' : ''} href={treeHref}>{tr('tab_tree')}</a>
+        <a class={tab === 'search' ? 'on' : ''} href="#/explore">{tr('tab_search')}</a>
+        <a class={tab === 'path' ? 'on' : ''} href="#/path">{tr('my_path')}{p.done.length ? ` (${p.done.length})` : ''}</a>
       </nav>
       <main>{page}</main>
       <footer>
@@ -70,7 +70,6 @@ export function App() {
   );
 }
 
-const ICON: Record<Kind, string> = { stage: '🏫', exam: '📝', course: '🎓', field: '🧭', job: '💼', hobby: '🎨', skill: '🛠️', family: '🧩' };
 
 function Card({ n, c }: { n: NodeData; c: Ctx }) {
   const x = textOf(n, c.lang);
@@ -78,7 +77,6 @@ function Card({ n, c }: { n: NodeData; c: Ctx }) {
   const kids = n.next.length;
   return (
     <a class={'card' + (done ? ' done' : '')} href={`#/n/${n.id}`}>
-      <span class="ico" aria-hidden="true">{ICON[n.kind]}</span>
       <span class="body">
         <b>{x.title}</b>
         <small>{c.tr('kind_' + n.kind)}{n.duration ? ` · ${n.duration}` : ''}{kids ? ` · ${c.tr(kids === 1 ? 'n_option' : 'n_options', { n: kids })}` : ''}</small>
@@ -105,7 +103,7 @@ function List({ nodes, c }: { nodes: NodeData[]; c: Ctx }) {
 }
 
 function SearchBox({ c, q, setQ, autoFocus }: { c: Ctx; q: string; setQ: (s: string) => void; autoFocus?: boolean }) {
-  return <input class="search" type="search" aria-label={c.tr('search')} placeholder={'🔍 ' + c.tr('search')} value={q} autoFocus={autoFocus} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />;
+  return <input class="search" type="search" aria-label={c.tr('search')} placeholder={c.tr('search')} value={q} autoFocus={autoFocus} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />;
 }
 
 function Home(c: Ctx) {
@@ -118,10 +116,10 @@ function Home(c: Ctx) {
       <SearchBox c={c} q={q} setQ={setQ} />
       {q.trim() ? (hits.length ? <List nodes={hits} c={c} /> : <p class="muted">{c.tr('no_results')}</p>) : (
         <>
-          <a class="btn big" href={`#/n/${START_ID}`} onClick={() => writeTrail([])}>▶ {c.tr('start')}</a>
+          <a class="btn big" href={`#/n/${START_ID}`} onClick={() => writeTrail([])}>{c.tr('start')}</a>
           <h2>{c.tr('quick_jump')}</h2>
           <List nodes={quick} c={c} />
-          <p><a class="btn" href="#/explore/field">🧭 {c.tr('all_fields')}</a></p>
+          <p><a class="btn" href="#/explore/field">{c.tr('all_fields')}</a></p>
         </>
       )}
     </>
@@ -140,7 +138,7 @@ function Explore(c: Ctx) {
       <SearchBox c={c} q={q} setQ={setQ} autoFocus />
       <div class="chips" role="group" aria-label={c.tr('filter')}>
         <button class={'chip' + (!k ? ' on' : '')} aria-pressed={!k} onClick={() => setK('')}>{c.tr('all_kinds')}</button>
-        {KINDS.filter((x) => allNodes.some((n) => n.kind === x)).map((x) => <button class={'chip' + (k === x ? ' on' : '')} aria-pressed={k === x} onClick={() => setK(x)}>{ICON[x]} {c.tr('kind_' + x)}</button>)}
+        {KINDS.filter((x) => allNodes.some((n) => n.kind === x)).map((x) => <button class={'chip' + (k === x ? ' on' : '')} aria-pressed={k === x} onClick={() => setK(x)}>{c.tr('kind_' + x)}</button>)}
       </div>
       <p class="muted count">{c.tr('n_results', { n: nodes.length })}</p>
       {nodes.length ? <List nodes={nodes} c={c} /> : <p class="muted">{c.tr('no_results')}</p>}
@@ -174,7 +172,7 @@ function StepPage({ id, ...c }: { id: string } & Ctx) {
       )}
 
       <section class="here" aria-current="step">
-        <p class="kind">{ICON[n.kind]} {c.tr('kind_' + n.kind)}{n.duration ? ` · ${n.duration}` : ''}</p>
+        <p class="kind">{c.tr('kind_' + n.kind)}{n.duration ? ` · ${n.duration}` : ''}</p>
         <h1>{x.title}</h1>
         {x.summary && <p>{x.summary}</p>}
         <button class={'btn small' + (done ? ' on' : '')} aria-pressed={done} onClick={() => c.upd((p) => toggleDone(p, id))}>
@@ -186,7 +184,7 @@ function StepPage({ id, ...c }: { id: string } & Ctx) {
           {!!x.subjects?.length && <><h3>{c.tr('subjects')}</h3><div class="chips">{x.subjects.map((s) => <span class="chip static">{s}</span>)}</div></>}
           {!!n.links?.length && <><h3>{c.tr('links')}</h3><ul class="links">{n.links.map((l) => <li><a href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></li>)}</ul></>}
           {from.length > 1 && <><h3>{c.tr('other_ways')}</h3><List nodes={from} c={c} /></>}
-          <p><a href={'#/suggest/' + id}>✏️ {c.tr('suggest')}</a></p>
+          <p><a href={'#/suggest/' + id}>{c.tr('suggest')}</a></p>
         </details>
       </section>
 
@@ -199,12 +197,12 @@ function StepPage({ id, ...c }: { id: string } & Ctx) {
 
       {!!rel.length && (
         <>
-          <h2 class="branch-title">🎨 {c.tr('related')}</h2>
+          <h2 class="branch-title">{c.tr('related')}</h2>
           <ul class="branches side"><Paged nodes={rel} c={c} wrap={(k) => <li><Card n={k} c={c} /></li>} /></ul>
         </>
       )}
 
-      {above.length > 0 && <p class="center"><a href={`#/n/${START_ID}`} onClick={() => writeTrail([])}>↺ {c.tr('start_over')}</a></p>}
+      {above.length > 0 && <p class="center"><a href={`#/n/${START_ID}`} onClick={() => writeTrail([])}>{c.tr('start_over')}</a></p>}
     </article>
   );
 }
@@ -218,7 +216,7 @@ function PathPage(c: Ctx) {
     <>
       <h1>{c.tr('my_path')}</h1>
       {!doneNodes.length && !visited.length && <p class="muted">{c.tr('my_path_empty')}</p>}
-      {!!doneNodes.length && <><h2>✓ {c.tr('done')}</h2><List nodes={doneNodes} c={c} /></>}
+      {!!doneNodes.length && <><h2>{c.tr('done')}</h2><List nodes={doneNodes} c={c} /></>}
       {!!jobs.length && <><h2>{c.tr('can_reach')}</h2><List nodes={jobs} c={c} /></>}
       {!!visited.length && <><h2>{c.tr('visited')}</h2><List nodes={visited} c={c} /></>}
       {(!!doneNodes.length || !!visited.length) && <button class="link danger" onClick={() => confirm(c.tr('clear') + '?') && c.upd((x) => ({ ...x, done: [], visited: [] }))}>{c.tr('clear')}</button>}
